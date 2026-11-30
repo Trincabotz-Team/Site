@@ -6803,6 +6803,8 @@ html_content = f'''<!--
             if (p.type === 'red') classes.push('word-red');
             else if (p.type === 'brasil') classes.push('word-brasil');
             else classes.push('word-white');
+            if (p.lowercase) classes.push('normal-case');
+            if (p.italic) classes.push('italic');
             const cleanText = p.text.trim();
             if (idx > 0) html += ' ';
             html += `<span class="${{classes.join(' ')}}" data-part-index="${{idx}}" data-text="${{cleanText}}">${{cleanText}}</span>`;
@@ -6883,7 +6885,8 @@ html_content = f'''<!--
         {{ parts: [{{ text: 'PROTÓTIPOS', type: 'red' }}, {{ text: 'E PROJETOS', type: 'white' }}] }},
         {{ parts: [{{ text: 'AÇÕES', type: 'white' }}, {{ text: 'SOCIAIS', type: 'red' }}] }},
         {{ parts: [{{ text: 'DIVULGAÇÃO', type: 'white' }}, {{ text: 'CIENTÍFICA', type: 'red' }}] }},
-        {{ parts: [{{ text: 'COMBATE DE', type: 'white' }}, {{ text: 'ROBÔS', type: 'red' }}] }}
+        {{ parts: [{{ text: 'COMBATE DE', type: 'white' }}, {{ text: 'ROBÔS', type: 'red' }}] }},
+        {{ parts: [{{ text: 'Tipo', type: 'white' }}, {{ text: 'muitão', type: 'red' }}, {{ text: 'cod error2234', type: 'white', lowercase: true, italic: true }}] }}
       ], 3800, 7800);
 
       // Section 3: Projetos (frases enxutas para ocupar sempre 1 linha sem layout shift)
