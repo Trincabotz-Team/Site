@@ -1,48 +1,36 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
-
-# dependencies
-/node_modules
-/.pnp
-.pnp.*
-.yarn/*
-!.yarn/patches
-!.yarn/plugins
-!.yarn/releases
-!.yarn/versions
-
-# testing
-/coverage
-
-# next.js
-/.next/
-/out/
-
-# production
-/build
-
-# misc
-.DS_Store
-*.pem
-
-# debug
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-.pnpm-debug.log*
-
-# local env files
-.env*.local
+# Environment & secrets
 .env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*.json
+*secret*.json
 
-# vercel
-.vercel
+# Dependencies & build artifacts
+node_modules/
+.next/
+out/
+dist/
+build/
+.vercel/
 
-# typescript
-*.tsbuildinfo
-next-env.d.ts
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
 
-# cache
-.cache
-.eslintcache
-.turbo
-.swc
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local verification / temporary outputs
+verification_screens/
+*.log
+Sem Título/
+

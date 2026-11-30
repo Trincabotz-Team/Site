@@ -1,0 +1,71 @@
+/* ==========================================================================
+   SEMANTIC TOKEN ARCHITECTURE (THEME_ENGINE_SPEC.md · ESCURO COMO PADRÃO)
+   ========================================================================== */
+:root,
+html.theme-dark,
+body.theme-dark {
+  --bg: #0E1221;
+  --bg-soft: #161B33;
+  --bg-card: #1D2442;
+  --navbg: rgba(14, 18, 33, 0.84);
+
+  --ink: #F0F2F5;
+  --ink-soft: #A8B0BF;
+  --ink-muted: #8C95A6;
+
+  --line: rgba(255, 255, 255, 0.08);
+  --line-soft: rgba(255, 255, 255, 0.04);
+
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.24);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.36);
+  --shadow-lg: 0 24px 64px rgba(0, 0, 0, 0.55);
+
+  --warn: #FBBF24;
+  --warn-bg: rgba(251, 191, 36, 0.14);
+  --danger: #F87171;
+  --danger-bg: rgba(248, 113, 113, 0.14);
+  --accent: #D62429;
+}
+
+html.theme-midnight,
+body.theme-midnight,
+body.theme-dark.theme-midnight {
+  --bg: #000000;
+  --bg-soft: #08080A;
+  --bg-card: #111114;
+  --navbg: rgba(0, 0, 0, 0.88);
+
+  --ink: #FFFFFF;
+  --ink-soft: #A0A5B0;
+  --ink-muted: #707580;
+
+  --line: rgba(255, 255, 255, 0.08);
+  --line-soft: rgba(255, 255, 255, 0.04);
+
+  --accent: #D62429;
+}
+
+html.theme-light,
+body.theme-light {
+  --bg: #F6F8FA;
+  --bg-soft: #FFFFFF;
+  --bg-card: #EEF2F6;
+  --navbg: rgba(255, 255, 255, 0.94);
+
+  --ink: #0F172A;
+  --ink-soft: #334155;
+  --ink-muted: #475569;
+
+  --line: rgba(15, 23, 42, 0.09);
+  --line-soft: rgba(15, 23, 42, 0.05);
+
+  --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 24px 64px rgba(15, 23, 42, 0.14);
+
+  --warn: #B45309;
+  --warn-bg: rgba(180, 83, 9, 0.12);
+  --danger: #C81E23;
+  --danger-bg: rgba(200, 30, 35, 0.12);
+  --accent: #C81E23;
+}

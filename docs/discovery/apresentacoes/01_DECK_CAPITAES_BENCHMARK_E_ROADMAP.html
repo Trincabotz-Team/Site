@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deck 01 · Benchmark 20 Equipes & Roadmap Digital/Mobile — Trincabotz UFCI-MG</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Orbitron:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0B0F1C;
+    --surface: #13192E;
+    --surface-2: #1A223D;
+    --border: #263154;
+    --red: #D62429;
+    --red-soft: rgba(214, 36, 41, 0.14);
+    --green: #10B981;
+    --blue: #3B82F6;
+    --amber: #F59E0B;
+    --text: #F1F5F9;
+    --muted: #94A3B8;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    height: 100%; background: #05070E; color: var(--text);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    overflow: hidden;
+  }
+  .stage {
+    width: 100vw; height: 100vh; display: flex; align-items: center; justify-content: center;
+    padding: 16px 16px 64px;
+  }
+  .slide {
+    display: none;
+    width: min(96vw, calc((100vh - 84px) * 16 / 9));
+    aspect-ratio: 16 / 9;
+    background: radial-gradient(circle at 90% 8%, rgba(214,36,41,0.12), transparent 36%),
+                linear-gradient(155deg, #0E1325 0%, #090D18 100%);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 36px 46px 32px;
+    position: relative;
+    overflow: hidden;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 28px 80px rgba(0,0,0,0.65);
+  }
+  .slide.active { display: flex; }
+  .slide::before {
+    content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px;
+    background: linear-gradient(90deg, var(--red) 0%, #FF5B5E 45%, transparent 100%);
+  }
+
+  /* Header & Footer inside slide */
+  .s-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+  .eyebrow {
+    font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.14em;
+    text-transform: uppercase; color: #F87171; font-weight: 700;
+  }
+  .badge-pill {
+    font-family: 'JetBrains Mono', monospace; font-size: 10.5px; color: var(--muted);
+    background: rgba(255,255,255,0.04); border: 1px solid var(--border);
+    padding: 4px 10px; border-radius: 999px;
+  }
+  h1, h2 {
+    font-family: 'Orbitron', 'Inter', sans-serif; letter-spacing: 0.02em; line-height: 1.15;
+  }
+  h1 { font-size: clamp(26px, 3vw, 40px); font-weight: 800; }
+  h2 { font-size: clamp(19px, 2vw, 27px); font-weight: 800; margin-bottom: 6px; }
+  .subtitle { color: var(--muted); font-size: clamp(12px, 1.1vw, 15px); line-height: 1.45; }
+
+  .s-body { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 14px; min-height: 0; }
+  .s-foot {
+    display: flex; justify-content: space-between; align-items: center;
+    border-top: 1px solid rgba(255,255,255,0.08); padding-top: 10px; margin-top: 10px;
+    font-size: 11px; color: var(--muted); font-family: 'JetBrains Mono', monospace;
+  }
+  .accent { color: var(--red); }
+  .green { color: var(--green); }
+  .amber { color: var(--amber); }
+  .blue { color: #60A5FA; }
+
+  /* Grids & Cards */
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; min-height: 0; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; min-height: 0; }
+  .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; min-height: 0; }
+  .card {
+    background: rgba(19, 25, 46, 0.88); border: 1px solid var(--border);
+    border-radius: 10px; padding: 14px 16px; display: flex; flex-direction: column; gap: 6px;
+  }
+  .card-red { border-color: rgba(214,36,41,0.55); background: linear-gradient(160deg, rgba(214,36,41,0.12), rgba(19,25,46,0.92)); }
+  .card-green { border-color: rgba(16,185,129,0.45); background: linear-gradient(160deg, rgba(16,185,129,0.10), rgba(19,25,46,0.92)); }
+  .kpi { font-family: 'Orbitron', sans-serif; font-size: clamp(22px, 2.2vw, 32px); font-weight: 800; }
+  .card h3 { font-size: 13.5px; font-weight: 700; color: var(--text); }
+  .card p, .card li { font-size: 12px; color: #CBD5E1; line-height: 1.42; }
+  .card ul { padding-left: 16px; display: flex; flex-direction: column; gap: 4px; }
+
+  /* Visual Image Frames */
+  .chart-wrap {
+    flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center;
+    background: #0B0F1C; border: 1px solid var(--border); border-radius: 10px; padding: 8px;
+  }
+  .chart-wrap img { max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 6px; }
+  .print-card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+    overflow: hidden; display: flex; flex-direction: column; min-height: 0;
+  }
+  .print-card img { width: 100%; height: 150px; object-fit: cover; object-position: top; border-bottom: 1px solid var(--border); }
+  .print-card .cap { padding: 9px 11px; font-size: 11.2px; line-height: 1.38; color: #CBD5E1; }
+  .print-card .cap strong { color: var(--text); display: block; margin-bottom: 2px; font-size: 12px; }
+
+  .mobile-frame {
+    background: #070A14; border: 1px solid var(--border); border-radius: 12px;
+    padding: 12px; display: flex; flex-direction: column; align-items: center; justify-content: space-between; gap: 10px; min-height: 0;
+  }
+  .mobile-frame img { height: 390px; width: auto; max-width: 100%; object-fit: contain; border-radius: 8px; border: 1px solid #2A355A; }
+  .mobile-frame .mcap { font-size: 11.8px; color: #CBD5E1; line-height: 1.4; text-align: left; width: 100%; }
+
+  /* Cover specific */
+  .cover-layout { display: grid; grid-template-columns: 1.35fr 0.65fr; gap: 26px; align-items: center; height: 100%; }
+  .cover-tag {
+    display: inline-block; background: var(--red-soft); border: 1px solid var(--red);
+    color: #FCA5A5; font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 700;
+    padding: 5px 12px; border-radius: 999px; margin-bottom: 16px; letter-spacing: 0.1em;
+  }
+  .author-box {
+    margin-top: 22px; padding: 14px 18px; border-left: 3px solid var(--red);
+    background: rgba(255,255,255,0.03); border-radius: 0 8px 8px 0;
+    font-size: 13px; line-height: 1.5;
+  }
+  .author-box strong { color: #FFFFFF; font-size: 14px; }
+
+  /* Controls Bar */
+  .controls {
+    position: fixed; bottom: 0; left: 0; right: 0; height: 52px;
+    background: rgba(11,15,28,0.95); border-top: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: space-between; padding: 0 22px;
+    z-index: 50; backdrop-filter: blur(8px);
+  }
+  .progress-track { position: absolute; top: 0; left: 0; right: 0; height: 2px; background: #1E293B; }
+  .progress-fill { height: 100%; background: var(--red); transition: width 0.25s ease; }
+  .ctrl-group { display: flex; align-items: center; gap: 8px; }
+  .btn {
+    background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
+    padding: 6px 12px; border-radius: 6px; font-size: 12px; font-weight: 600; cursor: pointer;
+    font-family: 'Inter', sans-serif; transition: 0.15s;
+  }
+  .btn:hover { border-color: var(--red); background: #232D50; }
+  .btn-red { background: var(--red); border-color: var(--red); color: #FFF; }
+  .btn-red:hover { background: #B81C21; }
+  .counter { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--muted); min-width: 68px; text-align: center; }
+
+  /* Presenter Notes Drawer */
+  .notes-drawer {
+    position: fixed; bottom: 52px; left: 50%; transform: translateX(-50%);
+    width: min(920px, 94vw); background: rgba(10,14,26,0.97);
+    border: 1px solid var(--red); border-bottom: none; border-radius: 10px 10px 0 0;
+    padding: 14px 20px; display: none; z-index: 60; box-shadow: 0 -10px 40px rgba(0,0,0,0.6);
+  }
+  .notes-drawer.open { display: block; }
+  .notes-drawer .ntitle { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #FCA5A5; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 6px; }
+  .notes-drawer p { font-size: 13px; color: #E2E8F0; line-height: 1.5; }
+
+  /* Roadmap Pill Columns */
+  .wave { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 12px 13px; display: flex; flex-direction: column; gap: 7px; }
+  .wave-head { font-family: 'Orbitron', sans-serif; font-size: 12px; font-weight: 800; padding-bottom: 6px; border-bottom: 2px solid var(--border); }
+  .wave.q1 .wave-head { border-color: var(--red); color: #FCA5A5; }
+  .wave.q2 .wave-head { border-color: var(--green); color: #6EE7B7; }
+  .wave.q3 .wave-head { border-color: var(--blue); color: #93C5FD; }
+  .wave.q4 .wave-head { border-color: var(--amber); color: #FCD34D; }
+  .wave ul { padding-left: 15px; display: flex; flex-direction: column; gap: 5px; }
+  .wave li { font-size: 11.3px; color: #CBD5E1; line-height: 1.38; }
+
+  @media print {
+    html, body { overflow: visible; background: #0B0F1C; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .controls, .notes-drawer { display: none !important; }
+    .stage { display: block; padding: 0; height: auto; }
+    .slide { display: flex !important; width: 100vw; height: 100vh; border-radius: 0; border: none; page-break-after: always; box-shadow: none; }
+  }
+  @page { size: landscape; margin: 0; }
+</style>
+</head>
+<body>
+
+<main class="stage" id="deck">
+
+  <!-- SLIDE 1: COVER -->
+  <section class="slide active" data-notes="Bom dia/boa noite, pessoal. Este deck consolida o Discovery de Produto, UX, Marketing e Marca que conduzimos auditando ao vivo 20 dos principais sites de equipes universitárias do Brasil — incluindo nossas irmãs de NEAC — mais uma auditoria forense do nosso próprio site no celular. O objetivo hoje é sair desta reunião com o Roadmap 2026-2027 e a Onda 1 Mobile aprovados.">
+    <div class="s-top">
+      <span class="eyebrow">TRINCABOTZ UFCI-MG · NEAC · REUNIÃO DE CAPITANIA</span>
+      <span class="badge-pill">DECK 01 DE 02 · PRODUTO, UX &amp; ROADMAP</span>
+    </div>
+    <div class="s-body">
+      <div class="cover-layout">
+        <div>
+          <span class="cover-tag">DISCOVERY NACIONAL N=20 + AUDITORIA MOBILE</span>
+          <h1>BENCHMARK DE <span class="accent">20 EQUIPES</span> &amp; ROADMAP DO SITE</h1>
+          <p class="subtitle" style="margin-top:14px; font-size:15px;">
+            O que as maiores equipes de competição do Brasil (Robótica, Fórmula SAE, AeroDesign, Baja e Foguetes) fazem para gerar marca, patrocínio e comunidade — e os próximos passos práticos para evoluir o portal e a experiência Mobile do Trincabotz.
+          </p>
+          <div class="author-box">
+            <strong>Apresentação: João Gabriel</strong> — Área de Gestão e Marketing<br>
+            <span style="color:var(--muted);">Audiência: Capitania Geral &amp; Diretorias (Mecânica, Eletrônica, Gestão e Mídia) · Nov/2026</span>
+          </div>
+        </div>
+        <div class="card card-red" style="gap:12px; padding:20px;">
+          <div class="eyebrow">BASE EMPÍRICA AUDITADA</div>
+          <div><div class="kpi">20</div><p>Sites oficiais ativos auditados ao vivo (Desktop + Mobile)</p></div>
+          <div style="border-top:1px solid var(--border); padding-top:10px;"><div class="kpi accent">14</div><p>Features priorizadas em Matriz Impacto × Esforço</p></div>
+          <div style="border-top:1px solid var(--border); padding-top:10px;"><div class="kpi green">4 Ondas</div><p>Roadmap de 12 meses com Trilha Mobile-First 4G</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="s-foot">
+      <span>TRINCABOTZ UFCI-MG · #GOTRINCA</span>
+      <span>Use ← → para navegar · Tecla [N] Notas do Apresentador · [F] Tela Cheia</span>
+    </div>
+  </section>
+
+  <!-- SLIDE 2: EXECUTIVE THESIS -->
+  <section class="slide" data-notes="Começamos reconhecendo nossa força: o portal atual do Trincabotz já está acima da média brasileira em UI, acessibilidade WCAG 2.2 AA, 3D e histórico de 94 troféus. O problema é que hoje ele funciona como uma vitrine bonita mas estática — o visitante olha e vai embora. Nosso salto agora é transformar o site em máquina de conversão, retenção, receita PF e performance 4G no celular.">
+    <div class="s-top">
+      <span class="eyebrow">01 · TESE ESTRATÉGICA</span>
+      <span class="badge-pill">VITRINE → MÁQUINA DE CONVERSÃO</span>
+    </div>
+    <div class="s-body">
+      <div>
+        <h2>Onde já lideramos vs. Onde estamos deixando valor na mesa</h2>
+        <p class="subtitle">O Trincabotz já superou a média nacional em estética e acessibilidade — o próximo ciclo é sobre <strong>tráfego, receita e celular</strong>.</p>
+      </div>
+      <div class="grid-2" style="flex:1;">
+        <div class="card card-green">
+          <div class="eyebrow green">JÁ SOMOS REFERÊNCIA NACIONAL</div>
+          <h3>Base sólida construída em 2026</h3>
+          <ul>
+            <li><strong>WCAG 2.2 Nível AA (0 violações):</strong> Único portal universitário auditado com conformidade documentada e painel assistivo.</li>
+            <li><strong>Storytelling de Dados:</strong> Gráfico interativo auditado de <strong>94 troféus oficiais em 62 competições</strong> (8 pódios internacionais).</li>
+            <li><strong>Vitrine Técnica:</strong> Catálogo de 26 projetos, Visualizador 3D do Astérion, tema tri-modal e interface trilíngue (PT/EN/ES).</li>
+            <li><strong>Arquitetura Segura:</strong> Site estático moderno (imune a invasões WordPress vistas em concorrentes).</li>
+          </ul>
+        </div>
+        <div class="card card-red">
+          <div class="eyebrow">5 GAPS QUE TRAVAM CRESCIMENTO HOJE</div>
+          <h3>Oportunidades mapeadas no Top 20 Brasil</h3>
+          <ul>
+            <li><strong>Performance &amp; UX Mobile:</strong> Topo cortado no celular, <code>35,1 MB</code> de 3D e <code>33,7 MB</code> de vídeo travando no 4G de arena/campus.</li>
+            <li><strong>Zero Motor de SEO (Blog/News):</strong> 65% do Top 20 têm Blog/Notícias; sem artigos, não ranqueamos no Google.</li>
+            <li><strong>Zero Captura Recorrente (Newsletter):</strong> Visitante sai do site sem deixar contato (perdendo B2B, Alumni e fãs).</li>
+            <li><strong>Zero Monetização PF (Clube &amp; Loja):</strong> 40% têm Lojinha e a irmã Fórmula CEFAST já roda Clube de Sócios ao lado!</li>
+            <li><strong>Falta de Hub Alumni &amp; Open Lab:</strong> Desperdiçamos 22 anos de ex-membros e autoridade técnica open-source.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="s-foot"><span>DECK 01 · BENCHMARK &amp; ROADMAP</span><span>02 / 12</span></div>
+  </section>
+
+  <!-- SLIDE 3: SCOPE OF 20 TEAMS -->
+  <section class="slide" data-notes="Para não olharmos apenas para o nosso umbigo, auditamos 20 sites ativos em 6 modalidades de engenharia universitária brasileira, incluindo nossas 3 irmãs do NEAC (CEFAST Aero, Fórmula CEFAST e ECOFET) e as 8 maiores referências de Robótica do país.">
+    <div class="s-top">
+      <span class="eyebrow">02 · ESCOPO DO BENCHMARK NACIONAL</span>
+      <span class="badge-pill">PLAYWRIGHT LIVE AUDIT · DESKTOP + 390PX</span>
+    </div>
+    <div class="s-body">
+      <div>
+        <h2>20 Portais Oficiais Auditados ao Vivo em 6 Modalidades</h2>
+        <p class="subtitle">Cobertura nacional (MG, SP, RJ, SC, PR, PE, GO, DF) avaliada em 16 critérios técnicos, comerciais e de UX.</p>
+      </div>
+      <div class="grid-4">
+        <div class="card">
+          <span class="eyebrow">ROBÓTICA (8)</span>
+          <h3>Pares &amp; Rivais Diretos</h3>
+          <p>ThundeRatz (USP)<br>RioBotz (PUC-Rio)<br>Uai!rrior (UNIFEI)<br>RobôCIn (UFPE)<br>Warthog (EESC-USP)<br>Pequi Mecânico (UFG)<br>Titans (UnB) · RoboFEI</p>
+        </div>
+        <div class="card">
+          <span class="eyebrow blue">FÓRMULA SAE (6)</span>
+          <h3>Referência B2B &amp; Clube</h3>
+          <p>EESC-USP Formula<br>Fórmula Tesla (UFMG)<br>Unicamp E-Racing<br>Ampera Racing (UFSC)<br>Fórmula FEI<br><strong>Fórmula CEFAST (NEAC)</strong></p>
+        </div>
+        <div class="card">
+          <span class="eyebrow green">AERODESIGN (3)</span>
+          <h3>Dados, Arte &amp; Alumni</h3>
+          <p><strong>CEFAST AeroDesign (NEAC)</strong><br>EESC-USP AeroDesign<br>Céu Azul Aeronaves (UFSC)</p>
+        </div>
+        <div class="card">
+          <span class="eyebrow amber">BAJA · FOGUETES · ECO (3)</span>
+          <h3>Diversificação SAE/LASC</h3>
+          <p>Sagui Baja (UFPR)<br>Antares (UNICAMP)<br><strong>ECOFET (NEAC)</strong></p>
+        </div>
+      </div>
+      <div class="grid-3">
+        <div class="card" style="flex-direction:row; align-items:center; justify-content:space-between;">
+          <div><h3>75% (15/20)</h3><p>Mobile sem overflow em 390px</p></div>
+          <span class="kpi blue">75%</span>
+        </div>
+        <div class="card" style="flex-direction:row; align-items:center; justify-content:space-between;">
+          <div><h3>65% (13/20)</h3><p>Mantêm Blog / Notícias / Imprensa</p></div>
+          <span class="kpi accent">65%</span>
+        </div>
+        <div class="card" style="flex-direction:row; align-items:center; justify-content:space-between;">
+          <div><h3>40% / 20%</h3><p>Têm Lojinha (40%) · Apoio PF (20%)</p></div>
+          <span class="kpi green">Azul</span>
+        </div>
+      </div>
+    </div>
+    <div class="s-foot"><span>DECK 01 · BENCHMARK &amp; ROADMAP</span><span>03 / 12</span></div>
+  </section>
+
+  <!-- SLIDE 4: CHART 1 -->
+  <section class="slide" data-notes="Este gráfico resume a fotografia exata dos 20 sites. Tudo que está em azul no topo (catálogo, resultados, patrocinadores, equipe, contato, i18n, 3D) o Trincabotz já domina. As cinco barras em vermelho são literalmente nosso mapa do tesouro: Blog/Diário de Bordo (65%), Loja Oficial (40%), Open Lab (35%), Newsletter (25%) e Clube de Assinaturas PF (20% — oceano azul na robótica de combate).">
+    <div class="s-top">
+      <span class="eyebrow">03 · ANÁLISE QUANTITATIVA DE GAPS</span>
+      <span class="badge-pill">16 FEATURES AUDITADAS (N=20)</span>
+    </div>
+    <div class="s-body">
+      <div class="chart-wrap">
+        <img src="../assets/charts/chart_01_feature_adoption_20_teams.png" alt="Gráfico de Adoção de Features nas 20 Equipes">
+      </div>
+    </div>
+    <div class="s-foot"><span>BARRAS VERMELHAS = GAPS DE ALTO IMPACTO PARA O TRINCABOTZ</span><span>04 / 12</span></div>
+  </section>
+
+  <!-- SLIDE 5: REAL SCREENSHOTS GALLERY 1 -->
+  <section class="slide" data-notes="Trouxemos prints reais capturados nesta semana para os Capitães visualizarem o padrão dos líderes. Destaque para a barra de Processo Seletivo no topo da Fórmula Tesla UFMG, o contador regressivo e newsletter da EESC-USP, a direção de arte e Shop da nossa irmã CEFAST AeroDesign, e o item ThunderDoações logo na barra principal da nossa rival direta ThundeRatz.">
+    <div class="s-top">
+      <span class="eyebrow">04 · REFERÊNCIAS VISUAIS REAIS (PARTE 1)</span>
+      <span class="badge-pill">PRINTS CAPTURADOS AO VIVO</span>
+    </div>
+    <div class="s-body">
+      <h2>Boas Práticas de Conversão, Marca e Recrutamento</h2>
+      <div class="grid-2" style="flex:1;">
+        <div class="print-card">
+          <img src="../assets/prints/bench_cefastaero.png" alt="CEFAST AeroDesign">
+          <div class="cap"><strong>CEFAST AeroDesign (NEAC · UFCI-MG)</strong>Referência máxima de direção de arte: vídeo hero com botão <em>Pausar Vídeo</em>, <code>NEWS</code>, <code>SHOP ↗</code> e <code>SEJA PARCEIRO ↗</code> destacados no topo.</div>
+        </div>
+        <div class="print-card">
+          <img src="../assets/prints/bench_formulatesla.png" alt="Fórmula Tesla UFMG">
+          <div class="cap"><strong>Fórmula Tesla UFMG (BH)</strong><em>Top Announcement Bar</em> de alto contraste para Processo Seletivo aberto logo acima da dobra + fotografia icônica de alto impacto.</div>
+        </div>
+        <div class="print-card">
+          <img src="../assets/prints/bench_eesc_formula.png" alt="EESC-USP Formula SAE">
+          <div class="cap"><strong>EESC-USP Formula SAE</strong>Contagem regressiva viva para competição no Hero + faixa de <strong>Newsletter</strong> + ecossistema <code>Loja</code>, <code>Seja filiado</code> e <code>Minha conta</code>.</div>
+        </div>
+        <div class="print-card">
+          <img src="../assets/prints/bench_thunderatz.png" alt="ThundeRatz Poli-USP">
+          <div class="cap"><strong>ThundeRatz (Poli-USP · Robótica)</strong>Hero com ação real de arena e <code>THUNDER DOAÇÕES</code> posicionado como item de primeiro nível na barra de navegação.</div>
+        </div>
+      </div>
+    </div>
+    <div class="s-foot"><span>DECK 01 · BENCHMARK &amp; ROADMAP</span><span>05 / 12</span></div>
+  </section>
+
+  <!-- SLIDE 6: REAL SCREENSHOTS GALLERY 2 -->
+  <section class="slide" data-notes="Na segunda galeria, quatro lições estratégicas: RioBotz prova que publicar um Tutorial técnico cria autoridade global; Unicamp E-Racing combina dark UI, loja com estoque limitado e VLibras; RobôCIn humaniza a equipe para patrocinadores; e Uai!rrior serve de alerta real — o site WordPress deles sofreu injeção de spam no menu, provando o valor da nossa arquitetura estática segura.">
+    <div class="s-top">
+      <span class="eyebrow">05 · REFERÊNCIAS VISUAIS REAIS (PARTE 2)</span>
+      <span class="badge-pill">CONTEÚDO TÉCNICO, ACESSIBILIDADE &amp; SEGURANÇA</span>
+    </div>
+    <div class="s-body">
+      <h2>Autoridade Open Lab, Humanização &amp; Alerta de Segurança</h2>
+      <div class="grid-2" style="flex:1;">
+        <div class="print-card">
+          <img src="../assets/prints/bench_riobotz.png" alt="RioBotz PUC-Rio">
+          <div class="cap"><strong>RioBotz (PUC-Rio · Robótica)</strong>Aba <code>Tutorial</code> (o guia de combate mais baixado do mundo) gera autoridade perpétua de SEO + patrocinadores industriais acima da dobra.</div>
+        </div>
+        <div class="print-card">
+          <img src="../assets/prints/bench_unicamperacing.png" alt="Unicamp E-Racing">
+          <div class="cap"><strong>Unicamp E-Racing</strong><code>Explore o Carro</code>, <code>Produtos</code> com estoque transparente (R$ 5–R$ 60), GitHub aberto e <strong>widget VLibras</strong> à direita.</div>
+        </div>
+        <div class="print-card">
+          <img src="../assets/prints/bench_robocin.png" alt="RobôCIn UFPE">
+          <div class="cap"><strong>RobôCIn (UFPE)</strong>Foto humana completa do time na capa (gera confiança imediata para patrocinadores de RH/ESG) + <code>Publicações</code> científicas.</div>
+        </div>
+        <div class="print-card" style="border-color:rgba(245,158,11,0.6);">
+          <img src="../assets/prints/bench_uairrior.png" alt="Uai!rrior UNIFEI">
+          <div class="cap"><strong class="amber">Alerta Real · Uai!rrior (WordPress)</strong>Auditoria detectou spam de chaves Windows injetado no menu PHP. <strong>Vitória do Trincabotz:</strong> manter stack estática JSON/Git blindada!</div>
+        </div>
+      </div>
+    </div>
+    <div class="s-foot"><span>DECK 01 · BENCHMARK &amp; ROADMAP</span><span>06 / 12</span></div>
+  </section>
+
+  <!-- SLIDE 7: RADAR MATURITY -->
+  <section class="slide" data-notes="Este radar resume nossa nota comparativa em 6 dimensões. Reparem como o polígono vermelho (Trincabotz hoje) já encosta no teto em UI/Acessibilidade e Storytelling/Dados, mas afunda agudamente em dois vértices: Mobile 4G (4,8) e Monetização PF (1,5). O polígono verde mostra exatamente onde chegaremos ao final do Roadmap.">
+    <div class="s-top">
+      <span class="eyebrow">06 · DIAGNÓSTICO DE MATURIDADE</span>
+      <span class="badge-pill">ESCALA COMPARATIVA 0–10</span>
+    </div>
+    <div class="s-body">
+      <div class="chart-wrap">
+        <img src="../assets/charts/chart_02_maturity_radar_comparison.png" alt="Radar de Maturidade Digital">
+      </div>
+    </div>
+    <div class="s-foot"><span>MAIORES SALTOS MARGINAIS: MOBILE 4G (+4,5 PTS) E MONETIZAÇÃO PF (+7,7 PTS)</span><span>07 / 12</span></div>
+  </section>
+
+  <!-- SLIDE 8: IMPACT x EFFORT MATRIX -->
+  <section class="slide" data-notes="Para não tentar abraçar o mundo de uma vez, priorizamos as 14 features nesta matriz Impacto vs. Esforço. Tudo no quadrante superior esquerdo (verde) vai para Q1: correção mobile, dieta 4G de 3D/vídeo, top banner, calculadora B2B e newsletter. Os Big Bets em vermelho (Clube de Assinaturas, Blog SEO e Lojinha) entram de forma organizada em Q2 e Q3.">
+    <div class="s-top">
+      <span class="eyebrow">07 · PRIORIZAÇÃO DE PRODUTO</span>
+      <span class="badge-pill">14 FEATURES RECOMENDADAS</span>
+    </div>
+    <div class="s-body">
+      <div class="chart-wrap">
+        <img src="../assets/charts/chart_03_impact_effort_matrix.png" alt="Matriz Impacto x Esforço">
+      </div>
+    </div>
+    <div class="s-foot"><span>Q1 = QUICK WINS DE MOBILE E CONVERSÃO · Q2–Q3 = RECEITA RECORRENTE E AUTORIDADE</span><span>08 / 12</span></div>
+  </section>
+
+  <!-- SLIDE 9: MOBILE FORENSIC CHART -->
+  <section class="slide" data-notes="Agora o diagnóstico mais urgente da nossa auditoria interna. 75% a 85% das pessoas que clicam no nosso link da bio do Instagram ou escaneiam um QR Code na RCX estão no celular em rede 4G. Hoje, nosso modelo 3D Base64 pesa 35,1 MB, o vídeo de fundo pesa 33,7 MB e o catálogo de robôs exige 15 telas de scroll vertical! Com compressão Draco e tap-to-load, cortamos mais de 92% desse peso.">
+    <div class="s-top">
+      <span class="eyebrow">08 · AUDITORIA FORENSE MOBILE DO TRINCABOTZ</span>
+      <span class="badge-pill">DADOS REAIS MEDIDOS EM 390×844 &amp; 360×800</span>
+    </div>
+    <div class="s-body">
+      <div class="chart-wrap">
+        <img src="../assets/charts/chart_07_mobile_audit_scorecard.png" alt="Auditoria Forense Mobile">
+      </div>
+    </div>
+    <div class="s-foot"><span>PRIORIDADE P0: REDUZIR PAYLOAD MOBILE EM &gt;92% E ELIMINAR ALVOS &lt;44PX</span><span>09 / 12</span></div>
+  </section>
+
+  <!-- SLIDE 10: REAL MOBILE DEFECT SCREENSHOTS -->
+  <section class="slide" data-notes="Vejam com os próprios olhos os 4 bugs reais que capturamos no iPhone 390px: no Hero, a logo sumiu, o botão NOS APOIE está cortado na direita, o card ainda diz DESDE 1994 em vez de 2004 e a lupa vermelha cobre o número +23.384; no Gráfico, abre em 2005 escondendo 2025 fora da tela; e em Projetos, o botão VISUALIZADOR 3D está cortado como VISUALIZADO. Tudo isso resolvemos já nas Sprints 1 e 2!">
+    <div class="s-top">
+      <span class="eyebrow">09 · EVIDÊNCIAS VISUAIS REAIS NO CELULAR (390×844)</span>
+      <span class="badge-pill">DIAGNÓSTICO DE CAMPO · BUGS P0</span>
+    </div>
+    <div class="s-body">
+      <h2>Defeitos Reais Capturados Hoje no Smartphone</h2>
+      <div class="grid-3" style="flex:1; align-items:stretch;">
+        <div class="mobile-frame">
+          <img src="../assets/prints/mobile_trinca_hero.png" alt="Mobile Hero Trincabotz">
+          <div class="mcap"><strong class="accent">1. Hero &amp; Header:</strong> Logo oculta, <code>NOS APOIE</code> cortado à direita, 7 abas apertadas no dock, lupa sobrepõe KPI e texto exibe <strong>1994</strong> (correto: 2004).</div>
+        </div>
+        <div class="mobile-frame">
+          <img src="../assets/prints/mobile_trinca_grafico.png" alt="Mobile Gráfico Troféus">
+          <div class="mcap"><strong class="accent">2. Gráfico de Troféus:</strong> Abre travado em 2005–2011 enquanto o card seleciona <strong>2025</strong> (fora da tela!), 58 alvos <code>&lt;44px</code> e texto de mouse.</div>
+        </div>
+        <div class="mobile-frame">
+          <img src="../assets/prints/mobile_trinca_projetos.png" alt="Mobile Projetos">
+          <div class="mcap"><strong class="accent">3. Catálogo &amp; Lab 3D:</strong> Aba <code>VISUALIZADOR 3D</code> cortada como <code>VISUALIZADO</code> e 26 cards geram <strong>15 telas</strong> de scroll contínuo.</div>
+        </div>
+      </div>
+    </div>
+    <div class="s-foot"><span>CORREÇÃO COMPLETA MAPEADA NA TRILHA MOBILE-FIRST (PILARES M1 A M6)</span><span>10 / 12</span></div>
+  </section>
+
+  <!-- SLIDE 11: 4-WAVE ROADMAP -->
+  <section class="slide" data-notes="Unindo os dois discoverys e a auditoria mobile, estruturamos um Roadmap realista de 4 Ondas (12 meses) que respeita o ritmo de provas e competições da UFCI-MG. Onda 1 resolve 100% do mobile, 4G e Quick Wins; Onda 2 lança o Clube Trinca, Blog SEO e Hub Alumni; Onda 3 traz Lojinha por drops, Open Lab e Modo Competição Ao Vivo offline (PWA); Onda 4 consolida o Portal do Sócio.">
+    <div class="s-top">
+      <span class="eyebrow">10 · ROADMAP DE DESENVOLVIMENTO 2026–2027</span>
+      <span class="badge-pill">4 ONDAS · SITE + ADAPTAÇÃO MOBILE</span>
+    </div>
+    <div class="s-body">
+      <h2>Plano Diretor em 4 Trimestres (Execução Sustentável)</h2>
+      <div class="grid-4" style="flex:1;">
+        <div class="wave q1">
+          <div class="wave-head">ONDA 1 · Q1 (M1–M3)<br>Mobile P0 &amp; Quick Wins</div>
+          <ul>
+            <li>Header limpo + <strong>Dock 5 abas + Bottom Sheet</strong> (fim do FAB)</li>
+            <li>Correção <code>1994→2004</code> e abas 3D</li>
+            <li><strong>Dieta 4G:</strong> 3D Draco (&lt;2,2MB) + Vídeo mobile (&lt;2,2MB)</li>
+            <li>Gráfico touch (abre em 2025/26, alvos ≥44px) + Catálogo paginado</li>
+            <li><strong>Top Banner Dinâmico</strong> + Countdown + Newsletter + Mídia Kit Web</li>
+          </ul>
+        </div>
+        <div class="wave q2">
+          <div class="wave-head">ONDA 2 · Q2 (M4–M6)<br>Clube PF &amp; Autoridade</div>
+          <ul>
+            <li>Lançamento <strong>Clube Trinca (/clube)</strong> com Pix Automático &amp; Cartão</li>
+            <li>Campanha <strong>Lote Fundadores</strong> (Alumni &amp; Pais) + Mural vivo</li>
+            <li><strong>Diário de Bordo / Blog SEO</strong> em JSON (Gestão publica em 5 min)</li>
+            <li><strong>Hub Alumni</strong> ("Onde estão os Ex-Trinca") + Diretoria</li>
+            <li><strong>Widget VLibras</strong> sob demanda</li>
+          </ul>
+        </div>
+        <div class="wave q3">
+          <div class="wave-head">ONDA 3 · Q3 (M7–M9)<br>Merch, Open Lab &amp; Live</div>
+          <ul>
+            <li><strong>Lojinha Drops</strong> pré-competição (desconto automático para sócios)</li>
+            <li><strong>Trinca Open Lab:</strong> 3 guias técnicos (PCBs, LiPo, Combate) + GitHub</li>
+            <li><strong>Modo Competição Ao Vivo</strong> (placar, link live + QR Code no box RCX)</li>
+            <li><strong>PWA Offline (<code>sw.js</code>):</strong> catálogo e mídia kit funcionam sem sinal no ginásio</li>
+          </ul>
+        </div>
+        <div class="wave q4">
+          <div class="wave-head">ONDA 4 · Q4 (M10–M12)<br>Ecossistema &amp; Escala</div>
+          <ul>
+            <li><strong>Área do Sócio (Login)</strong> *(ativar após 80–100 assinantes)*: carência, votações e mural</li>
+            <li><strong>Comparador Head-to-Head</strong> de robôs no catálogo</li>
+            <li>2º modelo 3D Draco (Cáragor / novo robô)</li>
+            <li>Relatório Anual de Transparência (B2B + Clube) e Ciclo 2027</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="s-foot"><span>KPI Q1: LCP MOBILE &lt; 2,5S · PAYLOAD &lt; 2,5 MB · 0 ALVOS CRÍTICOS &lt; 44PX</span><span>11 / 12</span></div>
+  </section>
+
+  <!-- SLIDE 12: DECISION ASK -->
+  <section class="slide" data-notes="Para fechar este primeiro bloco: não precisamos aprovar todo o ano de uma vez, mas precisamos de 3 decisões objetivas hoje para começarmos a Sprint 1 já nesta semana. Em seguida, passo para o Deck 02 onde abro os números completos do Clube de Assinaturas.">
+    <div class="s-top">
+      <span class="eyebrow">11 · DELIBERAÇÃO DA CAPITANIA</span>
+      <span class="badge-pill">PRÓXIMOS PASSOS IMEDIATOS</span>
+    </div>
+    <div class="s-body">
+      <h2>3 Decisões Solicitadas Hoje aos Capitães</h2>
+      <div class="grid-3" style="flex:1;">
+        <div class="card card-red" style="justify-content:space-between;">
+          <div>
+            <div class="eyebrow">DECISÃO 01 · IMEDIATA</div>
+            <h3 style="font-size:15px; margin:6px 0;">Aprovar Onda 1 (Adaptação Mobile P0 &amp; Dieta 4G)</h3>
+            <p>Liberar execução imediata das correções mobile (Header, Dock 5-abas, Gráfico 2025, <code>1994→2004</code>, compressão 3D/vídeo &lt;2,5MB) + Top Banner &amp; Newsletter.</p>
+          </div>
+          <div class="badge-pill" style="text-align:center; color:#FCA5A5; border-color:var(--red);">Prazo: Sprints 1.1 a 1.4 (Q1)</div>
+        </div>
+        <div class="card card-green" style="justify-content:space-between;">
+          <div>
+            <div class="eyebrow green">DECISÃO 02 · RECEITA</div>
+            <h3 style="font-size:15px; margin:6px 0;">Autorizar Frente Jurídica &amp; Estudo do Clube Trinca</h3>
+            <p>Aprovar a agenda de Gestão &amp; Marketing para reunião de benchmark interno com a <strong>Fórmula CEFAST</strong> e consulta à <strong>Fundação CEFETMINAS</strong> (detalhes no Deck 02).</p>
+          </div>
+          <div class="badge-pill" style="text-align:center; color:#6EE7B7; border-color:var(--green);">Dono: João Gabriel (Gestão/Mkt)</div>
+        </div>
+        <div class="card" style="justify-content:space-between; border-color:rgba(59,130,246,0.5);">
+          <div>
+            <div class="eyebrow blue">DECISÃO 03 · GOVERNANÇA</div>
+            <h3 style="font-size:15px; margin:6px 0;">Compromisso de Conteúdo Mínimo (CMS JSON)</h3>
+            <p>Alinhar com Mecânica e Eletrônica o envio de 1 atualização rápida/mês (fotos de oficina + 1 pauta técnica/trimestre) para abastecer Blog SEO e Comunidade.</p>
+          </div>
+          <div class="badge-pill" style="text-align:center; color:#93C5FD; border-color:var(--blue);">Ritual leve · 30 min/mês por frente</div>
+        </div>
+      </div>
+      <div class="card" style="flex-direction:row; align-items:center; justify-content:space-between; padding:12px 18px;">
+        <p style="font-size:12.5px;"><strong>Documentação completa disponível em <code>docs/discovery/</code>:</strong> Benchmark 20 Equipes · Estudo de Assinaturas · Roadmap &amp; Mobile Track.</p>
+        <span class="eyebrow">PRÓXIMO: DECK 02 — CLUBE TRINCA →</span>
+      </div>
+    </div>
+    <div class="s-foot"><span>JOÃO GABRIEL · GESTÃO E MARKETING · TRINCABOTZ UFCI-MG</span><span>12 / 12</span></div>
+  </section>
+
+</main>
+
+<div class="notes-drawer" id="notesDrawer">
+  <div class="ntitle">Notas do Apresentador (João Gabriel)</div>
+  <p id="notesText"></p>
+</div>
+
+<footer class="controls">
+  <div class="progress-track"><div class="progress-fill" id="progress"></div></div>
+  <div class="ctrl-group">
+    <span style="font-family:'Orbitron',sans-serif; font-size:12px; font-weight:800; color:#FFF;">TRINCABOTZ</span>
+    <span style="font-size:11px; color:var(--muted);">· Deck 01: Benchmark &amp; Roadmap</span>
+  </div>
+  <div class="ctrl-group">
+    <button class="btn" id="prevBtn">← Anterior</button>
+    <span class="counter" id="counter">01 / 12</span>
+    <button class="btn btn-red" id="nextBtn">Próximo →</button>
+  </div>
+  <div class="ctrl-group">
+    <button class="btn" id="notesBtn">Notas [N]</button>
+    <button class="btn" id="fsBtn">Tela Cheia [F]</button>
+    <button class="btn" onclick="window.print()">Salvar PDF</button>
+  </div>
+</footer>
+
+<script>
+  const slides = Array.from(document.querySelectorAll('.slide'));
+  let idx = 0;
+  const counter = document.getElementById('counter');
+  const progress = document.getElementById('progress');
+  const notesText = document.getElementById('notesText');
+  const notesDrawer = document.getElementById('notesDrawer');
+
+  function render(n) {
+    idx = Math.max(0, Math.min(slides.length - 1, n));
+    slides.forEach((s, i) => s.classList.toggle('active', i === idx));
+    counter.textContent = `${String(idx + 1).padStart(2, '0')} / ${String(slides.length).padStart(2, '0')}`;
+    progress.style.width = `${((idx + 1) / slides.length) * 100}%`;
+    notesText.textContent = slides[idx].dataset.notes || '';
+  }
+  document.getElementById('prevBtn').onclick = () => render(idx - 1);
+  document.getElementById('nextBtn').onclick = () => render(idx + 1);
+  document.getElementById('notesBtn').onclick = () => notesDrawer.classList.toggle('open');
+  document.getElementById('fsBtn').onclick = () => {
+    if (!document.fullscreenElement) document.documentElement.requestFullscreen().catch(()=>{});
+    else document.exitFullscreen().catch(()=>{});
+  };
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); render(idx + 1); }
+    else if (e.key === 'ArrowLeft') { e.preventDefault(); render(idx - 1); }
+    else if (e.key === 'Home') render(0);
+    else if (e.key === 'End') render(slides.length - 1);
+    else if (e.key.toLowerCase() === 'n') notesDrawer.classList.toggle('open');
+    else if (e.key.toLowerCase() === 'f') document.getElementById('fsBtn').click();
+  });
+  render(0);
+</script>
+</body>
+</html>

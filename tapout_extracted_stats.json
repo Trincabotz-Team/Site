@@ -1,0 +1,232 @@
+{
+  "Asterion": {
+    "record": "35V - 22D",
+    "winrate": "61% vitórias",
+    "elo": null,
+    "rank": "#2 de 80",
+    "podiums": "7 pódios em 14 eventos",
+    "medals": "3 Ouro, 1 Prata, 3 Bronze",
+    "fights": "57 lutas",
+    "events": "14 eventos"
+  },
+  "Cáragor": {
+    "record": "18V - 13D",
+    "winrate": "58% vitórias",
+    "elo": null,
+    "rank": "#3 de 80",
+    "podiums": "3 pódios em 7 eventos",
+    "medals": "1 Ouro, 0 Prata, 2 Bronze",
+    "fights": "31 lutas",
+    "events": "7 eventos"
+  },
+  "F-18": {
+    "record": "7V - 7D",
+    "winrate": "50% vitórias",
+    "elo": null,
+    "rank": "#25 de 82",
+    "podiums": "1 pódios em 4 eventos",
+    "medals": "0 Ouro, 1 Prata, 0 Bronze",
+    "fights": "14 lutas",
+    "events": "4 eventos"
+  },
+  "Orthus": {
+    "record": "25V - 16D",
+    "winrate": "61% vitórias",
+    "elo": "1567",
+    "rank": "#11 de 118",
+    "podiums": "3 pódios em 8 eventos",
+    "medals": "0 Ouro, 1 Prata, 2 Bronze",
+    "fights": "41 lutas",
+    "events": "8 eventos"
+  },
+  "Muzamboy": {
+    "record": "26V - 16D",
+    "winrate": "62% vitórias",
+    "elo": "1640",
+    "rank": "#4 de 118",
+    "podiums": "3 pódios em 9 eventos",
+    "medals": "0 Ouro, 3 Prata, 0 Bronze",
+    "fights": "42 lutas",
+    "events": "9 eventos"
+  },
+  "DrumsDay": {
+    "record": "51V - 38D",
+    "winrate": "57% vitórias",
+    "elo": "1624",
+    "rank": "#20 de 360",
+    "podiums": "2 pódios em 19 eventos",
+    "medals": "0 Ouro, 1 Prata, 1 Bronze",
+    "fights": "89 lutas",
+    "events": "19 eventos"
+  },
+  "Tomahawk": {
+    "record": "23V - 30D",
+    "winrate": "43% vitórias",
+    "elo": null,
+    "rank": "#303 de 360",
+    "podiums": "1 pódios em 15 eventos",
+    "medals": "0 Ouro, 0 Prata, 1 Bronze",
+    "fights": "53 lutas",
+    "events": "15 eventos"
+  },
+  "Excalihub": {
+    "record": "1V - 7D",
+    "winrate": "13% vitórias",
+    "elo": null,
+    "rank": "#247 de 360",
+    "podiums": null,
+    "medals": null,
+    "fights": "8 lutas",
+    "events": "3 eventos"
+  },
+  "Asterin": {
+    "record": "7V - 6D",
+    "winrate": "54% vitórias",
+    "elo": null,
+    "rank": "#49 de 324",
+    "podiums": null,
+    "medals": null,
+    "fights": "13 lutas",
+    "events": "3 eventos"
+  },
+  "Sirius": {
+    "record": "24V - 19D",
+    "winrate": "56% vitórias",
+    "elo": null,
+    "rank": "#40 de 324",
+    "podiums": "1 pódios em 10 eventos",
+    "medals": "0 Ouro, 1 Prata, 0 Bronze",
+    "fights": "43 lutas",
+    "events": "10 eventos"
+  },
+  "Plankton": {
+    "record": "9V - 10D",
+    "winrate": "47% vitórias",
+    "elo": null,
+    "rank": "#62 de 232",
+    "podiums": null,
+    "medals": null,
+    "fights": "19 lutas",
+    "events": "5 eventos"
+  },
+  "Stonks": {
+    "record": "27V - 10D",
+    "winrate": "73% vitórias",
+    "elo": "1662",
+    "rank": "#7 de 232",
+    "podiums": "4 pódios em 8 eventos",
+    "medals": "2 Ouro, 2 Prata, 0 Bronze",
+    "fights": "37 lutas",
+    "events": "8 eventos"
+  },
+  "Celeritas": {
+    "record": null,
+    "winrate": null,
+    "elo": null,
+    "rank": null,
+    "podiums": null,
+    "medals": null,
+    "fights": null,
+    "events": null
+  },
+  "Ártemis": {
+    "record": "2025V - 16D",
+    "winrate": null,
+    "elo": null,
+    "rank": null,
+    "podiums": "5 pódios em 14 eventos",
+    "medals": "0 Ouro, 3 Prata, 2 Bronze",
+    "fights": null,
+    "events": null
+  },
+  "Nemesis": {
+    "record": null,
+    "winrate": null,
+    "elo": null,
+    "rank": null,
+    "podiums": null,
+    "medals": null,
+    "fights": null,
+    "events": null
+  },
+  "Hariyama": {
+    "record": "33V - 34D",
+    "winrate": "49% vitórias",
+    "elo": "1497",
+    "rank": "#48 de 160",
+    "podiums": "2 pódios em 18 eventos",
+    "medals": "1 Ouro, 0 Prata, 1 Bronze",
+    "fights": "67 lutas",
+    "events": "17 eventos"
+  },
+  "Raiden AUTO": {
+    "record": "2V - 2D",
+    "winrate": "50% vitórias",
+    "elo": "1515",
+    "rank": "#49 de 181",
+    "podiums": null,
+    "medals": "0 Ouro, 0 Prata, 1 Bronze",
+    "fights": "4 lutas",
+    "events": "1 eventos"
+  },
+  "Raiden R/C": {
+    "record": null,
+    "winrate": null,
+    "elo": null,
+    "rank": null,
+    "podiums": null,
+    "medals": null,
+    "fights": null,
+    "events": null
+  },
+  "RagnarHockey": {
+    "record": "14V - 17D",
+    "winrate": "45% vitórias",
+    "elo": null,
+    "rank": "#22 de 35",
+    "podiums": "6 pódios em 7 eventos",
+    "medals": "1 Ouro, 4 Prata, 1 Bronze",
+    "fights": "31 lutas",
+    "events": "7 eventos"
+  },
+  "LEGOberto": {
+    "record": "25V - 24D",
+    "winrate": "51% vitórias",
+    "elo": "1498",
+    "rank": "#108 de 374",
+    "podiums": "1 pódios em 13 eventos",
+    "medals": "0 Ouro, 1 Prata, 0 Bronze",
+    "fights": "49 lutas",
+    "events": "12 eventos"
+  },
+  "7-Zippi": {
+    "record": "27V - 22D",
+    "winrate": "55% vitórias",
+    "elo": "1475",
+    "rank": "#160 de 374",
+    "podiums": "1 pódios em 12 eventos",
+    "medals": "0 Ouro, 0 Prata, 1 Bronze",
+    "fights": "49 lutas",
+    "events": "11 eventos"
+  },
+  "Fúria da Noite (R/C)": {
+    "record": null,
+    "winrate": null,
+    "elo": null,
+    "rank": null,
+    "podiums": null,
+    "medals": null,
+    "fights": null,
+    "events": null
+  },
+  "Frankie": {
+    "record": "3V - 6D",
+    "winrate": "33% vitórias",
+    "elo": "1464",
+    "rank": "#322 de 374",
+    "podiums": null,
+    "medals": null,
+    "fights": "9 lutas",
+    "events": "3 eventos"
+  }
+}

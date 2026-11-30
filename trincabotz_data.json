@@ -1,0 +1,113 @@
+{
+  "team": {
+    "name": "Trincabotz CEFET-MG",
+    "institution": "Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG)",
+    "campus": "Campus II - Av. Amazonas, 7675, Nova Gameleira, Belo Horizonte - MG",
+    "foundation_year": 2004,
+    "slogan": "Beware of the dog!",
+    "description": "O Trincabotz é a equipe de robótica aplicada à competição do CEFET-MG. Desde 2004, projeta, constrói e pilota robôs de alta performance para os maiores torneios nacionais e internacionais, formando engenheiros e líderes nas áreas de mecânica, eletrônica e gestão.",
+    "email": "equipe@trincabotz.com.br",
+    "phone": "(31) 98973-1976",
+    "captain": {
+      "name": "Rian Victor",
+      "role": "Capitão Geral",
+      "course": "Engenharia Elétrica - CEFET-MG",
+      "member_since": "2024"
+    },
+    "metrics": {
+      "since": 2004,
+      "national_rank": "5ª maior equipe do Brasil",
+      "trophies": "+100 Troféus conquistados",
+      "social_actions": "Dezenas de ações sociais"
+    },
+    "links": {
+      "instagram": "https://www.instagram.com/trincabotz/",
+      "youtube": "https://www.youtube.com/user/trincabotz",
+      "facebook": "https://www.facebook.com/trincabotzcefetmg/?locale=pt_BR",
+      "ps": "https://ps.trincabotz.com.br/"
+    }
+  },
+  "celeritas": {
+    "name": "Celeritas",
+    "category": "Seguidor de Linha Autônomo",
+    "type": "Autônomo",
+    "specs": {
+      "mcu": "STM32G473VET6 (ARM Cortex-M4 @ 170 MHz)",
+      "sensors": "15 sensores de reflectância frontais + sensores laterais esquerdo e direito",
+      "odometry": "IMU LSM6DSRX + Encoders magnéticos MA702",
+      "features": [
+        "Mapeamento e gravação em memória Flash interna",
+        "Modo corrida sem leitura direta da linha",
+        "Telemetria Bluetooth UART",
+        "Preparação para sistema de sucção (fan/downforce)"
+      ]
+    },
+    "description": "A Celeritas é um robô autônomo da categoria seguidor de linha, desenvolvido como um avanço tecnológico em relação aos projetos anteriores da equipe, incorporando novos sensores, uma arquitetura de controle mais sofisticada e a futura integração de um sistema de sucção. O robô conta com 15 sensores de reflectância frontais para a leitura da pista, além de sensores laterais esquerdos e direito para a identificação das marcações de curva e de início e fim de percurso.\n\nPara a localização, o projeto utiliza encoders magnéticos MA702 acoplados ao eixo dos motores, combinados a uma IMU LSM6DSRX, permitindo o cálculo contínuo de posição, orientação e velocidade por odometria. Essa fusão de sensores é o que viabiliza, futuramente, a corrida autônoma sem leitura direta da linha.\nPara o controle, emprega-se o microcontrolador STM32G473VET6 (ARM Cortex-M4, 170 MHz), cujo código é organizado em dois modos principais: mapeamento e corrida. No mapeamento, o robô percorre a pista seguindo a linha e registra os pontos de trajetória diretamente na memória Flash interna. Na corrida, ele utilizará esses dados para calcular as velocidades máximas por seção e reproduzir o trajeto sem olhar para a pista. Para a comunicação e a captura de dados, utiliza-se um módulo Bluetooth integrado via UART.",
+    "image": "https://static.wixstatic.com/media/cd5752_949eda8ed09443328165cb2ccb3613eb~mv2.jpeg"
+  },
+  "combat_robots": [
+    {
+      "name": "Asterion",
+      "category": "Lightweight",
+      "weight": "27.2 kg (60 lb)",
+      "weapon": "Disco Vertical de Alta Rotação",
+      "status": "Ativo / Campeão"
+    },
+    {
+      "name": "Cáragor",
+      "category": "Lightweight",
+      "weight": "27.2 kg (60 lb)",
+      "weapon": "Tambor / Barra de Impacto",
+      "status": "Ativo"
+    },
+    {
+      "name": "Cronos",
+      "category": "Middleweight",
+      "weight": "54.4 kg (120 lb)",
+      "weapon": "Tambor de Impacto Brutal",
+      "status": "Legado de Combate"
+    },
+    {
+      "name": "F-18",
+      "category": "Featherweight",
+      "weight": "13.6 kg (30 lb)",
+      "weapon": "Disco Rotativo / Rampa",
+      "status": "Ativo"
+    },
+    {
+      "name": "Orthus",
+      "category": "Hobbyweight",
+      "weight": "5.44 kg (12 lb)",
+      "weapon": "Tambor Rotativo",
+      "status": "Ativo"
+    },
+    {
+      "name": "Excalihub",
+      "category": "Beetleweight",
+      "weight": "1.36 kg (3 lb)",
+      "weapon": "Lâmina Vertical / Disco",
+      "status": "Ativo"
+    },
+    {
+      "name": "ArrogAnt",
+      "category": "Antweight",
+      "weight": "454 g (1 lb)",
+      "weapon": "Lâmina / Rampa",
+      "status": "Ativo"
+    },
+    {
+      "name": "Asterin",
+      "category": "Antweight",
+      "weight": "454 g (1 lb)",
+      "weapon": "Disco Rotativo",
+      "status": "Ativo"
+    },
+    {
+      "name": "Plankton",
+      "category": "Fairyweight",
+      "weight": "150 g",
+      "weapon": "Micro Tambor",
+      "status": "Ativo"
+    }
+  ]
+}

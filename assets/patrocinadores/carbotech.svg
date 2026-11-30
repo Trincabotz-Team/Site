@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 76">
+  <defs>
+    <mask id="carbotech-stencil">
+      <rect width="276" height="76" fill="#FFFFFF"/>
+      <rect x="0" y="31" width="276" height="3" fill="#000000"/>
+    </mask>
+  </defs>
+  <text x="6" y="45" fill="#FFFFFF" mask="url(#carbotech-stencil)" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="45" font-weight="500" letter-spacing="0.4">carbotech</text>
+  <text x="266" y="67" text-anchor="end" fill="#FFFFFF" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="500" letter-spacing="0.2">soluções em desgaste</text>
+</svg>

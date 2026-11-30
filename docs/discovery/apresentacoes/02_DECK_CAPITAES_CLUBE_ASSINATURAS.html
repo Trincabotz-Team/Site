@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deck 02 · Estudo &amp; Proposta Clube Trinca de Assinaturas — Trincabotz UFCI-MG</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Orbitron:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0B0F1C;
+    --surface: #13192E;
+    --surface-2: #1A223D;
+    --border: #263154;
+    --red: #D62429;
+    --red-soft: rgba(214, 36, 41, 0.14);
+    --green: #10B981;
+    --blue: #3B82F6;
+    --amber: #F59E0B;
+    --purple: #8B5CF6;
+    --text: #F1F5F9;
+    --muted: #94A3B8;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    height: 100%; background: #05070E; color: var(--text);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    overflow: hidden;
+  }
+  .stage { width: 100vw; height: 100vh; display: flex; align-items: center; justify-content: center; padding: 16px 16px 64px; }
+  .slide {
+    display: none;
+    width: min(96vw, calc((100vh - 84px) * 16 / 9));
+    aspect-ratio: 16 / 9;
+    background: radial-gradient(circle at 88% 10%, rgba(214,36,41,0.13), transparent 38%),
+                linear-gradient(155deg, #0E1325 0%, #090D18 100%);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 34px 44px 30px;
+    position: relative;
+    overflow: hidden;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 28px 80px rgba(0,0,0,0.65);
+  }
+  .slide.active { display: flex; }
+  .slide::before {
+    content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px;
+    background: linear-gradient(90deg, var(--red) 0%, #FF5B5E 45%, transparent 100%);
+  }
+  .s-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+  .eyebrow {
+    font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.14em;
+    text-transform: uppercase; color: #F87171; font-weight: 700;
+  }
+  .badge-pill {
+    font-family: 'JetBrains Mono', monospace; font-size: 10.5px; color: var(--muted);
+    background: rgba(255,255,255,0.04); border: 1px solid var(--border);
+    padding: 4px 10px; border-radius: 999px;
+  }
+  h1, h2 { font-family: 'Orbitron', 'Inter', sans-serif; letter-spacing: 0.02em; line-height: 1.15; }
+  h1 { font-size: clamp(26px, 3vw, 39px); font-weight: 800; }
+  h2 { font-size: clamp(18px, 1.95vw, 26px); font-weight: 800; margin-bottom: 5px; }
+  .subtitle { color: var(--muted); font-size: clamp(12px, 1.05vw, 14.5px); line-height: 1.42; }
+
+  .s-body { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 13px; min-height: 0; }
+  .s-foot {
+    display: flex; justify-content: space-between; align-items: center;
+    border-top: 1px solid rgba(255,255,255,0.08); padding-top: 9px; margin-top: 9px;
+    font-size: 11px; color: var(--muted); font-family: 'JetBrains Mono', monospace;
+  }
+  .accent { color: var(--red); } .green { color: var(--green); } .amber { color: var(--amber); } .blue { color: #60A5FA; }
+
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; min-height: 0; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 13px; min-height: 0; }
+  .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 11px; min-height: 0; }
+  .grid-5 { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; min-height: 0; }
+
+  .card {
+    background: rgba(19, 25, 46, 0.88); border: 1px solid var(--border);
+    border-radius: 10px; padding: 13px 15px; display: flex; flex-direction: column; gap: 6px;
+  }
+  .card-red { border-color: rgba(214,36,41,0.55); background: linear-gradient(160deg, rgba(214,36,41,0.13), rgba(19,25,46,0.92)); }
+  .card-green { border-color: rgba(16,185,129,0.5); background: linear-gradient(160deg, rgba(16,185,129,0.11), rgba(19,25,46,0.92)); }
+  .card-amber { border-color: rgba(245,158,11,0.55); background: linear-gradient(160deg, rgba(245,158,11,0.11), rgba(19,25,46,0.92)); }
+  .kpi { font-family: 'Orbitron', sans-serif; font-size: clamp(20px, 2.1vw, 30px); font-weight: 800; }
+  .card h3 { font-size: 13px; font-weight: 700; color: var(--text); }
+  .card p, .card li { font-size: 11.6px; color: #CBD5E1; line-height: 1.4; }
+  .card ul { padding-left: 15px; display: flex; flex-direction: column; gap: 4px; }
+
+  .chart-wrap {
+    flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center;
+    background: #0B0F1C; border: 1px solid var(--border); border-radius: 10px; padding: 8px;
+  }
+  .chart-wrap img { max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 6px; }
+  .print-card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+    overflow: hidden; display: flex; flex-direction: column; min-height: 0;
+  }
+  .print-card img { width: 100%; height: 185px; object-fit: cover; object-position: top; border-bottom: 1px solid var(--border); }
+  .print-card .cap { padding: 10px 12px; font-size: 11.4px; line-height: 1.4; color: #CBD5E1; }
+  .print-card .cap strong { color: var(--text); display: block; margin-bottom: 3px; font-size: 12.2px; }
+
+  /* Tier cards */
+  .tier {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+    padding: 12px 13px; display: flex; flex-direction: column; justify-content: space-between; gap: 8px;
+  }
+  .tier.featured { border: 2px solid var(--red); background: linear-gradient(175deg, rgba(214,36,41,0.16), #12182C 55%); }
+  .tier .t-name { font-family: 'Orbitron', sans-serif; font-size: 12.5px; font-weight: 800; color: #FFF; }
+  .tier .t-weight { font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--muted); }
+  .tier .t-price { font-family: 'Orbitron', sans-serif; font-size: 22px; font-weight: 900; color: #FFF; margin: 4px 0; }
+  .tier .t-price span { font-size: 11px; color: var(--muted); font-family: 'Inter', sans-serif; font-weight: 500; }
+  .tier ul { padding-left: 14px; display: flex; flex-direction: column; gap: 4px; }
+  .tier li { font-size: 10.9px; color: #CBD5E1; line-height: 1.35; }
+  .tier .margin-bar {
+    font-family: 'JetBrains Mono', monospace; font-size: 10.5px; font-weight: 700;
+    color: #6EE7B7; background: rgba(16,185,129,0.12); border: 1px solid rgba(16,185,129,0.35);
+    padding: 4px 8px; border-radius: 6px; text-align: center;
+  }
+
+  /* Personas */
+  .persona {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+    padding: 11px 12px; display: flex; flex-direction: column; justify-content: space-between; gap: 7px;
+  }
+  .persona .p-tag { font-family: 'JetBrains Mono', monospace; font-size: 9.8px; color: #FCA5A5; text-transform: uppercase; font-weight: 700; }
+  .persona h3 { font-size: 12.5px; line-height: 1.25; }
+  .persona p { font-size: 10.8px; color: #CBD5E1; line-height: 1.35; }
+  .persona .wtp {
+    font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 700; color: #6EE7B7;
+    border-top: 1px solid var(--border); padding-top: 6px;
+  }
+
+  /* Cover */
+  .cover-layout { display: grid; grid-template-columns: 1.35fr 0.65fr; gap: 26px; align-items: center; height: 100%; }
+  .cover-tag {
+    display: inline-block; background: var(--red-soft); border: 1px solid var(--red);
+    color: #FCA5A5; font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 700;
+    padding: 5px 12px; border-radius: 999px; margin-bottom: 16px; letter-spacing: 0.1em;
+  }
+  .author-box {
+    margin-top: 22px; padding: 14px 18px; border-left: 3px solid var(--red);
+    background: rgba(255,255,255,0.03); border-radius: 0 8px 8px 0; font-size: 13px; line-height: 1.5;
+  }
+
+  /* Controls */
+  .controls {
+    position: fixed; bottom: 0; left: 0; right: 0; height: 52px;
+    background: rgba(11,15,28,0.95); border-top: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: space-between; padding: 0 22px; z-index: 50;
+  }
+  .progress-track { position: absolute; top: 0; left: 0; right: 0; height: 2px; background: #1E293B; }
+  .progress-fill { height: 100%; background: var(--red); transition: width 0.25s ease; }
+  .ctrl-group { display: flex; align-items: center; gap: 8px; }
+  .btn {
+    background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
+    padding: 6px 12px; border-radius: 6px; font-size: 12px; font-weight: 600; cursor: pointer;
+  }
+  .btn:hover { border-color: var(--red); background: #232D50; }
+  .btn-red { background: var(--red); border-color: var(--red); color: #FFF; }
+  .counter { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--muted); min-width: 68px; text-align: center; }
+
+  .notes-drawer {
+    position: fixed; bottom: 52px; left: 50%; transform: translateX(-50%);
+    width: min(920px, 94vw); background: rgba(10,14,26,0.97);
+    border: 1px solid var(--red); border-bottom: none; border-radius: 10px 10px 0 0;
+    padding: 14px 20px; display: none; z-index: 60; box-shadow: 0 -10px 40px rgba(0,0,0,0.6);
+  }
+  .notes-drawer.open { display: block; }
+  .notes-drawer .ntitle { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #FCA5A5; text-transform: uppercase; margin-bottom: 5px; }
+  .notes-drawer p { font-size: 13px; color: #E2E8F0; line-height: 1.5; }
+
+  @media print {
+    html, body { overflow: visible; background: #0B0F1C; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .controls, .notes-drawer { display: none !important; }
+    .stage { display: block; padding: 0; height: auto; }
+    .slide { display: flex !important; width: 100vw; height: 100vh; border-radius: 0; border: none; page-break-after: always; box-shadow: none; }
+  }
+  @page { size: landscape; margin: 0; }
+</style>
+</head>
+<body>
+
+<main class="stage" id="deck">
+
+  <!-- SLIDE 1: COVER -->
+  <section class="slide active" data-notes="Neste segundo deck, entramos a fundo no modelo de negócio de Planos de Assinatura para Equipes de Competição. Mapeamos como equipes brasileiras e globais operam — incluindo nossa vizinha de prédio no NEAC, a Fórmula CEFAST — comparamos taxas reais de gateways, definimos 5 personas do Trincabotz e desenhamos a proposta do Clube Trinca com projeção financeira de 12 meses.">
+    <div class="s-top">
+      <span class="eyebrow">TRINCABOTZ UFCI-MG · NEAC · ESTUDO DE NEGÓCIO</span>
+      <span class="badge-pill">DECK 02 DE 02 · CLUBE DE ASSINATURAS PF</span>
+    </div>
+    <div class="s-body">
+      <div class="cover-layout">
+        <div>
+          <span class="cover-tag">DISCOVERY DE NEGÓCIO · PERSONAS · UNIT ECONOMICS</span>
+          <h1><span class="accent">CLUBE TRINCA</span>: RECEITA RECORRENTE PF</h1>
+          <p class="subtitle" style="margin-top:14px; font-size:15px;">
+            Estudo completo de mercado sobre clubes de assinatura em equipes universitárias de competição — o que funciona, armadilhas de margem, pagamentos (Pix Automático), governança UFCI-MG, 5 personas e proposta pronta para lançamento em 90 dias.
+          </p>
+          <div class="author-box">
+            <strong>Apresentação: João Gabriel</strong> — Área de Gestão e Marketing<br>
+            <span style="color:var(--muted);">Audiência: Capitania Geral &amp; Diretoria Financeira / Técnica · Nov/2026</span>
+          </div>
+        </div>
+        <div class="card card-green" style="gap:12px; padding:20px;">
+          <div class="eyebrow green">POTENCIAL REALISTA (ANO 1)</div>
+          <div><div class="kpi green">R$ 36,5k</div><p>Caixa líquido acumulado em 12 meses (122 assinantes ao M12)</p></div>
+          <div style="border-top:1px solid var(--border); padding-top:10px;"><div class="kpi">&gt;82%</div><p>Margem líquida protegida em TODAS as faixas (regra anti-churn)</p></div>
+          <div style="border-top:1px solid var(--border); padding-top:10px;"><div class="kpi accent">3,2%</div><p>Taxa média via Asaas/Stripe vs. 13% APOIA.se e 30% YouTube</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="s-foot">
+      <span>TRINCABOTZ UFCI-MG · #GOTRINCA</span>
+      <span>Use ← → para navegar · Tecla [N] Notas · [F] Tela Cheia</span>
+    </div>
+  </section>
+
+  <!-- SLIDE 2: WHY SUBSCRIPTIONS ALONGSIDE B2B -->
+  <section class="slide" data-notes="Por que criar um clube de assinaturas se já temos cotas B2B? Porque o B2B é excelente para aportes grandes, mas é lento e sazonal. Já a oficina precisa de caixa todo mês para LiPo, ESC, usinagem, Hardox e viagens. E o melhor: apenas 20% das grandes equipes brasileiras operam apoio PF bem feito — na robótica de combate, temos um oceano azul!">
+    <div class="s-top">
+      <span class="eyebrow">01 · POR QUE RECEITA RECORRENTE PF?</span>
+      <span class="badge-pill">SEGUNDO PILAR FINANCEIRO</span>
+    </div>
+    <div class="s-body">
+      <h2>Blindando o Fluxo de Caixa da Oficina o Ano Inteiro</h2>
+      <div class="grid-3" style="flex:1;">
+        <div class="card card-red">
+          <div class="eyebrow">A DOR DO MODELO 100% B2B</div>
+          <h3>Ciclo Lento &amp; Sazonalidade</h3>
+          <ul>
+            <li>Patrocínios corporativos (R$ 4k–R$ 16k+) levam <strong>3 a 6 meses</strong> para fechar e dependem de orçamento anual das empresas.</li>
+            <li>A oficina tem urgências mensais: baterias LiPo, ESCs queimados pós-luta, fresas CNC, Hardox e taxas de inscrição RCX.</li>
+            <li>Sem verba recorrente, a equipe depende de vaquinhas emergenciais às vésperas da viagem.</li>
+          </ul>
+        </div>
+        <div class="card card-green">
+          <div class="eyebrow green">O PAPEL DO CLUBE PF (MRR)</div>
+          <h3>Capital de Giro Previsível</h3>
+          <ul>
+            <li>Receita mensal recorrente (<strong>MRR</strong>) cai automaticamente todo mês, inclusive em férias e pré-temporada.</li>
+            <li><strong>Não concorre com B2B:</strong> atua na faixa de R$ 15 a R$ 150/mês para Alumni, Pais, Fãs e PMEs locais.</li>
+            <li>Cria comunidade ativa que amplifica alcance orgânico e valoriza ainda mais as cotas corporativas!</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="eyebrow blue">NOSSA VANTAGEM INJUSTA</div>
+          <h3>Por Que o Trincabotz Converte?</h3>
+          <ul>
+            <li><strong>22 anos de legado (2004–2026):</strong> centenas de Alumni hoje engenheiros bem remunerados.</li>
+            <li><strong>+23.500 views/mês</strong> e <strong>94 troféus oficiais</strong> (esporte visual com altíssimo apelo emocional!).</li>
+            <li><strong>Ativo exclusivo:</strong> peças danificadas em luta viram <em>Relíquias de Combate</em> a custo zero!</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="s-foot"><span>DECK 02 · CLUBE TRINCA DE ASSINATURAS</span><span>02 / 12</span></div>
+  </section>
+
+  <!-- SLIDE 3: FORMULA CEFAST CASE STUDY (NEAC NEIGHBOR!) -->
+  <section class="slide" data-notes="Este slide é o mais revelador de toda a pesquisa. Literalmente no prédio ao lado, nossa irmã de NEAC, a Fórmula CEFAST, já opera uma plataforma de sócios com 4 planos de R$ 14,90 a R$ 99,90 nomeados por cilindrada. Isso valida 100% a demanda local! MAS descobrimos uma armadilha financeira séria no modelo deles: dar camisa e caixas de RedBull sem regra de carência/fidelidade cria risco de prejuízo se o assinante cancelar no mês 2. Nós vamos aprender com eles e fazer melhor!">
+    <div class="s-top">
+      <span class="eyebrow">02 · BENCHMARK NO PRÓPRIO PRÉDIO (NEAC)</span>
+      <span class="badge-pill">FÓRMULA CEFAST · /SOCIOS</span>
+    </div>
+    <div class="s-body">
+      <h2>Caso Real Ao Lado de Casa: Fórmula CEFAST (UFCI-MG)</h2>
+      <div class="grid-2" style="flex:1; grid-template-columns:1.25fr 0.75fr; align-items:stretch;">
+        <div class="chart-wrap" style="padding:6px;">
+          <img src="../assets/prints/sub_formulacefast_planos.png" alt="Planos Fórmula CEFAST">
+        </div>
+        <div style="display:flex; flex-direction:column; gap:12px;">
+          <div class="card card-green" style="flex:1;">
+            <div class="eyebrow green">O QUE ELES ACERTARAM</div>
+            <ul>
+              <li><strong>Nomenclatura nativa:</strong> <code>150cc → 1200cc</code> (no Trincabotz: <strong>Categorias de Peso</strong>!).</li>
+              <li><strong>Escada de preço local validada:</strong> R$ 14,90 · R$ 29,90 · R$ 49,90 · R$ 99,90.</li>
+              <li><strong>Cross-sell com Loja:</strong> 5% a 20% OFF + <em>Nome no Carro</em> + <em>Voltinha no Carro</em>.</li>
+            </ul>
+          </div>
+          <div class="card card-amber" style="flex:1;">
+            <div class="eyebrow amber">ARMADILHA QUE VAMOS EVITAR</div>
+            <ul>
+              <li><strong>Risco de Arbitragem de Churn:</strong> entregar Kit + Camisa + 1–5 cx RedBull em plano mensal <strong>sem carência mínima</strong> gera prejuízo se o sócio cancelar no Mês 1/2!</li>
+              <li><strong>Nossa solução:</strong> brindes físicos só liberam no <strong>6º mês acumulado</strong> ou no <strong>Plano Anual à vista</strong>.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="s-foot"><span>AÇÃO SEMANA 1: REUNIÃO DE BENCHMARK INTERNO COM A GESTÃO DA FÓRMULA CEFAST</span><span>03 / 12</span></div>
+  </section>
+
+  <!-- SLIDE 4: REAL MARKET BENCHMARKS (APOIA.SE, PATREON, MERCH) -->
+  <section class="slide" data-notes="Além da Fórmula CEFAST, auditamos campanhas reais no APOIA.se, o Patreon da Team Witch Doctor do BattleBots e a loja da Unicamp E-Racing. A lição mais dura veio do APOIA.se: FRC 5800 tem só 1 apoiador, FRC 1772 tem zero e Escuderia UFJF encerrou. Por quê? Porque colocar link em plataforma sem distribuição ativa e sem postar no mural mata o clube — além de pagar 13% de taxa. Já a Witch Doctor prova que benefícios 100% digitais têm 90% de margem e o plano anual com 10% OFF segura retenção.">
+    <div class="s-top">
+      <span class="eyebrow">03 · O QUE FUNCIONA E O QUE MORRE NO MERCADO</span>
+      <span class="badge-pill">DADOS REAIS AUDITADOS</span>
+    </div>
+    <div class="s-body">
+      <h2>Lições Empíricas: APOIA.se vs. BattleBots vs. Loja Própria</h2>
+      <div class="grid-3" style="flex:1;">
+        <div class="print-card" style="border-color:rgba(245,158,11,0.55);">
+          <img src="../assets/prints/sub_apoia_frc5800_tiers.png" alt="APOIA.se FRC 5800">
+          <div class="cap">
+            <strong class="amber">APOIA.se · FRC 5800 / FRC 1772 / UFJF</strong>
+            Faixas R$ 1–R$ 50 · Taxa <strong>13%</strong>.<br>
+            Realidade: <code>FRC 5800</code> tem <strong>1 apoiador (R$ 50/mês)</strong>; <code>FRC 1772</code> tem <strong>0</strong> (0 posts no mural). <em>Lição: sem tráfego próprio e ritual mensal, campanha morre!</em>
+          </div>
+        </div>
+        <div class="print-card" style="border-color:rgba(16,185,129,0.55);">
+          <img src="../assets/prints/sub_patreon_witchdoctor_tiers.png" alt="Team Witch Doctor Patreon">
+          <div class="cap">
+            <strong class="green">BattleBots · Team Witch Doctor (Patreon)</strong>
+            Planos <strong>R$ 32,50 · R$ 62,50 · R$ 155/mês</strong> (10% OFF anual + opção <em>Presentear assinatura</em>).<br>
+            100% entregas digitais (créditos, bastidores, chat) = <strong>custo marginal zero</strong>!
+          </div>
+        </div>
+        <div class="print-card" style="border-color:rgba(59,130,246,0.55);">
+          <img src="../assets/prints/sub_unicamp_produtos.png" alt="Unicamp E-Racing Produtos">
+          <div class="cap">
+            <strong class="blue">Unicamp E-Racing · Loja por Lotes</strong>
+            Camisetas R$ 60 · Ecobag R$ 15 · Chaveiro R$ 8 · Botton R$ 5 com <strong>estoque exibido</strong> (12–15 un.).<br>
+            <em>Modelo perfeito para integrar como desconto exclusivo de sócios!</em>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="s-foot"><span>BENCHMARK BR: TICKET MÉDIO R$ 15–35 (MASSA) A R$ 45+ (ALUMNI) · CHURN SAUDÁVEL &lt; 5%/MÊS</span><span>04 / 12</span></div>
+  </section>
+
+  <!-- SLIDE 5: GATEWAYS COMPARISON CHART -->
+  <section class="slide" data-notes="Na escolha de pagamento, os números são contundentes: APOIA.se e Catarse comem 13% e o YouTube come 30%. Com gateway próprio em CNPJ (Asaas com Pix Automático do Banco Central + Cartão D+32, ou Stripe Pix a 1,19% nos planos menores), nossa taxa cai para ~3,2% na média. Em R$ 50 mil/ano brutos, isso significa R$ 4.900 a mais no caixa da equipe só por escolher o gateway certo!">
+    <div class="s-top">
+      <span class="eyebrow">04 · ARQUITETURA DE PAGAMENTOS &amp; TAXAS REAIS</span>
+      <span class="badge-pill">PIX AUTOMÁTICO · CARTÃO · GATEWAYS 2025/2026</span>
+    </div>
+    <div class="s-body">
+      <div class="chart-wrap">
+        <img src="../assets/charts/chart_04_gateway_fees_comparison.png" alt="Comparativo de Taxas de Gateways">
+      </div>
+    </div>
+    <div class="s-foot"><span>ECONOMIA REAL: ~R$ 4.900/ANO A CADA R$ 50K ARRECADADOS USANDO ASAAS/STRIPE VS. APOIA.SE</span><span>05 / 12</span></div>
+  </section>
+
+  <!-- SLIDE 6: LEGAL & FISCAL GOVERNANCE -->
+  <section class="slide" data-notes="Como equipe de instituição federal (UFCI-MG), governança fiscal é inegociável: nunca podemos rodar assinatura mensal na conta CPF de um aluno (gera imposto de renda de até 27,5% pro estudante e quebra na troca de gestão). Mapeamos os 3 caminhos legais — começando já na semana 1 conversando com a Fórmula CEFAST e a Fundação CEFETMINAS, tendo a Associação Sem Fins Lucrativos dos Amigos do Trincabotz como padrão definitivo.">
+    <div class="s-top">
+      <span class="eyebrow">05 · GOVERNANÇA JURÍDICO-FISCAL (UFCI-MG / NEAC)</span>
+      <span class="badge-pill">COMPLIANCE &amp; PERPETUIDADE</span>
+    </div>
+    <div class="s-body">
+      <h2>Como Receber Assinaturas PF com 100% de Segurança Legal</h2>
+      <div class="card card-red" style="padding:10px 16px; flex-direction:row; align-items:center; justify-content:space-between;">
+        <p><strong class="accent">REGRA DE OURO DE COMPLIANCE:</strong> Nunca usar conta bancária/CPF pessoal de membro para cobranças recorrentes (risco de IRPF 27,5%, malha fina e descontinuidade entre gestões).</p>
+      </div>
+      <div class="grid-3" style="flex:1;">
+        <div class="card">
+          <span class="eyebrow blue">CAMINHO A · CONSULTA MÊS 1</span>
+          <h3>Fundação CEFETMINAS</h3>
+          <p>Braço de apoio oficial do CEFET/UFCI-MG (desde 1994) para gestão de projetos de extensão e captação externa.</p>
+          <ul>
+            <li><strong>Prós:</strong> Blindagem institucional imediata; dispensa criar CNPJ novo.</li>
+            <li><strong>Checar:</strong> Taxa administrativa, suporte a API de assinatura (Asaas) e agilidade para compras pequenas de oficina.</li>
+          </ul>
+        </div>
+        <div class="card card-green">
+          <span class="eyebrow green">CAMINHO B · PADRÃO-OURO DEFINITIVO</span>
+          <h3>Associação Amigos do Trincabotz</h3>
+          <p>Associação civil sem fins lucrativos (CNPJ próprio com conselho de Alumni + Capitania atual) — modelo usado por Poli-USP e EESC-USP.</p>
+          <ul>
+            <li><strong>Prós:</strong> Conta PJ gratuita no <strong>Asaas/Stripe</strong>, isenção fiscal sobre mensalidades associativas, compra em 24h e continuidade perpétua!</li>
+            <li><strong>Custo:</strong> Contabilidade simples (ou parceira via permuta!).</li>
+          </ul>
+        </div>
+        <div class="card card-amber">
+          <span class="eyebrow amber">CAMINHO C · ATALHO DE VALIDAÇÃO</span>
+          <h3>Benchmark Fórmula CEFAST / MVP</h3>
+          <p>Antes de gastar meses em burocracia, entender exatamente qual CNPJ/estrutura a equipe irmã já usa no NEAC para o <code>/socios</code>.</p>
+          <ul>
+            <li>Se já houver guarda-chuva operacional no ecossistema NEAC, aceleramos o go-live em 60 dias.</li>
+            <li>Alternativa temporária: piloto curto validando 30 fundadores antes de escalar.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="s-foot"><span>PRESTAÇÃO DE CONTAS TRIMESTRAL PÚBLICA = BLINDAGEM JURÍDICA + RETENÇÃO DE SÓCIOS</span><span>06 / 12</span></div>
+  </section>
+
+  <!-- SLIDE 7: 5 PERSONAS -->
+  <section class="slide" data-notes="Quem de fato vai pagar todo mês pelo Clube Trinca? Mapeamos 5 personas reais do nosso ecossistema. Reparem no equilíbrio: o Alumni engenheiro e o Microempresário puxam o ticket médio para cima (R$ 75 a R$ 150 ou anual de R$ 1.200), Pais e Educadores formam a base fiel intermediária (R$ 35–R$ 75) e os Fãs/Makers das redes e arenas trazem volume na porta de entrada (R$ 15–R$ 35).">
+    <div class="s-top">
+      <span class="eyebrow">06 · ESTUDO DE PERSONAS DO TRINCABOTZ</span>
+      <span class="badge-pill">5 SEGMENTOS · CANAIS &amp; DISPOSIÇÃO A PAGAR</span>
+    </div>
+    <div class="s-body">
+      <h2>Quem Vai Assinar o Clube Trinca — e Por Quê</h2>
+      <div class="grid-5" style="flex:1;">
+        <div class="persona" style="border-color:rgba(16,185,129,0.5);">
+          <div>
+            <div class="p-tag green">PERSONA 1 · ALUMNI</div>
+            <h3>Rafael, Ex-Trinca Engenheiro</h3>
+            <p style="margin-top:6px;">26–42 anos · Indústria/Tech. Quer retribuir à equipe que moldou sua carreira, mas não tem tempo. Ama transparência e pagamento único anual.</p>
+            <p style="margin-top:5px; color:#94A3B8;"><strong>Canal:</strong> LinkedIn · WhatsApp Ex-Membros</p>
+          </div>
+          <div class="wtp">R$ 75–150/mês<br>ou R$ 1.200/ano</div>
+        </div>
+        <div class="persona">
+          <div>
+            <div class="p-tag">PERSONA 2 · FAMÍLIA</div>
+            <h3>Márcia &amp; Carlos, Orgulho de Casa</h3>
+            <p style="margin-top:6px;">44–62 anos · Pais e familiares dos membros. Querem apoiar viagens seguras, vestir a camiseta oficial e ver o nome da família no robô.</p>
+            <p style="margin-top:5px; color:#94A3B8;"><strong>Canal:</strong> WhatsApp · Campus</p>
+          </div>
+          <div class="wtp">R$ 35–75/mês</div>
+        </div>
+        <div class="persona">
+          <div>
+            <div class="p-tag blue">PERSONA 3 · FÃ / MAKER</div>
+            <h3>Lucas, Entusiasta de Combate</h3>
+            <p style="margin-top:6px;">16–27 anos · Fã de RCX/BattleBots e makers. Ama bastidores de Hardox, enquetes de robôs, adesivos e <strong>Relíquias de Combate</strong>.</p>
+            <p style="margin-top:5px; color:#94A3B8;"><strong>Canal:</strong> Reels · YouTube · Box RCX</p>
+          </div>
+          <div class="wtp">R$ 15–35/mês</div>
+        </div>
+        <div class="persona">
+          <div>
+            <div class="p-tag" style="color:#C4B5FD;">PERSONA 4 · EDUCAÇÃO</div>
+            <h3>Prof. Eduardo, Educador STEM</h3>
+            <p style="margin-top:6px;">32–55 anos · Professor técnico/médio. Busca CADs, guias de PCBs/segurança (Open Lab) e visitas educativas com turmas ao NEAC.</p>
+            <p style="margin-top:5px; color:#94A3B8;"><strong>Canal:</strong> SEO Blog · LinkedIn</p>
+          </div>
+          <div class="wtp">R$ 35–75/mês</div>
+        </div>
+        <div class="persona" style="border-color:rgba(245,158,11,0.5);">
+          <div>
+            <div class="p-tag amber">PERSONA 5 · PME LOCAL</div>
+            <h3>Henrique, Microempresário BH</h3>
+            <p style="margin-top:6px;">30–58 anos · Dono de usinagem/startup/oficina. Não paga cota Ouro (R$ 8k+), mas quer marca no box/site e acesso a estagiários da UFCI-MG.</p>
+            <p style="margin-top:5px; color:#94A3B8;"><strong>Canal:</strong> LinkedIn · Indicação</p>
+          </div>
+          <div class="wtp">R$ 150/mês<br>ou R$ 1.200/ano</div>
+        </div>
+      </div>
+    </div>
+    <div class="s-foot"><span>ALUMNI + FAMILIARES FORMAM O "LOTE FUNDADORES" NOS PRIMEIROS 60 DIAS</span><span>07 / 12</span></div>
+  </section>
+
+  <!-- SLIDE 8: PROPOSED TIERS (CLUBE TRINCA) -->
+  <section class="slide" data-notes="Apresento a Proposta Principal: o CLUBE TRINCA, com 4 faixas nomeadas pelas nossas categorias reais de peso de combate — Fairyweight, Antweight, Featherweight e Lightweight — mais o Passe Patrono Anual. Destaco o nosso trunfo exclusivo: Relíquias de Combate! Peças danificadas em luta que hoje viram sucata passam a ser autografadas e entregues aos sócios — custo zero e valor emocional infinito!">
+    <div class="s-top">
+      <span class="eyebrow">07 · PROPOSTA PRINCIPAL — ARQUITETURA DE PLANOS</span>
+      <span class="badge-pill">IDENTIDADE POR CATEGORIAS DE PESO</span>
+    </div>
+    <div class="s-body">
+      <h2>CLUBE TRINCA · 4 Faixas Mensais + Passe Patrono Anual</h2>
+      <div class="grid-5" style="flex:1;">
+        <div class="tier">
+          <div>
+            <div class="t-name">FAIRYWEIGHT</div>
+            <div class="t-weight">150g · 100% Digital</div>
+            <div class="t-price">R$ 15<span>/mês</span></div>
+            <ul>
+              <li>Nome no Mural do Site</li>
+              <li>Comunidade VIP (Discord/WA)</li>
+              <li>Bastidores mensais da oficina</li>
+              <li>Relatório trimestral transparente</li>
+            </ul>
+          </div>
+          <div class="margin-bar">Margem: 94,3% (R$ 14,15)</div>
+        </div>
+        <div class="tier">
+          <div>
+            <div class="t-name">ANTWEIGHT</div>
+            <div class="t-weight">1 lb · Entrada Física</div>
+            <div class="t-price">R$ 35<span>/mês</span></div>
+            <ul>
+              <li>Tudo do Fairyweight</li>
+              <li>Créditos nos vídeos YouTube</li>
+              <li><strong>10% OFF</strong> na Lojinha</li>
+              <li><strong>Kit Trinca</strong> (Adesivos + Chaveiro)*</li>
+            </ul>
+          </div>
+          <div class="margin-bar">Margem: 83,3% (R$ 29,15)</div>
+        </div>
+        <div class="tier featured">
+          <div>
+            <div class="t-name" style="color:#FCA5A5;">FEATHERWEIGHT ★</div>
+            <div class="t-weight">30 lb · Core Alumni &amp; Pais</div>
+            <div class="t-price">R$ 75<span>/mês</span></div>
+            <ul>
+              <li>Tudo do Antweight</li>
+              <li><strong>Nome gravado no robô na RCX</strong></li>
+              <li><strong>15% OFF</strong> + Acesso Open Lab</li>
+              <li><strong>Camiseta Oficial</strong>* + Sorteio de <strong>Relíquia de Combate</strong></li>
+            </ul>
+          </div>
+          <div class="margin-bar">Margem: 82,7% (R$ 62,00)</div>
+        </div>
+        <div class="tier">
+          <div>
+            <div class="t-name">LIGHTWEIGHT</div>
+            <div class="t-weight">60 lb · VIP &amp; PMEs</div>
+            <div class="t-price">R$ 150<span>/mês</span></div>
+            <ul>
+              <li>Tudo do Featherweight</li>
+              <li>Nome/Logo no Site e Banner Box</li>
+              <li><strong>20% OFF</strong> + Call c/ Capitania</li>
+              <li><strong>Relíquia Autografada garantida</strong>* + <strong>Day Experience NEAC</strong></li>
+            </ul>
+          </div>
+          <div class="margin-bar">Margem: 82,3% (R$ 123,40)</div>
+        </div>
+        <div class="tier" style="border-color:rgba(245,158,11,0.6);">
+          <div>
+            <div class="t-name amber">PATRONO ANUAL</div>
+            <div class="t-weight">Pix Único · 2 Meses OFF</div>
+            <div class="t-price">R$ 1.200<span>/ano</span></div>
+            <ul>
+              <li>Equivale a <strong>R$ 100/mês</strong></li>
+              <li>Benefícios Feather + Destaque Fundador + Divulgação de estágio</li>
+              <li><strong>Sem carência:</strong> recebe Kit + Relíquia + Day Experience na hora!</li>
+            </ul>
+          </div>
+          <div class="margin-bar">Margem: 84,7% (R$ 1.016)</div>
+        </div>
+      </div>
+      <p style="font-size:11px; color:var(--muted); text-align:center;">*Regra anti-arbitragem: brindes físicos mensais são desbloqueados após 6 meses de assinatura ativa (ou entrega imediata no ciclo anual com 2 meses grátis).</p>
+    </div>
+    <div class="s-foot"><span>DECK 02 · CLUBE TRINCA DE ASSINATURAS</span><span>08 / 12</span></div>
+  </section>
+
+  <!-- SLIDE 9: UNIT ECONOMICS CHART -->
+  <section class="slide" data-notes="Este gráfico comprova a saúde matemática da proposta. Graças à regra de carência de 6 meses (ou entrega imediata apenas no plano anual à vista) e ao gateway próprio (~3,2%), TODAS as 5 categorias entregam entre 82,3% e 94,3% de margem líquida direto para a engenharia e competições — zerando o risco de prejuízo por cancelamento precoce que vimos na Fórmula CEFAST.">
+    <div class="s-top">
+      <span class="eyebrow">08 · BLINDAGEM FINANCEIRA (UNIT ECONOMICS)</span>
+      <span class="badge-pill">MARGEM LÍQUIDA &gt; 82% EM TODOS OS PLANOS</span>
+    </div>
+    <div class="s-body">
+      <div class="chart-wrap">
+        <img src="../assets/charts/chart_05_tier_unit_economics.png" alt="Unit Economics Clube Trinca">
+      </div>
+    </div>
+    <div class="s-foot"><span>ZERO SUBSÍDIO CRUZADO · CADA ASSINANTE É LUCRATIVO DESDE O DIA 1</span><span>09 / 12</span></div>
+  </section>
+
+  <!-- SLIDE 10: 12-MONTH MRR & CUMULATIVE CHART -->
+  <section class="slide" data-notes="Traduzindo assinantes em engenharia real de oficina: no cenário Conservador (só rede quente, 48 pessoas ao mês 12), fazemos quase R$ 16 mil líquidos — paga um lote robusto de Hardox, usinagem CNC e eletrônica. No Realista (122 pessoas ao mês 12), são R$ 36,5 mil líquidos — custeia uma temporada nacional completa da RCX! E no Otimista (240 pessoas), quase R$ 70 mil — financia inclusive parte relevante de uma expedição internacional.">
+    <div class="s-top">
+      <span class="eyebrow">09 · PROJEÇÃO FINANCEIRA ANO 1 (3 CENÁRIOS)</span>
+      <span class="badge-pill">ARPU LÍQUIDO PONDERADO R$ 38,50/MÊS</span>
+    </div>
+    <div class="s-body">
+      <div class="chart-wrap">
+        <img src="../assets/charts/chart_06_mrr_arr_scenarios_12m.png" alt="Cenários 12 Meses MRR e Caixa">
+      </div>
+    </div>
+    <div class="s-foot"><span>CONSERVADOR: R$ 15,8K · REALISTA: R$ 36,5K (RCX COMPLETA) · OTIMISTA: R$ 69,5K</span><span>10 / 12</span></div>
+  </section>
+
+  <!-- SLIDE 11: ALTERNATIVES & 90-DAY PLAYBOOK -->
+  <section class="slide" data-notes="Caso os Capitães prefiram um começo ainda mais leve, trouxemos duas alternativas: Piloto Lean 100% Digital (margem de 95% sem logística de camiseta até bater 50 sócios) ou Clube Simples + Lojinha de 2 Drops por ano. Independentemente da opção, o Playbook de Lançamento em 90 dias já está pronto, começando pelo Lote Fundadores exclusivo para Alumni e Familiares.">
+    <div class="s-top">
+      <span class="eyebrow">10 · OPÇÕES DE ENTRADA &amp; PLANO DE 90 DIAS</span>
+      <span class="badge-pill">PLAYBOOK DE GESTÃO &amp; MARKETING</span>
+    </div>
+    <div class="s-body">
+      <h2>3 Formatos de Entrada + Cronograma de Lançamento (90 Dias)</h2>
+      <div class="grid-3">
+        <div class="card card-red">
+          <div class="eyebrow">OPÇÃO 1 · RECOMENDADA</div>
+          <h3>Clube Trinca Completo (4 Pesos)</h3>
+          <p>R$ 15 / 35 / 75 / 150 + Patrono Anual com carência de 6m em brindes. Máxima receita e escalada de valor.</p>
+        </div>
+        <div class="card">
+          <div class="eyebrow green">OPÇÃO 2 · PILOTO LEAN</div>
+          <h3>100% Digital (Primeiros 60 dias)</h3>
+          <p>R$ 15 / 35 / 80 sem brindes físicos (só mural, bastidores, nome no robô e sorteio Relíquia). Zero logística e 95% de margem.</p>
+        </div>
+        <div class="card">
+          <div class="eyebrow blue">OPÇÃO 3 · HÍBRIDO DROPS</div>
+          <h3>2 Planos + Lojinha Semestral</h3>
+          <p>Apenas R$ 20 e R$ 60/mês + 2 pré-vendas/ano de camisetas na Lojinha com 20% OFF para sócios.</p>
+        </div>
+      </div>
+      <div class="grid-4" style="flex:1;">
+        <div class="card">
+          <span class="eyebrow">DIAS 1–20</span>
+          <h3>Jurídico &amp; Gateway</h3>
+          <p>Reunião Fórmula CEFAST + Fundação CEFETMINAS / Associação + conta sandbox Asaas/Stripe.</p>
+        </div>
+        <div class="card">
+          <span class="eyebrow blue">DIAS 21–45</span>
+          <h3>Página &amp; Lista Quente</h3>
+          <p>Página <code>/clube</code> mobile-first + lista de 150+ Alumni e familiares + 3 vídeos curtos de oficina.</p>
+        </div>
+        <div class="card card-green">
+          <span class="eyebrow green">DIAS 46–60</span>
+          <h3>Lote Fundadores</h3>
+          <p>Abertura fechada 7 dias p/ Alumni e Pais com selo Fundador 2026. <strong>Meta: 25–40 sócios!</strong></p>
+        </div>
+        <div class="card card-amber">
+          <span class="eyebrow amber">DIAS 61–90</span>
+          <h3>Público, Arena &amp; Ritual</h3>
+          <p>Lançamento Reels/YouTube + QR Code no box + 1º Relatório Trimestral. <strong>Meta: 60+ sócios!</strong></p>
+        </div>
+      </div>
+    </div>
+    <div class="s-foot"><span>RITUAL ANTI-CHURN: 1 POST MENSAL (REAPROVEITADO DO IG) + 1 PRESTAÇÃO DE CONTAS TRIMESTRAL</span><span>11 / 12</span></div>
+  </section>
+
+  <!-- SLIDE 12: CAPTAINS APPROVAL CHECKLIST -->
+  <section class="slide" data-notes="Para sairmos da teoria para a execução ainda neste mês, deixo estas 4 decisões claras na mesa da Capitania. Com o sinal verde de vocês, a Área de Gestão e Marketing toca toda a agenda dos primeiros 20 dias e volta na próxima reunião com o jurídico validado e a página /clube pronta para revisão.">
+    <div class="s-top">
+      <span class="eyebrow">11 · CHECKLIST DE APROVAÇÃO</span>
+      <span class="badge-pill">SINAL VERDE PARA EXECUÇÃO</span>
+    </div>
+    <div class="s-body">
+      <h2>4 Decisões para Colocar o Clube Trinca de Pé</h2>
+      <div class="grid-2" style="flex:1;">
+        <div class="card card-red">
+          <span class="eyebrow">01 · MODELO DE PLANOS</span>
+          <h3>Escolher o Formato de Lançamento</h3>
+          <p>Aprovar <strong>Opção 1 (Clube Trinca 4 Pesos c/ carência 6m)</strong> ou iniciar pela <strong>Opção 2 (Piloto Lean 100% Digital até 50 assinantes)</strong>.</p>
+        </div>
+        <div class="card card-green">
+          <span class="eyebrow green">02 · FRENTE JURÍDICA &amp; GATEWAY</span>
+          <h3>Autorizar Alinhamento NEAC / Fundação</h3>
+          <p>Mandato para João Gabriel conversar com a <strong>Fórmula CEFAST</strong>, consultar a <strong>Fundação CEFETMINAS</strong> e orçar estatuto da <em>Associação Amigos do Trincabotz</em>.</p>
+        </div>
+        <div class="card" style="border-color:rgba(59,130,246,0.5);">
+          <span class="eyebrow blue">03 · ATIVOS TÉCNICOS (CUSTO ZERO)</span>
+          <h3>Liberar Relíquias, Nome no Robô &amp; Day Experience</h3>
+          <p>Validar com Mecânica/Eletrônica a reserva de peças danificadas de arena (Relíquias), espaço de nomes no chassi e 1 visita guiada semestral ao NEAC.</p>
+        </div>
+        <div class="card card-amber">
+          <span class="eyebrow amber">04 · MOBILIZAÇÃO DA EQUIPE</span>
+          <h3>Engajamento no Lote Fundadores (Dia 46)</h3>
+          <p>Compromisso de cada membro ativo apresentar o Clube a 3 pessoas próximas (família/amigos) e apoiar o mapeamento da lista de ex-membros (Alumni).</p>
+        </div>
+      </div>
+      <div class="card" style="flex-direction:row; align-items:center; justify-content:space-between; padding:11px 18px;">
+        <p style="font-size:12.5px;"><strong>João Gabriel · Área de Gestão e Marketing</strong> — Pronto para iniciar a Fase 1 imediatamente após aprovação.</p>
+        <span class="eyebrow green">PERGUNTAS &amp; DISCUSSÃO →</span>
+      </div>
+    </div>
+    <div class="s-foot"><span>TRINCABOTZ UFCI-MG · CLUBE TRINCA · ESTUDO COMPLETO EM DOCS/DISCOVERY/</span><span>12 / 12</span></div>
+  </section>
+
+</main>
+
+<div class="notes-drawer" id="notesDrawer">
+  <div class="ntitle">Notas do Apresentador (João Gabriel)</div>
+  <p id="notesText"></p>
+</div>
+
+<footer class="controls">
+  <div class="progress-track"><div class="progress-fill" id="progress"></div></div>
+  <div class="ctrl-group">
+    <span style="font-family:'Orbitron',sans-serif; font-size:12px; font-weight:800; color:#FFF;">TRINCABOTZ</span>
+    <span style="font-size:11px; color:var(--muted);">· Deck 02: Clube Trinca (Assinaturas PF)</span>
+  </div>
+  <div class="ctrl-group">
+    <button class="btn" id="prevBtn">← Anterior</button>
+    <span class="counter" id="counter">01 / 12</span>
+    <button class="btn btn-red" id="nextBtn">Próximo →</button>
+  </div>
+  <div class="ctrl-group">
+    <button class="btn" id="notesBtn">Notas [N]</button>
+    <button class="btn" id="fsBtn">Tela Cheia [F]</button>
+    <button class="btn" onclick="window.print()">Salvar PDF</button>
+  </div>
+</footer>
+
+<script>
+  const slides = Array.from(document.querySelectorAll('.slide'));
+  let idx = 0;
+  const counter = document.getElementById('counter');
+  const progress = document.getElementById('progress');
+  const notesText = document.getElementById('notesText');
+  const notesDrawer = document.getElementById('notesDrawer');
+
+  function render(n) {
+    idx = Math.max(0, Math.min(slides.length - 1, n));
+    slides.forEach((s, i) => s.classList.toggle('active', i === idx));
+    counter.textContent = `${String(idx + 1).padStart(2, '0')} / ${String(slides.length).padStart(2, '0')}`;
+    progress.style.width = `${((idx + 1) / slides.length) * 100}%`;
+    notesText.textContent = slides[idx].dataset.notes || '';
+  }
+  document.getElementById('prevBtn').onclick = () => render(idx - 1);
+  document.getElementById('nextBtn').onclick = () => render(idx + 1);
+  document.getElementById('notesBtn').onclick = () => notesDrawer.classList.toggle('open');
+  document.getElementById('fsBtn').onclick = () => {
+    if (!document.fullscreenElement) document.documentElement.requestFullscreen().catch(()=>{});
+    else document.exitFullscreen().catch(()=>{});
+  };
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); render(idx + 1); }
+    else if (e.key === 'ArrowLeft') { e.preventDefault(); render(idx - 1); }
+    else if (e.key === 'Home') render(0);
+    else if (e.key === 'End') render(slides.length - 1);
+    else if (e.key.toLowerCase() === 'n') notesDrawer.classList.toggle('open');
+    else if (e.key.toLowerCase() === 'f') document.getElementById('fsBtn').click();
+  });
+  render(0);
+</script>
+</body>
+</html>
