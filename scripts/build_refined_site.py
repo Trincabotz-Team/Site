@@ -731,6 +731,7 @@ html_content = f'''<!--
     }}
     body.theme-light .bg-surface,
     body.theme-light .bg-surface\/90,
+    body.theme-light .bg-surface\/70,
     body.theme-light .bg-surface\/50,
     body.theme-light .bg-\[\#08090C\],
     body.theme-light .bg-\[\#0D0E12\],
@@ -741,7 +742,8 @@ html_content = f'''<!--
       background-color: var(--color-surface-raised) !important;
     }}
     body.theme-light .bg-surface-raised\/90,
-    body.theme-light .bg-surface-raised\/80 {{
+    body.theme-light .bg-surface-raised\/80,
+    body.theme-light .bg-surface-raised\/60 {{
       background-color: var(--color-surface-raised) !important;
     }}
     body.theme-light .border-surface-border,
@@ -1453,9 +1455,22 @@ html_content = f'''<!--
     body.theme-light .agency-card,
     html.theme-light section .bg-surface\/90,
     body.theme-light section .bg-surface\/90,
+    html.theme-light section .bg-surface\/70,
+    body.theme-light section .bg-surface\/70,
     html.theme-light section .bg-surface,
     body.theme-light section .bg-surface {{
-      background-color: rgba(246, 248, 250, 0.84) !important;
+      background-color: rgba(255, 255, 255, 0.84) !important;
+      backdrop-filter: blur(18px) saturate(180%) !important;
+      -webkit-backdrop-filter: blur(18px) saturate(180%) !important;
+    }}
+    html.theme-light #contato .bg-surface-raised\/80,
+    body.theme-light #contato .bg-surface-raised\/80,
+    html.theme-light #contato .bg-surface-raised\/60,
+    body.theme-light #contato .bg-surface-raised\/60 {{
+      background-color: rgba(255, 255, 255, 0.92) !important;
+      backdrop-filter: blur(16px) saturate(180%) !important;
+      -webkit-backdrop-filter: blur(16px) saturate(180%) !important;
+      box-shadow: 0 4px 18px rgba(15, 23, 42, 0.05) !important;
     }}
 
     /* CARDS DE PARCERIA: LIQUID GLASS SEM BORDA SÓLIDA + BORDA ANIMADA POR NÍVEL NO HOVER */
