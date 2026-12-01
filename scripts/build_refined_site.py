@@ -610,6 +610,10 @@ html_content = f'''<!--
       border-color: rgba(227, 27, 35, 0.55) !important;
       box-shadow: 0 12px 30px -12px rgba(227, 27, 35, 0.18);
     }}
+    #contato .agency-card > *,
+    #contato .agency-card:hover > * {{
+      background-color: transparent !important;
+    }}
     #contato .faq-topic-btn:not(.active):hover {{
       background-color: rgba(255, 255, 255, 0.05) !important;
       border-color: rgba(227, 27, 35, 0.45) !important;
