@@ -1,6 +1,6 @@
-# Portal Oficial — Equipe Trincabotz CEFET-MG
+# Portal Oficial: Equipe Trincabotz UFCI-MG
 
-Portal institucional, catálogo técnico de robôs e vitrine de parcerias da **Equipe Trincabotz CEFET-MG** (Campus II · Nova Gameleira, Belo Horizonte — MG), desenvolvido em arquitetura estática autocontida (*zero-dependency client runtime*) com SPA multi-view, motor de temas tri-modal, internacionalização trilíngue (`pt` / `en` / `es`), Command Palette global (`Ctrl+K` / `⌘K` / `/`) e Marco Jurídico LGPD integrado.
+Portal institucional, catálogo técnico de robôs e vitrine de parcerias da **Equipe Trincabotz UFCI-MG** (antigo CEFET-MG, Campus II · Nova Gameleira, Belo Horizonte, MG), desenvolvido em arquitetura estática autocontida (*zero-dependency client runtime*) com SPA multi-view, motor de temas tri-modal, internacionalização trilíngue (`pt` / `en` / `es`), Command Palette global (`Ctrl+K` / `⌘K` / `/`), Decap CMS (`/admin`) e Marco Jurídico LGPD integrado.
 
 ---
 
@@ -31,8 +31,13 @@ python3 scripts/build_refined_site.py
 
 ### 2. Subsistemas Implementados
 - **Roteador SPA Unificado (`window.ativarPagina(pagina, origem)`)**:
-  - Controla as 6 visões principais (`hero`, `sobre`, `projetos`, `acoes`, `parcerias`, `equipe`).
+  - Controla as visões principais (`hero`, `sobre`, `projetos`, `acoes`, `contato`, `parcerias`, `ps`).
   - Mantém sincronizados o menu desktop (`header nav`), a barra de navegação inferior mobile (`#mobile-dock`), o histórico da URL (`history.pushState`) e o feedback tátil (`navigator.vibrate(8)` em toques na dock mobile).
+- **Diretrizes Visuais e Microcopy**:
+  - **Zero travessões (`—` / `–`)**: uso exclusivo de vírgula, ponto mediano (`·`), dois-pontos (`:`) ou hífen simples (`-`).
+  - **Tema Claro**: cards em *liquid glass* branco (`bg-surface/90` com contraste elevado) e texto escuro.
+  - **Borda Animada**: traço SVG sincronizado (`.division-border-trace`) nos cards de Divisões e nos robôs principais (`Cronos`, `Astérion`, `Cáragor`) respeitando o `border-radius` real de cada card.
+  - **Contato & Eventos**: quadro Kanban, FAQ interativo, botões sociais padronizados, localizações com link direto para o Google Maps e gerenciamento de conteúdo via Decap CMS (`/admin`).
 - **Motor de Temas Tri-Modal (`THEME_ENGINE`)**:
   - Alternância instantânea entre **Noite** (`#0E1221`, padrão), **Meia-noite / OLED** (`#000000`) e **Claro** (`#F6F8FA`), com persistência local em `localStorage` (`trincabotz_theme`).
 - **Internacionalização Trilíngue (`BR` / `EN` / `ES`)**:
