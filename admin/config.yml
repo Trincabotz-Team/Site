@@ -1,0 +1,73 @@
+backend:
+  name: github
+  repo: Trincabotz-Team/Site
+  branch: main
+  base_url: https://trincabotz-team-site.vercel.app
+  auth_endpoint: api/auth
+
+locale: pt
+
+media_folder: "assets/robos/gallery"
+public_folder: "assets/robos/gallery"
+
+collections:
+  - name: "catalogo"
+    label: "Catálogo de Projetos & Robôs"
+    files:
+      - name: "live_data"
+        label: "Robôs, Placas e Projetos (live_data.json)"
+        file: "src/data/live_data.json"
+        fields:
+          - name: "robots"
+            label: "Projetos & Robôs"
+            widget: "list"
+            summary: "{{fields.name}} ({{fields.category}})"
+            fields:
+              - { label: "ID (slug)", name: "id", widget: "string" }
+              - { label: "Nome", name: "name", widget: "string" }
+              - { label: "Categoria", name: "category", widget: "string" }
+              - label: "Grupo / Filtro"
+                name: "group"
+                widget: "select"
+                options: ["combate", "autonomos", "sumo", "hockeys", "hardware"]
+              - { label: "Peso / Limite", name: "weight", widget: "string", required: false }
+              - { label: "Destaque do Card", name: "cardHighlight", widget: "string", required: false }
+              - { label: "Status", name: "status", widget: "string", required: false }
+              - { label: "Aposentado?", name: "retired", widget: "boolean", default: false }
+              - { label: "Vitórias / Resumo", name: "victories", widget: "string", required: false }
+              - { label: "Descrição", name: "description", widget: "text" }
+              - { label: "Imagem de Capa", name: "image", widget: "image" }
+              - name: "gallery"
+                label: "Galeria de Fotos"
+                widget: "list"
+                required: false
+                field: { label: "Foto", name: "photo", widget: "image" }
+              - { label: "Modelo 3D (.glb)", name: "model3d", widget: "string", required: false }
+              - name: "officialSpecs"
+                label: "Especificações Técnicas"
+                widget: "list"
+                required: false
+                fields:
+                  - { label: "Rótulo", name: "label", widget: "string" }
+                  - { label: "Valor", name: "value", widget: "string" }
+              - name: "officialStats"
+                label: "Estatísticas Oficiais"
+                widget: "object"
+                required: false
+                fields:
+                  - { label: "Retrospecto", name: "record", widget: "string", required: false }
+                  - { label: "Nocautes", name: "ko", widget: "string", required: false }
+                  - { label: "Pódios", name: "podiums", widget: "string", required: false }
+                  - { label: "Lutas", name: "fights", widget: "string", required: false }
+                  - { label: "Eventos", name: "events", widget: "string", required: false }
+                  - { label: "Melhor Resultado", name: "bestResult", widget: "string", required: false }
+                  - { label: "Ranking RoboCore", name: "rankRobocore", widget: "string", required: false }
+                  - { label: "Ranking Tapout", name: "rankTapout", widget: "string", required: false }
+                  - { label: "Elo", name: "elo", widget: "string", required: false }
+              - name: "sources"
+                label: "Fontes Oficiais"
+                widget: "list"
+                required: false
+                fields:
+                  - { label: "Rótulo", name: "label", widget: "string" }
+                  - { label: "URL", name: "url", widget: "string" }
