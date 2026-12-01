@@ -47,6 +47,10 @@
         {
           "label": "Tapout · Trincabotz CEFET-MG",
           "url": "https://app.tapout.gg/teams/Trincabotz%20CEFET-MG"
+        },
+        {
+          "label": "LinkedIn · RCX 2026 (IMT Mauá)",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7517625679140696064/"
         }
       ]
     },
@@ -260,6 +264,10 @@
         {
           "label": "Instagram · Visita Beneficente AVEC MG",
           "url": "https://www.instagram.com/trincabotz/p/DRAslXIEWMc/"
+        },
+        {
+          "label": "LinkedIn · Visita AVEC MG",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7396192122309279744/"
         }
       ]
     },
@@ -441,7 +449,7 @@
     },
     {
       "id": "acao-colegio-dimensao-2025",
-      "title": "Visita Escolar ao Colégio Dimensão",
+      "title": "Feira de Ciências no Colégio Dimensão",
       "category": "Ação Social · Escola",
       "group": "acoes-sociais",
       "year": 2025,
@@ -449,7 +457,7 @@
       "dateLabel": "Jul 2025",
       "location": "Colégio Dimensão · MG",
       "cardHighlight": "Palestra & Exposição",
-      "description": "Visita educacional ao Colégio Dimensão para apresentar o trabalho da equipe Trincabotz, compartilhar a vivência acadêmica no CEFET-MG e incentivar estudantes do ensino básico a ingressarem na área de tecnologia e robótica.",
+      "description": "Visita à Feira de Ciências do Colégio Dimensão em Belo Horizonte, levando robôs de combate para apresentação interativa (com crianças pilotando o Muzamboy) e compartilhando a vivência do Trincabotz no CEFET-MG.",
       "details": [
         {
           "label": "Data",
@@ -466,12 +474,17 @@
       ],
       "image": "assets/eventos/colegio_dimensao_2025.jpg",
       "gallery": [
-        "assets/eventos/colegio_dimensao_2025.jpg"
+        "assets/eventos/colegio_dimensao_2025.jpg",
+        "assets/eventos/colegio_dimensao_li.jpg"
       ],
       "sources": [
         {
           "label": "Instagram · Visita ao Colégio Dimensão",
           "url": "https://www.instagram.com/trincabotz/p/DMtoxZ6RSQP/"
+        },
+        {
+          "label": "LinkedIn · Colégio Dimensão",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7358246672788791296/"
         }
       ]
     },
@@ -523,6 +536,10 @@
         {
           "label": "Tapout · Trincabotz CEFET-MG",
           "url": "https://app.tapout.gg/teams/Trincabotz%20CEFET-MG"
+        },
+        {
+          "label": "LinkedIn · RCX 2025 CPBR17",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7345513207035310083/"
         }
       ]
     },
@@ -588,14 +605,18 @@
           "value": "Robôs de combate, Hockeys, Sumôs LEGO, troféus e mascote"
         }
       ],
-      "image": "assets/acoes/oficina_madre_gertrudes_2.jpg",
+      "image": "assets/eventos/if_betim_2025.jpg",
       "gallery": [
-        "assets/acoes/oficina_madre_gertrudes_2.jpg"
+        "assets/eventos/if_betim_2025.jpg"
       ],
       "sources": [
         {
-          "label": "Calendário Oficial de Ações Sociais 2025 (GitBook)",
-          "url": "https://www.instagram.com/trincabotz/"
+          "label": "Instagram · Visita IFMG Betim",
+          "url": "https://www.instagram.com/trincabotz/p/DKHmHkmuEO-/"
+        },
+        {
+          "label": "LinkedIn · Visita IFMG Betim",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7325544020418404353/"
         }
       ]
     },
@@ -644,24 +665,29 @@
       "date": "2025-02-14",
       "dateLabel": "Fev 2025",
       "location": "Inatel · Santa Rita do Sapucaí, MG",
-      "cardHighlight": "Abertura 2025",
-      "description": "Participação na edição 2025 da IRONCup no Inatel, abrindo o calendário nacional com vitórias do Plankton no Fairyweight (2 vitórias usando placa Dino V2), atuação do Mercúrio no Trekking Pro e testes de novos projetos.",
+      "cardHighlight": "9 Robôs · Top 6 Ártemis",
+      "description": "Participação na edição 2025 da IRONCup no Inatel (14 a 16 de fevereiro) com 9 robôs inscritos: destaque para Ártemis (6º lugar no Seguidor de Linha Pro e 6º no Perseguidor), Plankton (11º Fairyweight, 2 vitórias), Sirius (14º Ant), Tomahawk (16º Beetle), Antares (17º Ant), Excalihub e Darkrai (18º Beetle).",
       "details": [
         {
           "label": "Data",
-          "value": "14 de fevereiro de 2025"
+          "value": "14 a 16 de fevereiro de 2025"
         },
         {
           "label": "Sede",
           "value": "Inatel — Santa Rita do Sapucaí, MG"
         },
         {
-          "label": "Destaques",
-          "value": "Plankton (2 vitórias no Fairyweight) e Mercúrio (Trekking Pro)"
+          "label": "Autônomos",
+          "value": "Ártemis — 6º lugar Seguidor de Linha Pro e 6º Perseguidor"
+        },
+        {
+          "label": "Combate (9 robôs)",
+          "value": "Plankton (11º), Sirius (14º), Tomahawk (16º), Antares (17º), Excalihub e Darkrai (18º)"
         }
       ],
-      "image": "assets/robos/gallery/plankton_pit.jpg",
+      "image": "assets/eventos/ironcup_2025_ig.jpg",
       "gallery": [
+        "assets/eventos/ironcup_2025_ig.jpg",
         "assets/robos/gallery/plankton_pit.jpg",
         "assets/robos/gallery/mercurio_arena.jpg"
       ],
@@ -673,6 +699,10 @@
         {
           "label": "RoboCore Event Manager (#13)",
           "url": "https://events.robocore.net/teams/13/results"
+        },
+        {
+          "label": "Instagram · Balanço IRONCup 2025",
+          "url": "https://www.instagram.com/trincabotz/p/DGgaAolRpeV/"
         }
       ]
     },
@@ -954,23 +984,31 @@
     },
     {
       "id": "summit-2023",
-      "title": "Summit 2023",
+      "title": "3º Summit Nacional de Robótica (Joinville)",
       "category": "Competição Nacional · Sumô",
       "group": "competicoes",
       "year": 2023,
       "date": "2023-11-17",
       "dateLabel": "Nov 2023",
-      "location": "Circuito Nacional · Brasil",
-      "cardHighlight": "🥉 Bronze · Hariyama AUTO",
-      "description": "Participação oficial no Summit 2023, encerrando a temporada de 2023 com o 3º lugar (Bronze) do Hariyama AUTO na categoria Sumô 3 kg Autônomo.",
+      "location": "Católica SC / WickedBotz · Joinville, SC",
+      "cardHighlight": "5 Pódios · 4P 1B",
+      "description": "Campanha com 5 troféus oficiais no 3º Summit Nacional de Robótica em Joinville (SC), organizado pela WickedBotz / Católica SC: Pratas de Stonks (Fairyweight), DrumsDay (Beetleweight), Muzamboy (Hobbyweight) e Hariyama (Sumô 3 kg R/C), além do Bronze de Hariyama AUTO (Sumô 3 kg Auto).",
       "details": [
         {
           "label": "Data",
-          "value": "17 de novembro de 2023"
+          "value": "17 a 19 de novembro de 2023"
         },
         {
-          "label": "Pódio Oficial",
-          "value": "🥉 3º Lugar Sumô 3 kg (Auto) — Hariyama AUTO"
+          "label": "Sede",
+          "value": "Joinville, SC (WickedBotz / Católica SC)"
+        },
+        {
+          "label": "Pratas (4)",
+          "value": "🥈 Stonks (Fairyweight) · 🥈 DrumsDay (Beetle) · 🥈 Muzamboy (Hobby) · 🥈 Hariyama (Sumô R/C)"
+        },
+        {
+          "label": "Bronze (1)",
+          "value": "🥉 Hariyama AUTO (Sumô 3 kg Autônomo)"
         }
       ],
       "image": "assets/robos/hariyama_auto.jpg",
@@ -986,6 +1024,226 @@
         {
           "label": "RoboCore Event Manager (#13)",
           "url": "https://events.robocore.net/teams/13/results"
+        },
+        {
+          "label": "LinkedIn · 3º Summit Nacional",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7137430760268984320/"
+        }
+      ]
+    },
+    {
+      "id": "acao-ee-jose-miguel-2023",
+      "title": "Aula de Arduino na E.E. José Miguel do Nascimento",
+      "category": "Ação Social · Oficina de Programação",
+      "group": "acoes-sociais",
+      "year": 2023,
+      "date": "2023-10-31",
+      "dateLabel": "Out 2023",
+      "location": "E.E. José Miguel do Nascimento · MG",
+      "cardHighlight": "C/C++ & Arduino",
+      "description": "Membros da equipe ministraram uma aula prática introdutória de programação em C/C++ e eletrônica com Arduino (exercícios com LEDs) no laboratório de informática da Escola Estadual José Miguel do Nascimento.",
+      "details": [
+        {
+          "label": "Data",
+          "value": "31 de outubro de 2023"
+        },
+        {
+          "label": "Local",
+          "value": "Escola Estadual José Miguel do Nascimento"
+        },
+        {
+          "label": "Conteúdo",
+          "value": "Introdução prática a C/C++ e Arduino no laboratório de informática"
+        }
+      ],
+      "image": "assets/acoes/oficina_madre_gertrudes_2.jpg",
+      "gallery": [
+        "assets/acoes/oficina_madre_gertrudes_2.jpg"
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn · Aula de Arduino",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7143337610600513536/"
+        }
+      ]
+    },
+    {
+      "id": "acao-ee-ordem-progresso-2023",
+      "title": "Visita à E.E. Ordem e Progresso",
+      "category": "Ação Social · Escola Pública",
+      "group": "acoes-sociais",
+      "year": 2023,
+      "date": "2023-10-30",
+      "dateLabel": "Out 2023",
+      "location": "E.E. Ordem e Progresso · Belo Horizonte, MG",
+      "cardHighlight": "Acesso ao CEFET-MG",
+      "description": "Visita educativa à Escola Estadual Ordem e Progresso em Belo Horizonte apresentando o Trincabotz, os projetos de robótica e orientando estudantes interessados sobre como ingressar no CEFET-MG.",
+      "details": [
+        {
+          "label": "Data de Registro",
+          "value": "Outubro de 2023"
+        },
+        {
+          "label": "Local",
+          "value": "E.E. Ordem e Progresso — Belo Horizonte, MG"
+        },
+        {
+          "label": "Objetivo",
+          "value": "Divulgação da robótica e orientação sobre ingresso no CEFET-MG"
+        }
+      ],
+      "image": "assets/acoes/oficina_madre_gertrudes_3.jpg",
+      "gallery": [
+        "assets/acoes/oficina_madre_gertrudes_3.jpg"
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn · E.E. Ordem e Progresso",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7124803760991744000/"
+        }
+      ]
+    },
+    {
+      "id": "evento-meta-cefetmg-2023",
+      "title": "Exposição na META CEFET-MG 2023",
+      "category": "Evento · Mostra Institucional",
+      "group": "eventos",
+      "year": 2023,
+      "date": "2023-10-25",
+      "dateLabel": "Out 2023",
+      "location": "CEFET-MG Campus Nova Suíça · Belo Horizonte, MG",
+      "cardHighlight": "Estande · 4 Dias",
+      "description": "Participação convidada com estande próprio durante os 4 dias da META 2023 (Mostra Específica de Trabalhos e Aplicações) no Campus Nova Suíça do CEFET-MG, expondo os robôs e o projeto de extensão da equipe.",
+      "details": [
+        {
+          "label": "Período",
+          "value": "Outubro de 2023 (4 dias de exposição)"
+        },
+        {
+          "label": "Sede",
+          "value": "CEFET-MG — Campus Nova Suíça, Belo Horizonte, MG"
+        },
+        {
+          "label": "Formato",
+          "value": "Estande oficial do projeto de extensão Trincabotz"
+        }
+      ],
+      "image": "assets/hero_principios_bg.jpg",
+      "gallery": [
+        "assets/hero_principios_bg.jpg"
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn · META CEFET-MG 2023",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7154143085222932481/"
+        }
+      ]
+    },
+    {
+      "id": "acao-ee-carmo-giffoni-2023",
+      "title": "Visita à E.E. Carmo Giffoni",
+      "category": "Ação Social · Escola Pública",
+      "group": "acoes-sociais",
+      "year": 2023,
+      "date": "2023-10-04",
+      "dateLabel": "Out 2023",
+      "location": "E.E. Carmo Giffoni · MG",
+      "cardHighlight": "Hockey na Quadra",
+      "description": "Visita escolar voltada ao incentivo às áreas de ciência e engenharia através da robótica, com apresentação da equipe e demonstração ao vivo dos robôs de Hockey na quadra esportiva da E.E. Carmo Giffoni.",
+      "details": [
+        {
+          "label": "Data",
+          "value": "04 de outubro de 2023"
+        },
+        {
+          "label": "Local",
+          "value": "Escola Estadual Carmo Giffoni"
+        },
+        {
+          "label": "Atividade",
+          "value": "Incentivo a STEM e demonstração ao vivo de robôs de Hockey"
+        }
+      ],
+      "image": "assets/eventos/carmo_giffoni_2023.jpg",
+      "gallery": [
+        "assets/eventos/carmo_giffoni_2023.jpg"
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn · E.E. Carmo Giffoni",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7129872400107601920/"
+        }
+      ]
+    },
+    {
+      "id": "cora-2023",
+      "title": "10ª CoRA — Competição de Robôs Autônomos (UFMG)",
+      "category": "Competição Nacional · UFMG",
+      "group": "competicoes",
+      "year": 2023,
+      "date": "2023-09-19",
+      "dateLabel": "Set 2023",
+      "location": "UFMG · Belo Horizonte, MG",
+      "cardHighlight": "🏆 Campeão de Arrancada",
+      "description": "Participação da divisão de autônomos do Trincabotz com robôs seguidores de linha na 10ª edição da CoRA (Competição de Robôs Autônomos da UFMG / Autobotz), conquistando o troféu de Campeão de Arrancada.",
+      "details": [
+        {
+          "label": "Data",
+          "value": "19 a 22 de setembro de 2023"
+        },
+        {
+          "label": "Sede",
+          "value": "Universidade Federal de Minas Gerais (UFMG) — Belo Horizonte, MG"
+        },
+        {
+          "label": "Premiação",
+          "value": "🏆 Campeão de Arrancada (Seguidores de Linha)"
+        }
+      ],
+      "image": "assets/eventos/cora_2023.jpg",
+      "gallery": [
+        "assets/eventos/cora_2023.jpg"
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn · 10ª CoRA UFMG",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7113587854466781184/"
+        }
+      ]
+    },
+    {
+      "id": "evento-exposibram-2023",
+      "title": "Exposição na Exposibram 2023 (Belém, PA)",
+      "category": "Evento · Feira Industrial & Patrocinador",
+      "group": "eventos",
+      "year": 2023,
+      "date": "2023-08-29",
+      "dateLabel": "Ago 2023",
+      "location": "Belém, PA · IBRAM",
+      "cardHighlight": "Parceria S4E TECH",
+      "description": "Exposição dos projetos de engenharia e robôs do Trincabotz ao lado do patrocinador S4E TECH durante a Exposibram 2023 (IBRAM), uma das maiores feiras de mineração e tecnologia industrial da América Latina.",
+      "details": [
+        {
+          "label": "Data",
+          "value": "29 a 31 de agosto de 2023"
+        },
+        {
+          "label": "Sede",
+          "value": "Belém, PA (Exposibram / IBRAM)"
+        },
+        {
+          "label": "Parceiro",
+          "value": "S4E TECH"
+        }
+      ],
+      "image": "assets/robos/gallery/asterion_close.jpg",
+      "gallery": [
+        "assets/robos/gallery/asterion_close.jpg"
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn · Exposibram 2023",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7109964501604540417/"
         }
       ]
     },
@@ -999,7 +1257,7 @@
       "dateLabel": "Jul/Ago 2023",
       "location": "Nova Délhi, Índia",
       "cardHighlight": "★ 2 Pódios Internacionais",
-      "description": "Representação internacional do Brasil e do CEFET-MG na TechnoXian World Robotics Championship em Nova Délhi (Índia), conquistando dois pódios internacionais nas arenas de combate pesado: Prata na Lightweight e Bronze na Middleweight.",
+      "description": "Representação internacional do Brasil e do CEFET-MG na TechnoXian World Robotics Championship em Nova Délhi (Índia), levando Nêmesis (Seguidor de Linha), F-18 (13,6 kg), Cáragor (27 kg) e Cronos (54 kg), com pódios internacionais: Prata na Lightweight (Cáragor) e Bronze na Middleweight (Cronos).",
       "details": [
         {
           "label": "Período",
@@ -1011,7 +1269,11 @@
         },
         {
           "label": "Pódios Internacionais",
-          "value": "🥈 2º Lugar Combate Lightweight · 🥉 3º Lugar Combate Middleweight"
+          "value": "🥈 2º Lugar Lightweight (Cáragor) · 🥉 3º Lugar Middleweight (Cronos)"
+        },
+        {
+          "label": "Elenco na Índia",
+          "value": "Nêmesis, F-18, Cáragor e Cronos"
         }
       ],
       "image": "assets/robos/cronos.jpg",
@@ -1027,6 +1289,10 @@
         {
           "label": "Instagram · @trincabotz",
           "url": "https://www.instagram.com/trincabotz/"
+        },
+        {
+          "label": "LinkedIn · TechnoXian 2023",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7097302953543254016/"
         }
       ]
     },
@@ -1069,6 +1335,82 @@
         {
           "label": "RoboCore Event Manager (#13)",
           "url": "https://events.robocore.net/teams/13/results"
+        },
+        {
+          "label": "LinkedIn · RCX 2023 CPBR15",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7099057238111117312/"
+        }
+      ]
+    },
+    {
+      "id": "evento-sri-cefetmg-2023",
+      "title": "Apresentações Internacionais via SRI CEFET-MG (USAF & IUT de Rennes)",
+      "category": "Evento · Palestras & Visitas Internacionais",
+      "group": "eventos",
+      "year": 2023,
+      "date": "2023-06-15",
+      "dateLabel": "Mai–Jun 2023",
+      "location": "NEAC / CEFET-MG · Belo Horizonte, MG",
+      "cardHighlight": "USAF & IUT de Rennes",
+      "description": "Apresentação dos projetos e do laboratório da equipe no NEAC em dois encontros articulados pela Secretaria de Relações Internacionais (SRI) do CEFET-MG: palestra do Dr. James Lyke (USAF, Futuro da Lei de Moore, 26/05) e recepção à comitiva do IUT de Rennes (França — Claire Constantin e Jean-Louis Dillenseger).",
+      "details": [
+        {
+          "label": "Período",
+          "value": "Maio e junho de 2023"
+        },
+        {
+          "label": "Convidados",
+          "value": "Dr. James Lyke (USAF) · Claire Constantin e Jean-Louis Dillenseger (IUT de Rennes, França)"
+        },
+        {
+          "label": "Local",
+          "value": "NEAC — CEFET-MG (Articulação SRI)"
+        }
+      ],
+      "image": "assets/hero_divisoes_bg.jpg",
+      "gallery": [
+        "assets/hero_divisoes_bg.jpg"
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn · Eventos SRI CEFET-MG",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7106731427244781568/"
+        },
+        {
+          "label": "LinkedIn · Palestra Dr. James Lyke (NEAC)",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7068215785994825728/"
+        }
+      ]
+    },
+    {
+      "id": "evento-visita-treffer-2023",
+      "title": "Visita Técnica ao Grupo Treffer",
+      "category": "Evento · Visita a Patrocinador",
+      "group": "eventos",
+      "year": 2023,
+      "date": "2023-05-22",
+      "dateLabel": "Mai 2023",
+      "location": "Grupo Treffer · Automação Industrial",
+      "cardHighlight": "Motores Maxon & Encoders",
+      "description": "Visita técnica de integrantes da equipe ao apoiador Grupo Treffer, referência em automação industrial, motores Maxon, microrredutores e encoders de precisão, celebrando a parceria iniciada em 2022.",
+      "details": [
+        {
+          "label": "Data",
+          "value": "22 de maio de 2023"
+        },
+        {
+          "label": "Empresa",
+          "value": "Grupo Treffer (Automação Industrial / Maxon)"
+        }
+      ],
+      "image": "assets/eventos/visita_treffer_2023.jpg",
+      "gallery": [
+        "assets/eventos/visita_treffer_2023.jpg"
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn · Visita Técnica Treffer",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7069986385566343168/"
         }
       ]
     },
@@ -1105,6 +1447,43 @@
       ]
     },
     {
+      "id": "acao-scratch-day-avec-2023",
+      "title": "Scratch Day da AVEC (Centro Universitário Una)",
+      "category": "Ação Social · Torneio Educacional",
+      "group": "acoes-sociais",
+      "year": 2023,
+      "date": "2023-05-13",
+      "dateLabel": "Mai 2023",
+      "location": "Centro Universitário Una · Belo Horizonte, MG",
+      "cardHighlight": "Torneio Sumô LEGO",
+      "description": "Participação no Scratch Day promovido pela AVEC para estudantes de escolas públicas (6º ao 9º ano), apresentando os projetos do Trincabotz e organizando um torneio interativo de Sumô LEGO com os jovens.",
+      "details": [
+        {
+          "label": "Data",
+          "value": "13 de maio de 2023"
+        },
+        {
+          "label": "Local",
+          "value": "Centro Universitário Una — Belo Horizonte, MG"
+        },
+        {
+          "label": "Público & Dinâmica",
+          "value": "Alunos de escolas públicas (6º ao 9º ano) · Exposição e torneio de Sumô LEGO"
+        }
+      ],
+      "image": "assets/robos/legoberto.jpg",
+      "gallery": [
+        "assets/robos/legoberto.jpg",
+        "assets/robos/zippi.jpg"
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn · Scratch Day AVEC 2023",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7066620357931147264/"
+        }
+      ]
+    },
+    {
       "id": "rsm-2023",
       "title": "RSM Challenge 2023",
       "category": "Competição Nacional · RSM",
@@ -1133,8 +1512,9 @@
           "value": "Trekking com Helly (ESP32, BNO055 e sensor de cor)"
         }
       ],
-      "image": "assets/robos/gallery/hariyama_rsm.jpg",
+      "image": "assets/eventos/rsm_2023_li.jpg",
       "gallery": [
+        "assets/eventos/rsm_2023_li.jpg",
         "assets/robos/gallery/hariyama_rsm.jpg",
         "assets/robos/artemis.jpg",
         "assets/robos/stonks.jpg"
@@ -1147,6 +1527,10 @@
         {
           "label": "RoboCore Event Manager (#13)",
           "url": "https://events.robocore.net/teams/13/results"
+        },
+        {
+          "label": "LinkedIn · RSM Challenge 2023",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7062844047572312064/"
         }
       ]
     },
@@ -1184,6 +1568,38 @@
         {
           "label": "Tapout · Trincabotz CEFET-MG",
           "url": "https://app.tapout.gg/teams/Trincabotz%20CEFET-MG"
+        }
+      ]
+    },
+    {
+      "id": "evento-visita-isso-sotreq-2023",
+      "title": "Visita Técnica ao Instituto Social Sotreq (iSSO / Sotreq S/A)",
+      "category": "Evento · Visita a Patrocinador",
+      "group": "eventos",
+      "year": 2023,
+      "date": "2023-03-22",
+      "dateLabel": "Mar 2023",
+      "location": "Sotreq S/A · Instituto Social Sotreq",
+      "cardHighlight": "Patrocinador iSSO",
+      "description": "Visita institucional da equipe ao grande patrocinador Instituto Social Sotreq (iSSO) e à Sotreq S/A para conhecer de perto as operações da empresa e os projetos sociais apoiados pela instituição.",
+      "details": [
+        {
+          "label": "Data de Registro",
+          "value": "Março de 2023"
+        },
+        {
+          "label": "Parceiro",
+          "value": "Instituto Social Sotreq (iSSO) / Sotreq S/A"
+        }
+      ],
+      "image": "assets/robos/gallery/caragor_team.jpg",
+      "gallery": [
+        "assets/robos/gallery/caragor_team.jpg"
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn · Visita ao iSSO / Sotreq",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7044302354292039680/"
         }
       ]
     },
@@ -1230,6 +1646,82 @@
         {
           "label": "RoboCore Event Manager (#13)",
           "url": "https://events.robocore.net/teams/13/results"
+        },
+        {
+          "label": "LinkedIn · IRONCup 2023",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7037476107498995712/"
+        }
+      ]
+    },
+    {
+      "id": "evento-confraternizacao-2022",
+      "title": "Confraternização de Fim de Ano do Trincabotz (2022)",
+      "category": "Evento · Confraternização",
+      "group": "eventos",
+      "year": 2022,
+      "date": "2022-12-17",
+      "dateLabel": "Dez 2022",
+      "location": "Belo Horizonte, MG",
+      "cardHighlight": "Encerramento 2022",
+      "description": "Encontro de confraternização de fim de ano da equipe celebrando uma temporada marcante com 14 pódios oficiais — incluindo os 5 troféus da RCX 2022 (CPBR14) e os 6 da IRONCup 2022.",
+      "details": [
+        {
+          "label": "Data",
+          "value": "17 de dezembro de 2022"
+        },
+        {
+          "label": "Local",
+          "value": "Belo Horizonte, MG"
+        },
+        {
+          "label": "Marco",
+          "value": "Celebração da temporada 2022 (14 troféus oficiais)"
+        }
+      ],
+      "image": "assets/eventos/confraternizacao_2022.jpg",
+      "gallery": [
+        "assets/eventos/confraternizacao_2022.jpg"
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn · Confraternização 2022",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7012815131487158273/"
+        }
+      ]
+    },
+    {
+      "id": "acao-centro-pop-miguilim-2022",
+      "title": "Aniversário de 29 Anos do Centro Pop Miguilim",
+      "category": "Ação Social · Inclusão & Cidadania",
+      "group": "acoes-sociais",
+      "year": 2022,
+      "date": "2022-12-06",
+      "dateLabel": "Dez 2022",
+      "location": "Centro Pop Miguilim · Belo Horizonte, MG",
+      "cardHighlight": "Prefeitura de BH",
+      "description": "Exposição de robótica e sessão interativa com robôs para crianças e adolescentes atendidos pelo Centro Pop Miguilim (Prefeitura de Belo Horizonte) durante a celebração dos 29 anos da instituição.",
+      "details": [
+        {
+          "label": "Data de Registro",
+          "value": "Dezembro de 2022"
+        },
+        {
+          "label": "Local",
+          "value": "Centro Pop Miguilim — Prefeitura de Belo Horizonte, MG"
+        },
+        {
+          "label": "Impacto",
+          "value": "Demonstração socioeducativa e interação direta com robôs"
+        }
+      ],
+      "image": "assets/eventos/centro_pop_miguilim.jpg",
+      "gallery": [
+        "assets/eventos/centro_pop_miguilim.jpg"
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn · Centro Pop Miguilim (29 anos)",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7005970126327947264/"
         }
       ]
     },
@@ -1277,6 +1769,46 @@
         {
           "label": "RoboCore Event Manager (#13)",
           "url": "https://events.robocore.net/teams/13/results"
+        },
+        {
+          "label": "LinkedIn · RCX 2022 CPBR14",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7001263201761800192/"
+        }
+      ]
+    },
+    {
+      "id": "acao-avec-aniversario-2022",
+      "title": "Aniversário da AVEC — Liga da Robótica (2022)",
+      "category": "Ação Social · Liga da Robótica",
+      "group": "acoes-sociais",
+      "year": 2022,
+      "date": "2022-11-05",
+      "dateLabel": "Nov 2022",
+      "location": "AVEC · Belo Horizonte, MG",
+      "cardHighlight": "Escolas Públicas · BH",
+      "description": "Apresentação do Trincabotz e dos robôs da equipe para estudantes da rede pública (6º ao 9º ano) durante o evento comemorativo de aniversário da AVEC e da Liga da Robótica.",
+      "details": [
+        {
+          "label": "Data",
+          "value": "05 de novembro de 2022"
+        },
+        {
+          "label": "Local",
+          "value": "AVEC — Belo Horizonte, MG"
+        },
+        {
+          "label": "Público",
+          "value": "Estudantes do 6º ao 9º ano de escolas públicas"
+        }
+      ],
+      "image": "assets/acoes/oficina_madre_gertrudes.jpg",
+      "gallery": [
+        "assets/acoes/oficina_madre_gertrudes.jpg"
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn · Aniversário AVEC 2022",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:6996553209666244609/"
         }
       ]
     },
@@ -1309,8 +1841,9 @@
           "value": "🥈 Stonks (Fairy) · 🥈 Sirius (Ant) · 🥈 Ártemis (Seguidor Pro) · 🥈 Mercúrio II (Trekking)"
         }
       ],
-      "image": "assets/robos/gallery/drumsday_combat.jpg",
+      "image": "assets/eventos/ironcup_2022_chegada.jpg",
       "gallery": [
+        "assets/eventos/ironcup_2022_chegada.jpg",
         "assets/robos/gallery/drumsday_combat.jpg",
         "assets/robos/gallery/frankie_match.jpg",
         "assets/robos/sirius.jpg"
@@ -1323,6 +1856,78 @@
         {
           "label": "RoboCore Event Manager (#13)",
           "url": "https://events.robocore.net/teams/13/results"
+        },
+        {
+          "label": "LinkedIn · Resultados IRONCup 2022",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:6988541210516729857/"
+        }
+      ]
+    },
+    {
+      "id": "hackathon-mining-hub-2022",
+      "title": "Hackathon Mining Hub — Eficiência Operacional",
+      "category": "Competição · Hackathon & IoT",
+      "group": "competicoes",
+      "year": 2022,
+      "date": "2022-09-12",
+      "dateLabel": "Set 2022",
+      "location": "Mining Hub / Neo Ventures · Belo Horizonte, MG",
+      "cardHighlight": "Monitoramento Preditivo",
+      "description": "Participação de integrantes do Trincabotz no Hackathon Mining Hub (Eficiência Operacional), projetando um dispositivo de baixo custo e painel web de monitoramento preditivo para detecção de entupimento em tubulações de polpa de minério em pequenas e médias minas.",
+      "details": [
+        {
+          "label": "Data",
+          "value": "12 a 14 de setembro de 2022"
+        },
+        {
+          "label": "Organização",
+          "value": "Mining Hub / Neo Ventures — Belo Horizonte, MG"
+        },
+        {
+          "label": "Solução Desenvolvida",
+          "value": "Sensor preditivo de baixo custo + dashboard web para tubulações de minério"
+        }
+      ],
+      "image": "assets/eventos/hackathon_mining_hub_2022.jpg",
+      "gallery": [
+        "assets/eventos/hackathon_mining_hub_2022.jpg"
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn · Hackathon Mining Hub",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:6980918760983408640/"
+        }
+      ]
+    },
+    {
+      "id": "evento-visita-rubberflex-2022",
+      "title": "Visita Técnica à Rubberflex (2022)",
+      "category": "Evento · Visita a Patrocinador",
+      "group": "eventos",
+      "year": 2022,
+      "date": "2022-08-15",
+      "dateLabel": "2022",
+      "location": "Rubberflex · Indústria de Elastômeros",
+      "cardHighlight": "Visita Industrial",
+      "description": "Visita técnica de integrantes da equipe à patrocinadora Rubberflex em 2022 para conhecer processos industriais e aplicações de elastômeros nos sistemas de tração e amortecimento dos robôs.",
+      "details": [
+        {
+          "label": "Ano",
+          "value": "2022"
+        },
+        {
+          "label": "Parceiro",
+          "value": "Rubberflex"
+        }
+      ],
+      "image": "assets/robos/gallery/tomahawk_blade.jpg",
+      "gallery": [
+        "assets/robos/gallery/tomahawk_blade.jpg"
+      ],
+      "sources": [
+        {
+          "label": "LinkedIn · Parceria & Visita Rubberflex",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7029990694567972864/"
         }
       ]
     },
