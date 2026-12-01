@@ -562,6 +562,10 @@
     }
 
     /* Hover & Active micro-interactions - Clean, no glowing slop */
+    button, .agency-card, .project-card, .division-card, .interactive {
+      user-select: none;
+      -webkit-user-select: none;
+    }
     .agency-card {
       transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.2s ease, box-shadow 0.25s ease;
     }
