@@ -3180,62 +3180,127 @@ html_content = f'''<!--
       </div>
     </div>
 
-    <!-- RCX & COMO FUNCIONAM AS COMPETIÇÕES -->
-    <div class="relative w-full px-4 sm:px-6 lg:px-8 py-14 sm:py-20 overflow-hidden border-t border-surface-border">
-      <div class="max-w-7xl mx-auto w-full relative" style="z-index: 10;">
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-        <!-- Desempenho na RCX -->
-        <div class="p-8 sm:p-10 rounded-2xl bg-surface/90 border border-surface-border flex flex-col justify-between">
-          <div>
-            <h2 class="font-display font-bold text-2xl sm:text-3xl text-white tracking-tight mb-4">
-              Desempenho de Elite na Maior Arena da América Latina
-            </h2>
-            <p class="text-sm sm:text-base text-titanium-300 leading-relaxed mb-8">
-              O <strong class="text-white">Trincabotz UFCI-MG (antigo CEFET-MG)</strong> é presença constante e destaque na <strong class="text-white">RoboCore Experience (RCX)</strong>, o principal circuito de robótica competitiva da América Latina. Enfrentando as maiores equipes universitárias e independentes do país, acumulamos pódios em múltiplas classes de peso: de <em>Fairyweight</em> (150g) e <em>Antweight</em> (454g) até <em>Featherweight</em> (13,6kg), <em>Lightweight</em> (27,2kg) e <em>Middleweight</em> (54,4kg): com máquinas icônicas como <strong class="text-white">Orthus</strong>, <strong class="text-white">F-18</strong>, <strong class="text-white">Cáragor</strong> e <strong class="text-white">Cronos</strong>.
-            </p>
-            <div class="grid grid-cols-3 gap-4 pt-4">
-              <div>
-                <div class="font-display font-bold text-xl text-white">+100</div>
-                <div class="text-[11px] font-mono text-titanium-400 mt-1">Pódios no Circuito</div>
+    <div class="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 relative" style="z-index: 10;">
+    <!-- ========================================================= -->
+    <!-- 3. PROJETOS (DESTAQUE COM 3 EXEMPLOS DE ROBÔS CAMPEÕES)    -->
+    <!-- ========================================================= -->
+    <div class="max-w-7xl mx-auto w-full border-t border-surface-border" style="padding-top: 3.5rem; padding-bottom: 3.5rem;">
+      <div class="text-center" style="margin-bottom: 4.5rem;">
+        <span class="text-xs font-mono font-bold tracking-[0.25em] text-primary uppercase block mb-2" data-i18n="hero_projects_eyebrow">
+          PROTÓTIPOS EM COMBATE · ENGENHARIA DE PONTA
+        </span>
+        <h2 class="font-display font-black text-3xl sm:text-5xl text-white uppercase tracking-tight mb-4" data-i18n="hero_projects_title">
+          PROJETOS EM DESTAQUE
+        </h2>
+        <div class="w-24 h-1 bg-primary mx-auto rounded-full"></div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <!-- PROJETO 1: CÁRAGOR -->
+        <div class="group rounded-2xl bg-surface border border-surface-border overflow-hidden hover:border-primary/50 transition-all duration-300 flex flex-col justify-between shadow-xl">
+          <div class="relative aspect-video w-full overflow-hidden bg-surface-raised">
+            <img 
+              src="assets/robos/caragor.jpg" 
+              alt="Robô Cáragor" 
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            >
+            <div class="absolute inset-0 bg-gradient-to-t from-background/90 via-transparent to-transparent"></div>
+            <span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-primary text-white font-mono text-[10px] uppercase tracking-wider font-bold">
+              Lightweight · 27,2 kg
+            </span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="text-[10px] font-mono uppercase tracking-wider text-amber-400 font-bold mb-1">
+                Campeão Nacional · RCX CPBR17
               </div>
-              <div>
-                <div class="font-display font-bold text-xl text-white">7+</div>
-                <div class="text-[11px] font-mono text-titanium-400 mt-1">Categorias de Peso</div>
-              </div>
-              <div>
-                <div class="font-display font-bold text-xl text-white">2004</div>
-                <div class="text-[11px] font-mono text-titanium-400 mt-1">Tradição UFCI-MG</div>
-              </div>
+              <h3 class="font-display font-bold text-2xl text-white mb-2">Cáragor</h3>
+              <p class="text-xs sm:text-sm text-titanium-300 font-sans leading-relaxed mb-4">
+                Robô de combate inversível equipado com arma do tipo eggbeater. #3 no ranking histórico da RoboCore na Lightweight, com 18 vitórias (72% por nocaute), título na RCX CPBR17 e bronze na RoboGames 2018.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-surface-border flex items-center justify-between">
+              <span class="text-xs font-mono text-titanium-400">Eggbeater · #3 RoboCore</span>
+              <a href="#projetos" onclick="switchView('projetos'); setTimeout(() => openRobotModal('caragor'), 120);" class="text-xs font-mono font-bold text-primary hover:text-white inline-flex items-center gap-1 transition-colors">
+                Ver detalhes ↗
+              </a>
             </div>
           </div>
-          <p class="mt-6 text-[11px] font-mono text-titanium-400">Nota: Dados referentes ao circuito RoboCore Experience (RCX) e histórico oficial da equipe.</p>
         </div>
 
-        <!-- Como Funcionam as Competições -->
-        <div class="p-8 sm:p-10 rounded-2xl bg-surface/90 border border-surface-border flex flex-col justify-between">
-          <div>
-            <h2 class="font-display font-bold text-2xl sm:text-3xl text-white tracking-tight" style="margin-bottom: 1.75rem;">
-              Como Funcionam as Competições
-            </h2>
-            <div class="text-sm text-titanium-300" style="display: flex; flex-direction: column; gap: 1.75rem;">
-              <div>
-                <div class="font-display font-bold text-white" style="margin-bottom: 0.5rem;">1. Combate de Robôs (Estilo MMA / UFC)</div>
-                <p class="leading-relaxed">Rounds de 3 minutos em arena blindada de policarbonato. Robôs armados com spinners, tambores, flippers e lâminas disputam por nocaute (K.O.) ou decisão dos juízes em dano, agressividade e controle.</p>
+        <!-- PROJETO 2: ASTÉRION -->
+        <div class="group rounded-2xl bg-surface border border-surface-border overflow-hidden hover:border-primary/50 transition-all duration-300 flex flex-col justify-between shadow-xl">
+          <div class="relative aspect-video w-full overflow-hidden bg-surface-raised">
+            <img 
+              src="assets/robos/asterion.jpg" 
+              alt="Robô Astérion" 
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            >
+            <div class="absolute inset-0 bg-gradient-to-t from-background/90 via-transparent to-transparent"></div>
+            <span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-primary text-white font-mono text-[10px] uppercase tracking-wider font-bold">
+              Lightweight · 27,2 kg
+            </span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="text-[10px] font-mono uppercase tracking-wider text-slate-300 font-bold mb-1">
+                #2 Ranking Nacional · 7 Pódios
               </div>
-              <div>
-                <div class="font-display font-bold text-white" style="margin-bottom: 0.5rem;">2. Modalidades Autônomas (Sumô &amp; Seguidor)</div>
-                <p class="leading-relaxed">Sem controle remoto: sensores infravermelhos, ultrassônicos e algoritmos embarcados tomam decisões em milissegundos para empurrar o oponente para fora do dohyō ou completar pistas em tempo recorde.</p>
-              </div>
-              <div>
-                <div class="font-display font-bold text-white" style="margin-bottom: 0.5rem;">3. RC &amp; Hardware Proprietário</div>
-                <p class="leading-relaxed">Desenvolvimento completo no NEAC/UFCI-MG (antigo CEFET-MG), incluindo usinagem CNC em ampla gama de materiais (Hardox, alumínio aeronáutico, titânio e polímeros industriais), além de placas de potência e controle projetadas internamente pela equipe.</p>
-              </div>
+              <h3 class="font-display font-bold text-2xl text-white mb-2">Astérion</h3>
+              <p class="text-xs sm:text-sm text-titanium-300 font-sans leading-relaxed mb-4">
+                Robô de combate inversível equipado com disco vertical (vertical spinner). Em atividade desde 2016, soma 35 vitórias (25 por nocaute), 7 pódios oficiais (3 ouros, 1 prata e 3 bronzes) e participações na RoboGames.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-surface-border flex items-center justify-between">
+              <span class="text-xs font-mono text-titanium-400">Disco Vertical · #2 RoboCore</span>
+              <a href="#projetos" onclick="switchView('projetos'); setTimeout(() => openRobotModal('asterion'), 120);" class="text-xs font-mono font-bold text-primary hover:text-white inline-flex items-center gap-1 transition-colors">
+                Ver detalhes ↗
+              </a>
             </div>
           </div>
-          <p class="mt-6 text-[11px] font-mono text-titanium-400">Nota: Regulamentos baseados nas categorias oficiais da RoboCore e torneios internacionais.</p>
         </div>
+
+        <!-- PROJETO 3: CELERITAS -->
+        <div class="group rounded-2xl bg-surface border border-surface-border overflow-hidden hover:border-sky-500/50 transition-all duration-300 flex flex-col justify-between shadow-xl">
+          <div class="relative aspect-video w-full overflow-hidden bg-surface-raised">
+            <img 
+              src="assets/robos/celeritas.jpg" 
+              alt="Robô Celeritas" 
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            >
+            <div class="absolute inset-0 bg-gradient-to-t from-background/90 via-transparent to-transparent"></div>
+            <span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-sky-700 text-white font-mono text-[10px] uppercase tracking-wider font-bold">
+              Seguidor de Linha Pro
+            </span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="text-[10px] font-mono uppercase tracking-wider text-sky-400 font-bold mb-1">
+                Autônomo · STM32 Cortex-M4
+              </div>
+              <h3 class="font-display font-bold text-2xl text-white mb-2">Celeritas</h3>
+              <p class="text-xs sm:text-sm text-titanium-300 font-sans leading-relaxed mb-4">
+                Seguidor de Linha Pro com microcontrolador STM32G473VET6 (170 MHz), 15 sensores de reflectância frontais + laterais, encoders magnéticos MA702 e IMU LSM6DSRX para mapeamento em Flash e corrida autônoma.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-surface-border flex items-center justify-between">
+              <span class="text-xs font-mono text-titanium-400">6º Lugar · RCX 2026</span>
+              <a href="#projetos" onclick="switchView('projetos'); setTimeout(() => openRobotModal('celeritas'), 120);" class="text-xs font-mono font-bold text-sky-400 hover:text-white inline-flex items-center gap-1 transition-colors">
+                Ver detalhes ↗
+              </a>
+            </div>
+          </div>
+        </div>
+
       </div>
-    </div>
+
+      <div class="text-center" style="margin-top: 3.5rem;">
+        <a href="#projetos" onclick="switchView('projetos');" class="touch-target agency-btn inline-flex items-center gap-2 px-8 py-3.5 rounded-xl bg-surface-raised hover:bg-surface border border-surface-border text-white font-mono text-xs uppercase tracking-wider font-semibold transition-all">
+          <span>Explorar Todos os Robôs da Equipe</span>
+          <span>{SVG_ARROW_RIGHT}</span>
+        </a>
+      </div>
     </div>
 
     <!-- ========================================================= -->
@@ -3405,126 +3470,90 @@ html_content = f'''<!--
     </div>
     </div>
 
-    <div class="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 relative" style="z-index: 10;">
     <!-- ========================================================= -->
-    <!-- 3. PROJETOS (DESTAQUE COM 3 EXEMPLOS DE ROBÔS CAMPEÕES)    -->
+    <!-- 3. DESEMPENHO NA ARENA & COMO FUNCIONAM AS COMPETIÇÕES    -->
     <!-- ========================================================= -->
-    <div class="max-w-7xl mx-auto w-full border-t border-surface-border" style="margin-top: 2.5rem; padding-top: 3rem; margin-bottom: 2rem;">
-      <div class="text-center" style="margin-bottom: 4.5rem;">
-        <span class="text-xs font-mono font-bold tracking-[0.25em] text-primary uppercase block mb-2" data-i18n="hero_projects_eyebrow">
-          PROTÓTIPOS EM COMBATE · ENGENHARIA DE PONTA
-        </span>
-        <h2 class="font-display font-black text-3xl sm:text-5xl text-white uppercase tracking-tight mb-4" data-i18n="hero_projects_title">
-          PROJETOS EM DESTAQUE
-        </h2>
-        <div class="w-24 h-1 bg-primary mx-auto rounded-full"></div>
-      </div>
+    <div id="rcx-arena-showcase" class="relative w-full px-4 sm:px-6 lg:px-8 border-t border-surface-border overflow-hidden" style="margin-top: 3rem; padding-top: 4rem; padding-bottom: 2rem;">
+      <div class="max-w-7xl mx-auto w-full relative" style="z-index: 10;">
 
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-        
-        <!-- PROJETO 1: CÁRAGOR -->
-        <div class="group rounded-2xl bg-surface border border-surface-border overflow-hidden hover:border-primary/50 transition-all duration-300 flex flex-col justify-between shadow-xl">
-          <div class="relative aspect-video w-full overflow-hidden bg-surface-raised">
-            <img 
-              src="assets/robos/caragor.jpg" 
-              alt="Robô Cáragor" 
-              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-            >
-            <div class="absolute inset-0 bg-gradient-to-t from-background/90 via-transparent to-transparent"></div>
-            <span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-primary text-white font-mono text-[10px] uppercase tracking-wider font-bold">
-              Lightweight · 27,2 kg
-            </span>
-          </div>
-          <div class="p-6 flex-1 flex flex-col justify-between">
-            <div>
-              <div class="text-[10px] font-mono uppercase tracking-wider text-amber-400 font-bold mb-1">
-                Campeão Nacional · RCX CPBR17
-              </div>
-              <h3 class="font-display font-bold text-2xl text-white mb-2">Cáragor</h3>
-              <p class="text-xs sm:text-sm text-titanium-300 font-sans leading-relaxed mb-4">
-                Robô de combate inversível equipado com arma do tipo eggbeater. #3 no ranking histórico da RoboCore na Lightweight, com 18 vitórias (72% por nocaute), título na RCX CPBR17 e bronze na RoboGames 2018.
+        <!-- TOPO: SÍNTESE DE ELITE + KPIS -->
+        <div class="rounded-2xl bg-surface/90 border border-surface-border p-8 sm:p-10 mb-6">
+          <div class="grid grid-cols-1 lg:grid-cols-12 items-center" style="gap: 2.5rem;">
+            <div class="lg:col-span-7">
+              <span class="text-[11px] font-mono font-bold tracking-[0.22em] text-primary uppercase block" style="margin-bottom: 0.5rem;">
+                Circuito Oficial · RoboCore &amp; Mundial
+              </span>
+              <h2 class="font-display font-bold text-2xl sm:text-4xl text-white tracking-tight leading-tight" style="margin-bottom: 1rem;">
+                Desempenho de Elite na Maior Arena da América Latina
+              </h2>
+              <p class="text-sm sm:text-base text-titanium-300 leading-relaxed">
+                Presença constante na <strong class="text-white">RoboCore Experience (RCX)</strong> e em torneios internacionais, acumulando pódios do <em>Fairyweight</em> (150 g) ao <em>Middleweight</em> (54,4 kg) com máquinas como <strong class="text-white">Orthus</strong>, <strong class="text-white">F-18</strong>, <strong class="text-white">Cáragor</strong> e <strong class="text-white">Cronos</strong>.
               </p>
             </div>
-            <div class="pt-4 border-t border-surface-border flex items-center justify-between">
-              <span class="text-xs font-mono text-titanium-400">Eggbeater · #3 RoboCore</span>
-              <a href="#projetos" onclick="switchView('projetos'); setTimeout(() => openRobotModal('caragor'), 120);" class="text-xs font-mono font-bold text-primary hover:text-white inline-flex items-center gap-1 transition-colors">
-                Ver detalhes ↗
-              </a>
+
+            <div class="lg:col-span-5 grid grid-cols-3" style="gap: 1rem;">
+              <div class="p-4 rounded-xl bg-surface-raised/80 border border-surface-border text-center">
+                <div class="font-display font-black text-2xl sm:text-3xl text-white">+100</div>
+                <div class="text-[11px] font-mono text-titanium-400 mt-1">Pódios no Circuito</div>
+              </div>
+              <div class="p-4 rounded-xl bg-surface-raised/80 border border-surface-border text-center">
+                <div class="font-display font-black text-2xl sm:text-3xl text-white">7+</div>
+                <div class="text-[11px] font-mono text-titanium-400 mt-1">Classes de Peso</div>
+              </div>
+              <div class="p-4 rounded-xl bg-surface-raised/80 border border-surface-border text-center">
+                <div class="font-display font-black text-2xl sm:text-3xl text-white">2004</div>
+                <div class="text-[11px] font-mono text-titanium-400 mt-1">Tradição UFCI-MG</div>
+              </div>
             </div>
           </div>
         </div>
 
-        <!-- PROJETO 2: ASTÉRION -->
-        <div class="group rounded-2xl bg-surface border border-surface-border overflow-hidden hover:border-primary/50 transition-all duration-300 flex flex-col justify-between shadow-xl">
-          <div class="relative aspect-video w-full overflow-hidden bg-surface-raised">
-            <img 
-              src="assets/robos/asterion.jpg" 
-              alt="Robô Astérion" 
-              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-            >
-            <div class="absolute inset-0 bg-gradient-to-t from-background/90 via-transparent to-transparent"></div>
-            <span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-primary text-white font-mono text-[10px] uppercase tracking-wider font-bold">
-              Lightweight · 27,2 kg
-            </span>
-          </div>
-          <div class="p-6 flex-1 flex flex-col justify-between">
+        <!-- BASE BENTO: COMO FUNCIONAM AS COMPETIÇÕES (3 PILARES ENXUTOS) -->
+        <div class="grid grid-cols-1 md:grid-cols-3" style="gap: 1.25rem;">
+          <div class="agency-card p-6 rounded-2xl bg-surface/90 border border-surface-border flex flex-col justify-between">
             <div>
-              <div class="text-[10px] font-mono uppercase tracking-wider text-slate-300 font-bold mb-1">
-                #2 Ranking Nacional · 7 Pódios
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-[10px] font-mono font-bold uppercase tracking-widest text-primary">01 · Combate</span>
+                <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-surface-raised text-titanium-400 border border-surface-border">3 min</span>
               </div>
-              <h3 class="font-display font-bold text-2xl text-white mb-2">Astérion</h3>
-              <p class="text-xs sm:text-sm text-titanium-300 font-sans leading-relaxed mb-4">
-                Robô de combate inversível equipado com disco vertical (vertical spinner). Em atividade desde 2016, soma 35 vitórias (25 por nocaute), 7 pódios oficiais (3 ouros, 1 prata e 3 bronzes) e participações na RoboGames.
+              <h3 class="font-display font-bold text-lg text-white mb-2">Estilo MMA / UFC</h3>
+              <p class="text-xs sm:text-sm text-titanium-300 leading-relaxed">
+                Arena blindada de policarbonato. Spinners, tambores e flippers disputam por nocaute (K.O.) ou decisão dos juízes em dano, agressividade e controle.
               </p>
             </div>
-            <div class="pt-4 border-t border-surface-border flex items-center justify-between">
-              <span class="text-xs font-mono text-titanium-400">Disco Vertical · #2 RoboCore</span>
-              <a href="#projetos" onclick="switchView('projetos'); setTimeout(() => openRobotModal('asterion'), 120);" class="text-xs font-mono font-bold text-primary hover:text-white inline-flex items-center gap-1 transition-colors">
-                Ver detalhes ↗
-              </a>
+          </div>
+
+          <div class="agency-card p-6 rounded-2xl bg-surface/90 border border-surface-border flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-[10px] font-mono font-bold uppercase tracking-widest text-sky-400">02 · Autônomos</span>
+                <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-surface-raised text-titanium-400 border border-surface-border">Zero R/C</span>
+              </div>
+              <h3 class="font-display font-bold text-lg text-white mb-2">Sumô &amp; Seguidor</h3>
+              <p class="text-xs sm:text-sm text-titanium-300 leading-relaxed">
+                Sensores infravermelhos, ultrassônicos e algoritmos embarcados decidem em milissegundos para vencer no dohyō ou bater recordes de pista.
+              </p>
+            </div>
+          </div>
+
+          <div class="agency-card p-6 rounded-2xl bg-surface/90 border border-surface-border flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-[10px] font-mono font-bold uppercase tracking-widest text-emerald-400">03 · Engenharia</span>
+                <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-surface-raised text-titanium-400 border border-surface-border">NEAC</span>
+              </div>
+              <h3 class="font-display font-bold text-lg text-white mb-2">Hardware Proprietário</h3>
+              <p class="text-xs sm:text-sm text-titanium-300 leading-relaxed">
+                Projeto integral no NEAC/UFCI-MG: usinagem CNC em Hardox, alumínio aeronáutico, titânio e polímeros, além de PCBs de potência próprias.
+              </p>
             </div>
           </div>
         </div>
 
-        <!-- PROJETO 3: CELERITAS -->
-        <div class="group rounded-2xl bg-surface border border-surface-border overflow-hidden hover:border-sky-500/50 transition-all duration-300 flex flex-col justify-between shadow-xl">
-          <div class="relative aspect-video w-full overflow-hidden bg-surface-raised">
-            <img 
-              src="assets/robos/celeritas.jpg" 
-              alt="Robô Celeritas" 
-              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-            >
-            <div class="absolute inset-0 bg-gradient-to-t from-background/90 via-transparent to-transparent"></div>
-            <span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-sky-700 text-white font-mono text-[10px] uppercase tracking-wider font-bold">
-              Seguidor de Linha Pro
-            </span>
-          </div>
-          <div class="p-6 flex-1 flex flex-col justify-between">
-            <div>
-              <div class="text-[10px] font-mono uppercase tracking-wider text-sky-400 font-bold mb-1">
-                Autônomo · STM32 Cortex-M4
-              </div>
-              <h3 class="font-display font-bold text-2xl text-white mb-2">Celeritas</h3>
-              <p class="text-xs sm:text-sm text-titanium-300 font-sans leading-relaxed mb-4">
-                Seguidor de Linha Pro com microcontrolador STM32G473VET6 (170 MHz), 15 sensores de reflectância frontais + laterais, encoders magnéticos MA702 e IMU LSM6DSRX para mapeamento em Flash e corrida autônoma.
-              </p>
-            </div>
-            <div class="pt-4 border-t border-surface-border flex items-center justify-between">
-              <span class="text-xs font-mono text-titanium-400">6º Lugar · RCX 2026</span>
-              <a href="#projetos" onclick="switchView('projetos'); setTimeout(() => openRobotModal('celeritas'), 120);" class="text-xs font-mono font-bold text-sky-400 hover:text-white inline-flex items-center gap-1 transition-colors">
-                Ver detalhes ↗
-              </a>
-            </div>
-          </div>
-        </div>
+        <p class="mt-4 text-[11px] font-mono text-titanium-400 text-center">
+          Regulamentos oficiais RoboCore Experience (RCX) e torneios internacionais · Histórico oficial da equipe.
+        </p>
 
-      </div>
-
-      <div class="text-center" style="margin-top: 3.5rem;">
-        <a href="#projetos" onclick="switchView('projetos');" class="touch-target agency-btn inline-flex items-center gap-2 px-8 py-3.5 rounded-xl bg-surface-raised hover:bg-surface border border-surface-border text-white font-mono text-xs uppercase tracking-wider font-semibold transition-all">
-          <span>Explorar Todos os Robôs da Equipe</span>
-          <span>{SVG_ARROW_RIGHT}</span>
-        </a>
       </div>
     </div>
 
