@@ -2364,7 +2364,7 @@
         "assets/robos/placa_hades.jpg",
         "assets/robos/gallery/placa_hades_mik.jpg"
       ],
-      "model3d": null,
+      "model3d": "assets/models/hades_v3.glb",
       "retired": false
     },
     {
@@ -2537,13 +2537,21 @@
       "group": "hardware",
       "weight": null,
       "cardHighlight": "Eletrônica Própria",
-      "status": "Hardware Próprio",
+      "status": "Aposentado (desde 2023)",
       "victories": "Placa de circuito impresso proprietária desenvolvida pela área de Eletrônica do Trincabotz UFCI-MG",
-      "description": "Placa de circuito impresso (PCB) proprietária integrante do ecossistema de eletrônica embarcada desenvolvido pela equipe Trincabotz UFCI-MG para seus robôs de competição.",
+      "description": "Placa de potência desenvolvida desde 2023 para substituir a Ares no controle de dois motores escovados (brushed) simultâneos na categoria Beetleweight (1,36 kg), equipando a locomoção dos robôs Drumsday e Tomahawk. Integra drivers em ponte H, microcontrolador e regulador de tensão, passando por múltiplos reprojetos focados em dimensionamento de drivers e otimização de espaço até ser aposentada com a transição da equipe para motores brushless.",
       "officialSpecs": [
         {
-          "label": "Origem",
-          "value": "Projeto proprietário · Área de Eletrônica Trincabotz"
+          "label": "Categoria Atendida",
+          "value": "Beetleweight (1,36 kg) · Drumsday e Tomahawk"
+        },
+        {
+          "label": "Arquitetura",
+          "value": "2× canais ponte H integrados · Microcontrolador · Regulador de tensão"
+        },
+        {
+          "label": "Evolução",
+          "value": "Reprojetos desde 2023 (substituta da Ares) · Aposentada"
         }
       ],
       "officialStats": {},
@@ -2553,12 +2561,12 @@
           "url": "https://www.trincabotz.com.br/"
         }
       ],
-      "image": "assets/robos/placa_medusa.jpg",
+      "image": "assets/robos/placa_thanatos.jpg",
       "gallery": [
-        "assets/robos/placa_medusa.jpg"
+        "assets/robos/placa_thanatos.jpg"
       ],
-      "model3d": null,
-      "retired": false
+      "model3d": "assets/models/thanatos_v3.glb",
+      "retired": true
     }
   ],
   "celeritas": {
