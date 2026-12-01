@@ -4996,7 +4996,7 @@ html_content = f'''<!--
         <div class="max-w-3xl">
           <span class="text-xs font-mono font-bold tracking-[0.25em] text-primary uppercase block mb-2" data-i18n="contact_eyebrow">06 · CANAIS DE COMUNICAÇÃO</span>
           <h1 class="font-display font-black text-3xl sm:text-5xl text-white uppercase tracking-tight mb-4">
-            <span id="title-glitch-contato"><span class="hero-glitch-word word-white" data-text="ENTRE EM CONTATO COM O TRINCABOTZ">ENTRE EM CONTATO COM O TRINCABOTZ</span></span>
+            <span id="title-glitch-contato" class="inline-block" style="white-space: nowrap;"><span class="hero-glitch-word word-white" data-text="FALE COM O">FALE COM O</span> <span class="hero-glitch-word word-red" data-text="TRINCABOTZ">TRINCABOTZ</span></span>
           </h1>
           <p class="text-sm text-titanium-400 font-sans leading-relaxed" data-i18n="contact_page_desc">
             Canais diretos para propostas de patrocínio, agendamento de visitas técnicas à nossa oficina, palestras escolares, imprensa e informações institucionais sobre a equipe de robótica da UFCI-MG (antigo CEFET-MG).
@@ -5016,9 +5016,9 @@ html_content = f'''<!--
 
       <!-- TRIAGEM RÁPIDA: COMO PODEMOS AJUDAR? -->
       <div style="margin-bottom: 4.5rem;">
-        <div class="flex items-center justify-between gap-4 mb-5">
+        <div class="flex items-center justify-between gap-4" style="margin-bottom: 1.75rem;">
           <div>
-            <span class="text-[11px] font-mono uppercase tracking-[0.2em] text-primary font-bold block">Direcionamento Rápido</span>
+            <span class="text-[11px] font-mono uppercase tracking-[0.2em] text-primary font-bold block" style="margin-bottom: 0.45rem;">Direcionamento Rápido</span>
             <h2 class="font-display font-bold text-2xl text-white uppercase tracking-tight">Como Podemos Ajudar?</h2>
           </div>
           <span class="hidden sm:inline-block text-xs font-mono text-titanium-400">Clique para pré-selecionar o assunto no formulário</span>
@@ -5049,9 +5049,9 @@ html_content = f'''<!--
 
       <!-- KANBAN DE INFORMAÇÕES DE CONTATO (BOARD MODULAR EM 3 COLUNAS) -->
       <div style="margin-bottom: 4.5rem;">
-        <div class="flex items-center justify-between gap-4 mb-5">
+        <div class="flex items-center justify-between gap-4" style="margin-bottom: 1.75rem;">
           <div>
-            <span class="text-[11px] font-mono uppercase tracking-[0.2em] text-primary font-bold block">Quadro Operacional</span>
+            <span class="text-[11px] font-mono uppercase tracking-[0.2em] text-primary font-bold block" style="margin-bottom: 0.45rem;">Quadro Operacional</span>
             <h2 class="font-display font-bold text-2xl text-white uppercase tracking-tight">Informações de Contato</h2>
           </div>
         </div>
@@ -5282,9 +5282,9 @@ html_content = f'''<!--
 
       <!-- PERGUNTAS FREQUENTES (DECK INTERATIVO AUTORAL: SPLIT-PANE) -->
       <div id="contato-faq" class="rounded-2xl bg-surface/90 border border-surface-border" style="padding: 2.25rem;">
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6 pb-5 border-b border-surface-border">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-surface-border" style="margin-bottom: 2rem; padding-bottom: 1.5rem;">
           <div>
-            <span class="text-[11px] font-mono uppercase tracking-[0.2em] text-primary font-bold block mb-1">Central de Respostas</span>
+            <span class="text-[11px] font-mono uppercase tracking-[0.2em] text-primary font-bold block" style="margin-bottom: 0.45rem;">Central de Respostas</span>
             <h2 class="font-display font-bold text-2xl sm:text-3xl text-white uppercase tracking-tight">Perguntas Frequentes</h2>
           </div>
           <span class="text-xs font-mono text-titanium-400">Selecione um tópico ao lado para ver os detalhes</span>
@@ -7181,6 +7181,14 @@ html_content = f'''<!--
     // Sequences: DOG (red) -> ROAR (red) -> BRs (Brasil) -> TRINCA (red)
     // Note: HEAVY was removed per user request
     // ==========================================
+    function isGlitchOnScreen(el) {{
+      if (!el || document.hidden) return false;
+      if (el.offsetParent === null) return false;
+      const rect = el.getBoundingClientRect();
+      const vh = window.innerHeight || document.documentElement.clientHeight;
+      return rect.width > 0 && rect.height > 0 && rect.bottom > 0 && rect.top < vh;
+    }}
+
     (function initHeroGlitchEngine() {{
       const el = document.getElementById('hero-glitch-word');
       if (!el) return;
@@ -7197,7 +7205,7 @@ html_content = f'''<!--
       let isBusy = false;
 
       function glitchTransition() {{
-        if (isBusy || document.hidden || window.isReducedMotionActive()) return;
+        if (isBusy || !isGlitchOnScreen(el) || window.isReducedMotionActive()) return;
         isBusy = true;
 
         const nextIdx = (wordIdx + 1) % WORDS.length;
@@ -7253,7 +7261,7 @@ html_content = f'''<!--
 
       // Micro-twitch glitch occasionally while sitting on a word
       function microGlitch() {{
-        if (isBusy || document.hidden || window.isReducedMotionActive()) return;
+        if (isBusy || !isGlitchOnScreen(el) || window.isReducedMotionActive()) return;
         el.classList.add('is-glitching');
         setTimeout(() => {{
           el.classList.remove('is-glitching');
@@ -7314,7 +7322,7 @@ html_content = f'''<!--
         }}
 
         function transition() {{
-          if (isBusy || document.hidden || window.isReducedMotionActive()) return;
+          if (isBusy || !isGlitchOnScreen(container) || window.isReducedMotionActive()) return;
           isBusy = true;
 
           const nextIndex = (currentIndex + 1) % entries.length;
@@ -7362,7 +7370,7 @@ html_content = f'''<!--
         }}
 
         function microGlitch() {{
-          if (isBusy || document.hidden || window.isReducedMotionActive()) return;
+          if (isBusy || !isGlitchOnScreen(container) || window.isReducedMotionActive()) return;
           const words = Array.from(container.querySelectorAll('.hero-glitch-word'));
           if (words.length === 0) return;
           // pick one word or all for a micro glitch twitch
@@ -7419,12 +7427,12 @@ html_content = f'''<!--
 
       // Section 6: Equipe & PS
       
-      // Section 7: Contato
+      // Section 7: Contato (frases enxutas para ocupar sempre 1 linha)
       createGlitchRotator('title-glitch-contato', [
-        {{ parts: [{{ text: 'ENTRE EM CONTATO COM O', type: 'white' }}, {{ text: 'TRINCABOTZ', type: 'red' }}] }},
+        {{ parts: [{{ text: 'FALE COM O', type: 'white' }}, {{ text: 'TRINCABOTZ', type: 'red' }}] }},
         {{ parts: [{{ text: 'FALE COM A', type: 'white' }}, {{ text: 'CAPITANIA', type: 'red' }}] }},
-        {{ parts: [{{ text: 'AGENDE UMA VISITA', type: 'white' }}, {{ text: 'TÉCNICA', type: 'red' }}] }},
-        {{ parts: [{{ text: 'CONECTE SUA EMPRESA À', type: 'white' }}, {{ text: 'ROBÓTICA', type: 'red' }}] }}
+        {{ parts: [{{ text: 'AGENDE UMA', type: 'white' }}, {{ text: 'VISITA', type: 'red' }}] }},
+        {{ parts: [{{ text: 'SEJA UM', type: 'white' }}, {{ text: 'PARCEIRO', type: 'red' }}] }}
       ], 3900, 8100);
       createGlitchRotator('title-glitch-equipe', [
         {{ parts: [{{ text: 'PROCESSO SELETIVO & TRAINEE', type: 'white' }}] }},
