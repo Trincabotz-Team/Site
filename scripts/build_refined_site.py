@@ -6799,6 +6799,23 @@ html_content = f'''<!--
         let currentIndex = 0;
         let isBusy = false;
 
+        function lockMinHeight() {{
+          const targetEl = container.parentElement || container;
+          targetEl.style.minHeight = '';
+          const prevHtml = container.innerHTML;
+          let maxH = 0;
+          entries.forEach((entry) => {{
+            applyEntry(entry);
+            const h = targetEl.getBoundingClientRect().height;
+            if (h > maxH) maxH = h;
+          }});
+          container.innerHTML = prevHtml;
+          if (maxH > 0) targetEl.style.minHeight = `${{Math.ceil(maxH)}}px`;
+        }}
+
+        lockMinHeight();
+        window.addEventListener('resize', lockMinHeight);
+
         function applyEntry(entry) {{
           let html = '';
           entry.parts.forEach((p, idx) => {{
@@ -6888,8 +6905,7 @@ html_content = f'''<!--
         {{ parts: [{{ text: 'PROTÓTIPOS', type: 'red' }}, {{ text: 'E PROJETOS', type: 'white' }}] }},
         {{ parts: [{{ text: 'AÇÕES', type: 'white' }}, {{ text: 'SOCIAIS', type: 'red' }}] }},
         {{ parts: [{{ text: 'DIVULGAÇÃO', type: 'white' }}, {{ text: 'CIENTÍFICA', type: 'red' }}] }},
-        {{ parts: [{{ text: 'COMBATE DE', type: 'white' }}, {{ text: 'ROBÔS', type: 'red' }}] }},
-        {{ parts: [{{ text: 'Tipo', type: 'white' }}, {{ text: 'muitão', type: 'red' }}, {{ text: 'cod error2234', type: 'white', lowercase: true, italic: true }}] }}
+        {{ parts: [{{ text: 'COMBATE DE', type: 'white' }}, {{ text: 'ROBÔS', type: 'red' }}] }}
       ], 3800, 7800);
 
       // Section 3: Projetos (frases enxutas para ocupar sempre 1 linha sem layout shift)
