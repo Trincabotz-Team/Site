@@ -146,7 +146,7 @@ for r in robots:
 
 robot_data_js_str = 'const robotData = ' + json.dumps(robot_data_js, indent=4, ensure_ascii=False) + ';'
 
-# Load Events, Competitions & Social Actions (2022–2026) — Decap CMS integrated
+# Load Events, Competitions & Social Actions (2022-2026): Decap CMS integrated
 with open('src/data/events_data.json', 'r', encoding='utf-8') as f:
     events_raw = json.load(f)
 
@@ -285,7 +285,7 @@ def _render_marquee_item(idx, name, url, is_duplicate=False):
     if url:
         if is_duplicate:
             return f'<a href="{url}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true" class="shrink-0 inline-flex items-center hover:scale-105 transition-transform" style="min-height:44px">{img}</a>'
-        return f'<a href="{url}" target="_blank" rel="noopener noreferrer" aria-label="{name} — Site oficial" class="shrink-0 inline-flex items-center hover:scale-105 transition-transform" style="min-height:44px">{img}</a>'
+        return f'<a href="{url}" target="_blank" rel="noopener noreferrer" aria-label="{name}: Site oficial" class="shrink-0 inline-flex items-center hover:scale-105 transition-transform" style="min-height:44px">{img}</a>'
     return img
 
 MARQUEE_HTML = ''.join(_render_marquee_item(i, n, u, False) for i, n, u in MARQUEE_SPONSORS)
@@ -806,7 +806,7 @@ html_content = f'''<!--
       background: radial-gradient(ellipse at center, transparent 40%, rgba(0,0,0,0.94) 100%) !important;
     }}
 
-    /* Gate 62: Root has overflow-x: clip on both html and body — never hidden */
+    /* Gate 62: Root has overflow-x: clip on both html and body: never hidden */
     html, body {{
       background-color: var(--color-bg);
       color: var(--color-text-main);
@@ -824,7 +824,7 @@ html_content = f'''<!--
       word-break: break-word;
     }}
 
-    /* Gate 59: No two-line clickable text on mobile — buttons, primary nav links, footer links */
+    /* Gate 59: No two-line clickable text on mobile: buttons, primary nav links, footer links */
     .touch-target, .agency-btn, nav a, footer a, .filter-pill {{
       white-space: nowrap;
       min-height: 44px;
@@ -3007,7 +3007,7 @@ html_content = f'''<!--
         <div class="flex items-center gap-2 sm:gap-3">
           <!-- COMMAND PALETTE MOVED TO FLOATING BUTTON -->
 
-          <!-- LANGUAGE DROPDOWN SELECTOR (TRILINGUAL: PT, EN, ES — hidden on mobile, available in Mais ☰) -->
+          <!-- LANGUAGE DROPDOWN SELECTOR (TRILINGUAL: PT, EN, ES: hidden on mobile, available in Mais ☰) -->
           <div id="lang-dropdown-wrapper" class="hidden md:block relative">
             <button 
               id="lang-toggle-btn"
@@ -3039,7 +3039,7 @@ html_content = f'''<!--
             </div>
           </div>
 
-          <!-- THEME DROPDOWN SELECTOR (NOITE / OLED / CLARO — hidden on mobile, available in Mais ☰) -->
+          <!-- THEME DROPDOWN SELECTOR (NOITE / OLED / CLARO: hidden on mobile, available in Mais ☰) -->
           <div id="theme-dropdown-wrapper" class="hidden md:block relative">
             <button 
               id="theme-toggle-btn"
@@ -3163,7 +3163,7 @@ html_content = f'''<!--
               Desempenho de Elite na Maior Arena da América Latina
             </h2>
             <p class="text-sm sm:text-base text-titanium-300 leading-relaxed mb-8">
-              O <strong class="text-white">Trincabotz UFCI-MG (antigo CEFET-MG)</strong> é presença constante e destaque na <strong class="text-white">RoboCore Experience (RCX)</strong>, o principal circuito de robótica competitiva da América Latina. Enfrentando as maiores equipes universitárias e independentes do país, acumulamos pódios em múltiplas classes de peso — de <em>Fairyweight</em> (150g) e <em>Antweight</em> (454g) até <em>Featherweight</em> (13,6kg), <em>Lightweight</em> (27,2kg) e <em>Middleweight</em> (54,4kg) — com máquinas icônicas como <strong class="text-white">Orthus</strong>, <strong class="text-white">F-18</strong>, <strong class="text-white">Cáragor</strong> e <strong class="text-white">Cronos</strong>.
+              O <strong class="text-white">Trincabotz UFCI-MG (antigo CEFET-MG)</strong> é presença constante e destaque na <strong class="text-white">RoboCore Experience (RCX)</strong>, o principal circuito de robótica competitiva da América Latina. Enfrentando as maiores equipes universitárias e independentes do país, acumulamos pódios em múltiplas classes de peso: de <em>Fairyweight</em> (150g) e <em>Antweight</em> (454g) até <em>Featherweight</em> (13,6kg), <em>Lightweight</em> (27,2kg) e <em>Middleweight</em> (54,4kg): com máquinas icônicas como <strong class="text-white">Orthus</strong>, <strong class="text-white">F-18</strong>, <strong class="text-white">Cáragor</strong> e <strong class="text-white">Cronos</strong>.
             </p>
             <div class="grid grid-cols-3 gap-4 pt-4">
               <div>
@@ -3825,7 +3825,7 @@ html_content = f'''<!--
         <!-- RODAPÉ DE FONTES OFICIAIS -->
         <div class="mt-6 pt-4 border-t border-surface-border flex flex-col gap-3 text-[10px] font-mono text-titanium-400">
           <p class="leading-relaxed text-titanium-400/90">
-            * <strong class="text-titanium-300">Nota Metodológica e de Registro:</strong> A contagem apresentada reflete exclusivamente as premiações com lastro documental público ou registro oficial digitalizado até a presente data. Este levantamento não esgota o acervo físico total de troféus do Trincabotz, uma vez que contempla histórico desde 2004 — incluindo competições de acesso restrito à imprensa, torneios internos/regionais e edições anteriores à digitalização dos arquivos, cujos registros oficiais não se encontram mais disponíveis para consulta pública, remanescendo apenas os troféus físicos no acervo da equipe.
+            * <strong class="text-titanium-300">Nota Metodológica e de Registro:</strong> A contagem apresentada reflete exclusivamente as premiações com lastro documental público ou registro oficial digitalizado até a presente data. Este levantamento não esgota o acervo físico total de troféus do Trincabotz, uma vez que contempla histórico desde 2004: incluindo competições de acesso restrito à imprensa, torneios internos/regionais e edições anteriores à digitalização dos arquivos, cujos registros oficiais não se encontram mais disponíveis para consulta pública, remanescendo apenas os troféus físicos no acervo da equipe.
           </p>
           <div class="flex flex-wrap items-center justify-between gap-4">
             <span>Fontes Oficiais: Tabela Oficial de Premiações Trincabotz · Tapout.gg · RoboCore Event Manager (#13) · RoboCore Elo · CEFET-MG · RoboGames · Techfest · TechnoXian</span>
@@ -4113,11 +4113,11 @@ html_content = f'''<!--
             </h2>
             <div class="text-sm text-titanium-300" style="display: flex; flex-direction: column; gap: 1.75rem;">
               <div>
-                <div class="font-display font-bold text-white" style="margin-bottom: 0.5rem;">RoboGames — Califórnia, EUA</div>
+                <div class="font-display font-bold text-white" style="margin-bottom: 0.5rem;">RoboGames: Califórnia, EUA</div>
                 <p class="leading-relaxed">Conquista histórica do <strong class="text-white">3º lugar internacional (Bronze)</strong> na categoria Sumô LEGO em 2017, levando o nome da UFCI-MG (antigo CEFET-MG) ao pódio das "Olimpíadas da Robótica".</p>
               </div>
               <div>
-                <div class="font-display font-bold text-white" style="margin-bottom: 0.5rem;">TechnoXian — Nova Délhi, Índia</div>
+                <div class="font-display font-bold text-white" style="margin-bottom: 0.5rem;">TechnoXian, Nova Délhi, Índia</div>
                 <p class="leading-relaxed">Participação nas finais mundiais do maior campeonato de robótica da Ásia (apoiado pela AICRA e Governo da Índia), competindo em combate de robôs e modalidades de alta complexidade.</p>
               </div>
               <div>
@@ -4403,7 +4403,7 @@ html_content = f'''<!--
               <h2 id="trinca-meta-name" class="font-display font-black text-3xl sm:text-4xl text-white uppercase tracking-tight mb-1">Astérion</h2>
               <p id="trinca-meta-cat" class="text-xs font-mono text-titanium-400 mb-5">Lightweight · 27,2 kg (60 lb)</p>
               <p id="trinca-meta-desc" class="text-xs sm:text-sm font-sans text-titanium-300 leading-relaxed mb-6">
-                Robô de combate invertível de duas rodas da categoria <strong class="text-white font-semibold">Lightweight (27,2 kg / 60 lb)</strong>, em atividade desde 2016 e equipado com <strong class="text-white font-semibold">disco vertical (vertical spinner)</strong>. Ocupa o <strong class="text-white font-semibold">#2 lugar no ranking histórico</strong> da RoboCore na categoria, com <strong class="text-white font-semibold">7 pódios oficiais</strong> — incluindo <strong class="text-white font-semibold">1º lugar na RCX CPBR14 (2022)</strong>, 2º na RCX CPBR17 (2025), 3º na RCX 2026 Mauá — e participações na <strong class="text-white font-semibold">RoboGames 2017 e 2018</strong> (2V–2D em ambas).
+                Robô de combate invertível de duas rodas da categoria <strong class="text-white font-semibold">Lightweight (27,2 kg / 60 lb)</strong>, em atividade desde 2016 e equipado com <strong class="text-white font-semibold">disco vertical (vertical spinner)</strong>. Ocupa o <strong class="text-white font-semibold">#2 lugar no ranking histórico</strong> da RoboCore na categoria, com <strong class="text-white font-semibold">7 pódios oficiais</strong>: incluindo <strong class="text-white font-semibold">1º lugar na RCX CPBR14 (2022)</strong>, 2º na RCX CPBR17 (2025), 3º na RCX 2026 Mauá: e participações na <strong class="text-white font-semibold">RoboGames 2017 e 2018</strong> (2V-2D em ambas).
               </p>
 
               <p id="trinca-model-status" role="status" aria-live="polite" class="sr-only">
@@ -4452,7 +4452,7 @@ html_content = f'''<!--
 
   </section>
 
-  <!-- 04. AÇÕES SOCIAIS, COMPETIÇÕES & EVENTOS (CATÁLOGO 2022–2026 INTEGRADO AO DECAP CMS) -->
+  <!-- 04. AÇÕES SOCIAIS, COMPETIÇÕES & EVENTOS (CATÁLOGO 2022-2026 INTEGRADO AO DECAP CMS) -->
   <section id="acoes" class="spa-view relative py-28 px-4 sm:px-6 lg:px-8 z-10 overflow-hidden">
 
     <div class="max-w-7xl mx-auto">
@@ -4508,7 +4508,7 @@ html_content = f'''<!--
         </div>
       </div>
 
-      <!-- GRADE DOS {ev_count_all} EVENTOS, COMPETIÇÕES E AÇÕES SOCIAIS (2022–2026) -->
+      <!-- GRADE DOS {ev_count_all} EVENTOS, COMPETIÇÕES E AÇÕES SOCIAIS (2022-2026) -->
       <div id="events-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
 {events_grid_str}
       </div>
@@ -5280,7 +5280,7 @@ html_content = f'''<!--
 
       </div>
 
-      <!-- PERGUNTAS FREQUENTES (DECK INTERATIVO AUTORAL — SPLIT-PANE) -->
+      <!-- PERGUNTAS FREQUENTES (DECK INTERATIVO AUTORAL: SPLIT-PANE) -->
       <div id="contato-faq" class="rounded-2xl bg-surface/90 border border-surface-border" style="padding: 2.25rem;">
         <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6 pb-5 border-b border-surface-border">
           <div>
@@ -5588,7 +5588,7 @@ html_content = f'''<!--
       <div class="legal-no-print flex items-center justify-between gap-3 px-5 py-4 border-b border-white/10 shrink-0">
         <div>
           <span class="text-[10px] font-mono uppercase tracking-widest text-primary block">Marco Jurídico · LGPD &amp; Transparência</span>
-          <h2 id="legal-modal-title" class="text-base sm:text-lg font-display font-bold tracking-tight">Termos de Uso, Privacidade e Disclaimers — Trincabotz UFCI-MG</h2>
+          <h2 id="legal-modal-title" class="text-base sm:text-lg font-display font-bold tracking-tight">Termos de Uso, Privacidade e Disclaimers: Trincabotz UFCI-MG</h2>
         </div>
         <div class="flex items-center gap-2 shrink-0">
           <button type="button" aria-label="Imprimir ou salvar Termos e Privacidade em PDF" onclick="printLegalDocument()" class="px-3 py-1.5 rounded-lg border border-surface-border bg-surface-raised text-xs font-mono text-titanium-200 hover:text-white transition-colors inline-flex items-center gap-1.5" style="min-height: 36px;">
@@ -5636,24 +5636,24 @@ html_content = f'''<!--
           </div>
 
           <section id="legal-c1" class="legal-clause space-y-2 scroll-mt-4">
-            <h3 class="text-base font-display font-bold text-white">Cláusula 1 — Natureza do Serviço e Segurança da Infraestrutura</h3>
+            <h3 class="text-base font-display font-bold text-white">Cláusula 1: Natureza do Serviço e Segurança da Infraestrutura</h3>
             <p>Este portal constitui uma plataforma web informativa e institucional mantida pela equipe estudantil <strong>Trincabotz</strong>, vinculada ao projeto de extensão e competição tecnológica no Campus II da UFCI-MG (antigo CEFET-MG).</p>
             <p>A infraestrutura emprega boas práticas de segurança da informação, incluindo entrega estática com criptografia em trânsito via <strong>HTTPS/TLS</strong>, minimização de scripts externos e ausência de coleta automatizada de credenciais ou dados bancários.</p>
           </section>
 
           <section id="legal-c2" class="legal-clause space-y-2 scroll-mt-4">
-            <h3 class="text-base font-display font-bold text-white">Cláusula 2 — Disclaimer de Não-Oficialidade e Isenção Institucional</h3>
-            <p>Embora a equipe atue no ambiente acadêmico da UFCI-MG (antigo CEFET-MG) (NEAC / DEMAT — Campus II), este website é mantido de forma autônoma pelos membros e pela Capitania do Trincabotz. <strong>Ele não é órgão administrativo, filial, preposto ou portal oficial da autarquia UFCI-MG</strong>, nem substitui os sistemas acadêmicos oficiais (como SIGAA ou portais institucionais).</p>
+            <h3 class="text-base font-display font-bold text-white">Cláusula 2: Disclaimer de Não-Oficialidade e Isenção Institucional</h3>
+            <p>Embora a equipe atue no ambiente acadêmico da UFCI-MG (antigo CEFET-MG) (NEAC / DEMAT, Campus II), este website é mantido de forma autônoma pelos membros e pela Capitania do Trincabotz. <strong>Ele não é órgão administrativo, filial, preposto ou portal oficial da autarquia UFCI-MG</strong>, nem substitui os sistemas acadêmicos oficiais (como SIGAA ou portais institucionais).</p>
             <p>Eventuais informações sobre processos seletivos, calendários ou editais devem ser confirmadas nos comunicados oficiais publicados pela equipe e nos canais formais da instituição, prevalecendo sempre os documentos oficiais com fé pública em caso de divergência.</p>
           </section>
 
           <section id="legal-c3" class="legal-clause space-y-2 scroll-mt-4">
-            <h3 class="text-base font-display font-bold text-white">Cláusula 3 — Uso de Dados Públicos (Lei nº 12.527/2011)</h3>
-            <p>Dados institucionais de acesso público — como endereço do campus, departamentos acadêmicos (NEAC/DEMAT), resultados históricos de torneios públicos (RoboCore Experience, Winter Challenge, Technoxian) e categorias oficiais de competição — são exibidos em consonância com a <strong>Lei de Acesso à Informação (Lei nº 12.527/2011)</strong> e o princípio constitucional da publicidade (Art. 37 da CF/88).</p>
+            <h3 class="text-base font-display font-bold text-white">Cláusula 3: Uso de Dados Públicos (Lei nº 12.527/2011)</h3>
+            <p>Dados institucionais de acesso público: como endereço do campus, departamentos acadêmicos (NEAC/DEMAT), resultados históricos de torneios públicos (RoboCore Experience, Winter Challenge, Technoxian) e categorias oficiais de competição: são exibidos em consonância com a <strong>Lei de Acesso à Informação (Lei nº 12.527/2011)</strong> e o princípio constitucional da publicidade (Art. 37 da CF/88).</p>
           </section>
 
           <section id="legal-c4" class="legal-clause space-y-3 scroll-mt-4">
-            <h3 class="text-base font-display font-bold text-white">Cláusula 4 — Proteção de Dados Pessoais (LGPD) e Ciclo de Vida</h3>
+            <h3 class="text-base font-display font-bold text-white">Cláusula 4: Proteção de Dados Pessoais (LGPD) e Ciclo de Vida</h3>
             <p>Adotamos o princípio da <strong>minimização de dados</strong> e prioridade de armazenamento local (<em>Local-First Priority</em>):</p>
             <div class="overflow-x-auto">
               <table class="legal-table">
@@ -5690,23 +5690,23 @@ html_content = f'''<!--
           </section>
 
           <section id="legal-c5" class="legal-clause space-y-2 scroll-mt-4">
-            <h3 class="text-base font-display font-bold text-white">Cláusula 5 — Conteúdo de Terceiros e Notice and Take Down (Lei nº 12.965/2014)</h3>
+            <h3 class="text-base font-display font-bold text-white">Cláusula 5: Conteúdo de Terceiros e Notice and Take Down (Lei nº 12.965/2014)</h3>
             <p>Em conformidade com o <strong>Marco Civil da Internet (Lei nº 12.965/2014, Art. 19)</strong>, caso qualquer usuário, patrocinador ou terceiro identifique conteúdo, imagem ou menção que entenda inadequada ou em desacordo com autorização prévia, disponibilizamos canal célere de notificação e retirada (<em>Notice and Take Down</em>) através do e-mail <strong>equipe@trincabotz.com.br</strong>.</p>
           </section>
 
           <section id="legal-c6" class="legal-clause space-y-2 scroll-mt-4">
-            <h3 class="text-base font-display font-bold text-white">Cláusula 6 — Direitos Autorais e Propriedade Intelectual (Lei nº 9.610/1998)</h3>
+            <h3 class="text-base font-display font-bold text-white">Cláusula 6: Direitos Autorais e Propriedade Intelectual (Lei nº 9.610/1998)</h3>
             <p>Os textos originais, especificações técnicas dos robôs do Trincabotz, fotografias de oficina/arena e identidade visual da equipe são protegidos pela <strong>Lei de Direitos Autorais (Lei nº 9.610/1998)</strong>. Logotipos de parceiros, patrocinadores e instituições exibidos neste portal pertencem aos seus respectivos titulares e são utilizados estritamente para reconhecimento institucional e divulgação de apoio técnico-científico.</p>
           </section>
 
           <section id="legal-c7" class="legal-clause space-y-2 scroll-mt-4">
-            <h3 class="text-base font-display font-bold text-white">Cláusula 7 — Limitação de Responsabilidade e Disponibilidade</h3>
+            <h3 class="text-base font-display font-bold text-white">Cláusula 7: Limitação de Responsabilidade e Disponibilidade</h3>
             <p>Este portal é fornecido no estado em que se encontra (<em>as is</em>), sem garantia de disponibilidade ininterrupta. Fichas técnicas de robôs (massas, ligas, armamentos) e métricas históricas têm caráter informativo e podem ser atualizadas continuamente conforme a evolução dos projetos de engenharia da equipe.</p>
           </section>
 
           <section id="legal-c8" class="legal-clause space-y-2 scroll-mt-4 pb-4">
-            <h3 class="text-base font-display font-bold text-white">Cláusula 8 — Legislação Aplicável, Eleição de Foro e Canal DPO</h3>
-            <p>Estes Termos são regidos exclusivamente pelas leis da <strong>República Federativa do Brasil</strong>. Fica eleito o foro da Comarca de <strong>Belo Horizonte — Minas Gerais</strong> para dirimir eventuais controvérsias.</p>
+            <h3 class="text-base font-display font-bold text-white">Cláusula 8: Legislação Aplicável, Eleição de Foro e Canal DPO</h3>
+            <p>Estes Termos são regidos exclusivamente pelas leis da <strong>República Federativa do Brasil</strong>. Fica eleito o foro da Comarca de <strong>Belo Horizonte: Minas Gerais</strong> para dirimir eventuais controvérsias.</p>
             <p><strong>Canal direto com a Capitania / Encarregado pelo Tratamento de Dados (DPO):</strong> <a href="mailto:equipe@trincabotz.com.br" class="text-primary underline">equipe@trincabotz.com.br</a> · WhatsApp oficial: +55 (31) 97264-2554.</p>
           </section>
         </div>
@@ -5721,7 +5721,7 @@ html_content = f'''<!--
       <div class="a11y-no-print flex items-center justify-between gap-3 px-5 py-4 border-b border-surface-border shrink-0">
         <div>
           <span class="text-[10px] font-mono uppercase tracking-widest text-primary block">Inclusão Digital · W3C WCAG 2.2 Nível AA · LBI &amp; eMAG</span>
-          <h2 id="a11y-modal-title" class="text-base sm:text-lg font-display font-bold tracking-tight text-white">Acessibilidade Digital &amp; Conformidade WCAG 2.2 AA — Trincabotz UFCI-MG</h2>
+          <h2 id="a11y-modal-title" class="text-base sm:text-lg font-display font-bold tracking-tight text-white">Acessibilidade Digital &amp; Conformidade WCAG 2.2 AA: Trincabotz UFCI-MG</h2>
         </div>
         <div class="flex items-center gap-2 shrink-0">
           <button type="button" aria-label="Imprimir ou salvar Declaração de Acessibilidade em PDF" onclick="printA11yDocument()" class="px-3 py-1.5 rounded-lg border border-surface-border bg-surface-raised text-xs font-mono text-titanium-200 hover:text-white transition-colors inline-flex items-center gap-1.5" style="min-height: 36px;">
@@ -5829,7 +5829,7 @@ html_content = f'''<!--
                   <tr>
                     <td><strong>1. Perceptível</strong></td>
                     <td>1.1.1, 1.3.1, 1.4.3, 1.4.4, 1.4.10, 1.4.11, 1.4.12</td>
-                    <td>Textos alternativos sem redundância; landmarks semânticos (<code>header</code>, <code>nav</code>, <code>main</code>, <code>aside</code>, <code>footer</code>); hierarquia estrita <code>h1–h4</code> por vista; contraste mínimo aferido <code>≥ 4,5:1</code> nos temas Noite, OLED e Claro (e modo opcional AAA <code>≥ 7:1</code>); refluxo responsivo até 320px.</td>
+                    <td>Textos alternativos sem redundância; landmarks semânticos (<code>header</code>, <code>nav</code>, <code>main</code>, <code>aside</code>, <code>footer</code>); hierarquia estrita <code>h1-h4</code> por vista; contraste mínimo aferido <code>≥ 4,5:1</code> nos temas Noite, OLED e Claro (e modo opcional AAA <code>≥ 7:1</code>); refluxo responsivo até 320px.</td>
                   </tr>
                   <tr>
                     <td><strong>2. Operável</strong></td>
@@ -5892,7 +5892,7 @@ html_content = f'''<!--
           <section id="a11y-s5" class="a11y-section space-y-2 scroll-mt-4">
             <h3 class="text-base font-display font-bold text-white">5. Metodologia de Auditoria e Testes</h3>
             <p>
-              A conformidade técnica deste portal é verificada por bateria automatizada de <strong>60 varreduras completas com axe-core 4.10.2</strong> (pacotes normativos <code>wcag2a</code>, <code>wcag2aa</code>, <code>wcag21a</code>, <code>wcag21aa</code>, <code>wcag22aa</code> e <code>best-practice</code> — 60 regras aprovadas e <strong>0 violações</strong>) combinada a <strong>8 testes funcionais comportamentais</strong> sobre motor Chromium real (Playwright) em viewports Desktop (<code>1400×920</code>), Mobile (<code>390×844</code>) e Refluxo Extremo (<code>320×640</code>), cobrindo todas as 7 rotas SPA, o Visualizador 3D WebGL, os 4 diálogos modais e os modos assistivos nos temas Noite, Meia-noite (OLED) e Claro.
+              A conformidade técnica deste portal é verificada por bateria automatizada de <strong>60 varreduras completas com axe-core 4.10.2</strong> (pacotes normativos <code>wcag2a</code>, <code>wcag2aa</code>, <code>wcag21a</code>, <code>wcag21aa</code>, <code>wcag22aa</code> e <code>best-practice</code>: 60 regras aprovadas e <strong>0 violações</strong>) combinada a <strong>8 testes funcionais comportamentais</strong> sobre motor Chromium real (Playwright) em viewports Desktop (<code>1400×920</code>), Mobile (<code>390×844</code>) e Refluxo Extremo (<code>320×640</code>), cobrindo todas as 7 rotas SPA, o Visualizador 3D WebGL, os 4 diálogos modais e os modos assistivos nos temas Noite, Meia-noite (OLED) e Claro.
             </p>
             <p class="text-xs font-mono text-titanium-400">
               Nota sobre conteúdo de terceiros: mapas interativos incorporados sob demanda via Google Maps (<code>&lt;iframe title="..."&gt;</code>) possuem rotulagem acessível no contêiner, mas seus controles internos dependem do provedor externo; por isso disponibilizamos sempre o endereço completo em texto puro e link direto alternativo.
@@ -8401,78 +8401,78 @@ html_content = f'''<!--
       pt: {{
         apoio: {{
           subject: '[Parceria · Cota Apoio] Interesse em Apoiar o Trincabotz UFCI-MG',
-          body: 'Olá equipe Trincabotz UFCI-MG,\\n\\nTemos interesse em apoiar a equipe na Cota Apoio (Insumos & Permuta — até R$ 1.500).\\n\\n• Nome / Responsável: [Preencha seu nome]\\n• Empresa / Instituição: [Preencha o nome da empresa]\\n• Cargo / Telefone (WhatsApp): [Preencha seu telefone]\\n• Insumos, ferramentas ou serviços oferecidos: [Descreva brevemente]\\n• Disponibilidade para reunião ou visita ao NEAC/UFCI-MG: [Sugira datas/horários]\\n\\nAguardamos o retorno!'
+          body: 'Olá equipe Trincabotz UFCI-MG,\\n\\nTemos interesse em apoiar a equipe na Cota Apoio (Insumos & Permuta: até R$ 1.500).\\n\\n• Nome / Responsável: [Preencha seu nome]\\n• Empresa / Instituição: [Preencha o nome da empresa]\\n• Cargo / Telefone (WhatsApp): [Preencha seu telefone]\\n• Insumos, ferramentas ou serviços oferecidos: [Descreva brevemente]\\n• Disponibilidade para reunião ou visita ao NEAC/UFCI-MG: [Sugira datas/horários]\\n\\nAguardamos o retorno!'
         }},
         bronze: {{
           subject: '[Parceria · Cota Bronze] Interesse em Apoio Trincabotz UFCI-MG',
-          body: 'Olá equipe Trincabotz UFCI-MG,\\n\\nTemos interesse em apoiar a equipe na Cota Bronze (Exposição Regional — R$ 1.5k a R$ 4k).\\n\\n• Nome / Responsável: [Preencha seu nome]\\n• Empresa / Instituição: [Preencha o nome da empresa]\\n• Cargo / Telefone (WhatsApp): [Preencha seu telefone]\\n• Observações sobre banners/eventos ou vídeos: [Preencha se desejar]\\n• Disponibilidade para reunião: [Sugira datas/horários]\\n\\nAguardamos o retorno!'
+          body: 'Olá equipe Trincabotz UFCI-MG,\\n\\nTemos interesse em apoiar a equipe na Cota Bronze (Exposição Regional: R$ 1.5k a R$ 4k).\\n\\n• Nome / Responsável: [Preencha seu nome]\\n• Empresa / Instituição: [Preencha o nome da empresa]\\n• Cargo / Telefone (WhatsApp): [Preencha seu telefone]\\n• Observações sobre banners/eventos ou vídeos: [Preencha se desejar]\\n• Disponibilidade para reunião: [Sugira datas/horários]\\n\\nAguardamos o retorno!'
         }},
         prata: {{
           subject: '[Parceria · Cota Prata] Interesse em Apoio Trincabotz UFCI-MG',
-          body: 'Olá equipe Trincabotz UFCI-MG,\\n\\nTemos interesse em apoiar a equipe na Cota Prata (Camisa Oficial — R$ 4k a R$ 8k).\\n\\n• Nome / Responsável: [Preencha seu nome]\\n• Empresa / Instituição: [Preencha o nome da empresa]\\n• Cargo / Telefone (WhatsApp): [Preencha seu telefone]\\n• Preferências de aplicação de marca na camisa oficial: [Preencha se desejar]\\n• Disponibilidade para reunião: [Sugira datas/horários]\\n\\nAguardamos o retorno!'
+          body: 'Olá equipe Trincabotz UFCI-MG,\\n\\nTemos interesse em apoiar a equipe na Cota Prata (Camisa Oficial: R$ 4k a R$ 8k).\\n\\n• Nome / Responsável: [Preencha seu nome]\\n• Empresa / Instituição: [Preencha o nome da empresa]\\n• Cargo / Telefone (WhatsApp): [Preencha seu telefone]\\n• Preferências de aplicação de marca na camisa oficial: [Preencha se desejar]\\n• Disponibilidade para reunião: [Sugira datas/horários]\\n\\nAguardamos o retorno!'
         }},
         ouro: {{
           subject: '[Parceria · Cota Ouro] Interesse em Apoio Trincabotz UFCI-MG',
-          body: 'Olá equipe Trincabotz UFCI-MG,\\n\\nTemos interesse em apoiar a equipe na Cota Ouro (Logo nas Armaduras — R$ 8k a R$ 16k).\\n\\n• Nome / Responsável: [Preencha seu nome]\\n• Empresa / Instituição: [Preencha o nome da empresa]\\n• Cargo / Telefone (WhatsApp): [Preencha seu telefone]\\n• Robôs ou competições de maior interesse: [Preencha se desejar]\\n• Disponibilidade para reunião com a capitania: [Sugira datas/horários]\\n\\nAguardamos o retorno!'
+          body: 'Olá equipe Trincabotz UFCI-MG,\\n\\nTemos interesse em apoiar a equipe na Cota Ouro (Logo nas Armaduras: R$ 8k a R$ 16k).\\n\\n• Nome / Responsável: [Preencha seu nome]\\n• Empresa / Instituição: [Preencha o nome da empresa]\\n• Cargo / Telefone (WhatsApp): [Preencha seu telefone]\\n• Robôs ou competições de maior interesse: [Preencha se desejar]\\n• Disponibilidade para reunião com a capitania: [Sugira datas/horários]\\n\\nAguardamos o retorno!'
         }},
         diamante: {{
-          subject: '[Parceria · Cota Diamante Master] Proposta Estratégica — Trincabotz UFCI-MG',
-          body: 'Olá capitania Trincabotz UFCI-MG,\\n\\nTemos interesse em estabelecer uma parceria estratégica na Cota Diamante Master (Naming Rights — a partir de R$ 16k).\\n\\n• Nome / Responsável: [Preencha seu nome]\\n• Empresa / Instituição: [Preencha o nome da empresa]\\n• Cargo / Telefone (WhatsApp): [Preencha seu telefone]\\n• Interesse em Naming Rights / Recrutamento UFCI-MG: [Detalhe suas prioridades]\\n• Disponibilidade para reunião presencial ou online: [Sugira datas/horários]\\n\\nAguardamos o retorno!'
+          subject: '[Parceria · Cota Diamante Master] Proposta Estratégica: Trincabotz UFCI-MG',
+          body: 'Olá capitania Trincabotz UFCI-MG,\\n\\nTemos interesse em estabelecer uma parceria estratégica na Cota Diamante Master (Naming Rights: a partir de R$ 16k).\\n\\n• Nome / Responsável: [Preencha seu nome]\\n• Empresa / Instituição: [Preencha o nome da empresa]\\n• Cargo / Telefone (WhatsApp): [Preencha seu telefone]\\n• Interesse em Naming Rights / Recrutamento UFCI-MG: [Detalhe suas prioridades]\\n• Disponibilidade para reunião presencial ou online: [Sugira datas/horários]\\n\\nAguardamos o retorno!'
         }},
         geral: {{
-          subject: '[Contato Institucional] Parceria / Mensagem — Trincabotz UFCI-MG',
+          subject: '[Contato Institucional] Parceria / Mensagem: Trincabotz UFCI-MG',
           body: 'Olá equipe Trincabotz UFCI-MG,\\n\\nGostaria de entrar em contato com a capitania sobre:\\n\\n• Nome / Responsável: [Preencha seu nome]\\n• Empresa / Instituição: [Preencha se aplicável]\\n• Telefone / WhatsApp: [Preencha seu telefone]\\n• Assunto (Apoio, Ação Social, Visita Técnica ou Imprensa): [Descreva aqui]\\n\\nAguardo retorno!'
         }}
       }},
       en: {{
         apoio: {{
           subject: '[Partnership · Supporter Tier] Interest in Supporting Trincabotz UFCI-MG',
-          body: 'Hello Trincabotz UFCI-MG team,\\n\\nWe are interested in supporting the team under the Supporter Tier (Supplies & Barter — up to R$ 1,500).\\n\\n• Name / Contact Person: [Fill in your name]\\n• Company / Organization: [Fill in company name]\\n• Role / Phone (WhatsApp): [Fill in your phone]\\n• Supplies, tools, or services offered: [Describe briefly]\\n• Meeting availability: [Suggest dates/times]\\n\\nLooking forward to your reply!'
+          body: 'Hello Trincabotz UFCI-MG team,\\n\\nWe are interested in supporting the team under the Supporter Tier (Supplies & Barter: up to R$ 1,500).\\n\\n• Name / Contact Person: [Fill in your name]\\n• Company / Organization: [Fill in company name]\\n• Role / Phone (WhatsApp): [Fill in your phone]\\n• Supplies, tools, or services offered: [Describe briefly]\\n• Meeting availability: [Suggest dates/times]\\n\\nLooking forward to your reply!'
         }},
         bronze: {{
-          subject: '[Partnership · Bronze Tier] Support Interest — Trincabotz UFCI-MG',
-          body: 'Hello Trincabotz UFCI-MG team,\\n\\nWe are interested in supporting the team under the Bronze Tier (Regional Exposure — R$ 1.5k to 4k).\\n\\n• Name / Contact Person: [Fill in your name]\\n• Company / Organization: [Fill in company name]\\n• Role / Phone (WhatsApp): [Fill in your phone]\\n• Notes on event banners or YouTube placement: [Fill if applicable]\\n• Meeting availability: [Suggest dates/times]\\n\\nLooking forward to your reply!'
+          subject: '[Partnership · Bronze Tier] Support Interest: Trincabotz UFCI-MG',
+          body: 'Hello Trincabotz UFCI-MG team,\\n\\nWe are interested in supporting the team under the Bronze Tier (Regional Exposure: R$ 1.5k to 4k).\\n\\n• Name / Contact Person: [Fill in your name]\\n• Company / Organization: [Fill in company name]\\n• Role / Phone (WhatsApp): [Fill in your phone]\\n• Notes on event banners or YouTube placement: [Fill if applicable]\\n• Meeting availability: [Suggest dates/times]\\n\\nLooking forward to your reply!'
         }},
         prata: {{
-          subject: '[Partnership · Silver Tier] Support Interest — Trincabotz UFCI-MG',
-          body: 'Hello Trincabotz UFCI-MG team,\\n\\nWe are interested in supporting the team under the Silver Tier (Official Jersey — R$ 4k to 8k).\\n\\n• Name / Contact Person: [Fill in your name]\\n• Company / Organization: [Fill in company name]\\n• Role / Phone (WhatsApp): [Fill in your phone]\\n• Brand placement preferences: [Fill if applicable]\\n• Meeting availability: [Suggest dates/times]\\n\\nLooking forward to your reply!'
+          subject: '[Partnership · Silver Tier] Support Interest: Trincabotz UFCI-MG',
+          body: 'Hello Trincabotz UFCI-MG team,\\n\\nWe are interested in supporting the team under the Silver Tier (Official Jersey: R$ 4k to 8k).\\n\\n• Name / Contact Person: [Fill in your name]\\n• Company / Organization: [Fill in company name]\\n• Role / Phone (WhatsApp): [Fill in your phone]\\n• Brand placement preferences: [Fill if applicable]\\n• Meeting availability: [Suggest dates/times]\\n\\nLooking forward to your reply!'
         }},
         ouro: {{
-          subject: '[Partnership · Gold Tier] Support Interest — Trincabotz UFCI-MG',
-          body: 'Hello Trincabotz UFCI-MG team,\\n\\nWe are interested in supporting the team under the Gold Tier (Robot Armor Logo — R$ 8k to 16k).\\n\\n• Name / Contact Person: [Fill in your name]\\n• Company / Organization: [Fill in company name]\\n• Role / Phone (WhatsApp): [Fill in your phone]\\n• Preferred robots or tournaments: [Fill if applicable]\\n• Meeting availability with the captaincy: [Suggest dates/times]\\n\\nLooking forward to your reply!'
+          subject: '[Partnership · Gold Tier] Support Interest: Trincabotz UFCI-MG',
+          body: 'Hello Trincabotz UFCI-MG team,\\n\\nWe are interested in supporting the team under the Gold Tier (Robot Armor Logo: R$ 8k to 16k).\\n\\n• Name / Contact Person: [Fill in your name]\\n• Company / Organization: [Fill in company name]\\n• Role / Phone (WhatsApp): [Fill in your phone]\\n• Preferred robots or tournaments: [Fill if applicable]\\n• Meeting availability with the captaincy: [Suggest dates/times]\\n\\nLooking forward to your reply!'
         }},
         diamante: {{
-          subject: '[Partnership · Diamond Master Tier] Strategic Proposal — Trincabotz UFCI-MG',
-          body: 'Hello Trincabotz UFCI-MG captaincy,\\n\\nWe are interested in a strategic partnership under the Diamond Master Tier (Naming Rights — from R$ 16k).\\n\\n• Name / Contact Person: [Fill in your name]\\n• Company / Organization: [Fill in company name]\\n• Role / Phone (WhatsApp): [Fill in your phone]\\n• Naming Rights / Talent Recruiting goals: [Describe priorities]\\n• Meeting availability: [Suggest dates/times]\\n\\nLooking forward to your reply!'
+          subject: '[Partnership · Diamond Master Tier] Strategic Proposal: Trincabotz UFCI-MG',
+          body: 'Hello Trincabotz UFCI-MG captaincy,\\n\\nWe are interested in a strategic partnership under the Diamond Master Tier (Naming Rights: from R$ 16k).\\n\\n• Name / Contact Person: [Fill in your name]\\n• Company / Organization: [Fill in company name]\\n• Role / Phone (WhatsApp): [Fill in your phone]\\n• Naming Rights / Talent Recruiting goals: [Describe priorities]\\n• Meeting availability: [Suggest dates/times]\\n\\nLooking forward to your reply!'
         }},
         geral: {{
-          subject: '[Institutional Contact] Partnership / Inquiry — Trincabotz UFCI-MG',
+          subject: '[Institutional Contact] Partnership / Inquiry: Trincabotz UFCI-MG',
           body: 'Hello Trincabotz UFCI-MG team,\\n\\nI would like to get in touch regarding:\\n\\n• Name / Contact Person: [Fill in your name]\\n• Company / Organization: [Fill if applicable]\\n• Phone / WhatsApp: [Fill in your phone]\\n• Topic (Support, Social Action, Technical Visit, or Press): [Describe here]\\n\\nThank you!'
         }}
       }},
       es: {{
         apoio: {{
           subject: '[Alianza · Cuota Apoyo] Interés en Apoyar a Trincabotz UFCI-MG',
-          body: 'Hola equipo Trincabotz UFCI-MG,\\n\\nTenemos interés en apoyar al equipo en la Cuota Apoyo (Insumos y Permuta — hasta R$ 1.500).\\n\\n• Nombre / Responsable: [Complete su nombre]\\n• Empresa / Institución: [Complete el nombre de la empresa]\\n• Cargo / Teléfono (WhatsApp): [Complete su teléfono]\\n• Insumos, herramientas o servicios ofrecidos: [Describa brevemente]\\n• Disponibilidad para reunión: [Sugiera fechas/horarios]\\n\\n¡Quedamos atentos!'
+          body: 'Hola equipo Trincabotz UFCI-MG,\\n\\nTenemos interés en apoyar al equipo en la Cuota Apoyo (Insumos y Permuta: hasta R$ 1.500).\\n\\n• Nombre / Responsable: [Complete su nombre]\\n• Empresa / Institución: [Complete el nombre de la empresa]\\n• Cargo / Teléfono (WhatsApp): [Complete su teléfono]\\n• Insumos, herramientas o servicios ofrecidos: [Describa brevemente]\\n• Disponibilidad para reunión: [Sugiera fechas/horarios]\\n\\n¡Quedamos atentos!'
         }},
         bronze: {{
-          subject: '[Alianza · Cuota Bronce] Interés de Apoyo — Trincabotz UFCI-MG',
-          body: 'Hola equipo Trincabotz UFCI-MG,\\n\\nTenemos interés en apoyar al equipo en la Cuota Bronce (Exposición Regional — R$ 1.5k a 4k).\\n\\n• Nombre / Responsable: [Complete su nombre]\\n• Empresa / Institución: [Complete el nombre de la empresa]\\n• Cargo / Teléfono (WhatsApp): [Complete su teléfono]\\n• Comentarios sobre banners o videos: [Complete si lo desea]\\n• Disponibilidad para reunión: [Sugiera fechas/horarios]\\n\\n¡Quedamos atentos!'
+          subject: '[Alianza · Cuota Bronce] Interés de Apoyo: Trincabotz UFCI-MG',
+          body: 'Hola equipo Trincabotz UFCI-MG,\\n\\nTenemos interés en apoyar al equipo en la Cuota Bronce (Exposición Regional: R$ 1.5k a 4k).\\n\\n• Nombre / Responsable: [Complete su nombre]\\n• Empresa / Institución: [Complete el nombre de la empresa]\\n• Cargo / Teléfono (WhatsApp): [Complete su teléfono]\\n• Comentarios sobre banners o videos: [Complete si lo desea]\\n• Disponibilidad para reunión: [Sugiera fechas/horarios]\\n\\n¡Quedamos atentos!'
         }},
         prata: {{
-          subject: '[Alianza · Cuota Plata] Interés de Apoyo — Trincabotz UFCI-MG',
-          body: 'Hola equipo Trincabotz UFCI-MG,\\n\\nTenemos interés en apoyar al equipo en la Cuota Plata (Camiseta Oficial — R$ 4k a 8k).\\n\\n• Nombre / Responsable: [Complete su nombre]\\n• Empresa / Institución: [Complete el nombre de la empresa]\\n• Cargo / Teléfono (WhatsApp): [Complete su teléfono]\\n• Preferencias de marca en camiseta: [Complete si lo desea]\\n• Disponibilidad para reunión: [Sugiera fechas/horarios]\\n\\n¡Quedamos atentos!'
+          subject: '[Alianza · Cuota Plata] Interés de Apoyo: Trincabotz UFCI-MG',
+          body: 'Hola equipo Trincabotz UFCI-MG,\\n\\nTenemos interés en apoyar al equipo en la Cuota Plata (Camiseta Oficial: R$ 4k a 8k).\\n\\n• Nombre / Responsable: [Complete su nombre]\\n• Empresa / Institución: [Complete el nombre de la empresa]\\n• Cargo / Teléfono (WhatsApp): [Complete su teléfono]\\n• Preferencias de marca en camiseta: [Complete si lo desea]\\n• Disponibilidad para reunión: [Sugiera fechas/horarios]\\n\\n¡Quedamos atentos!'
         }},
         ouro: {{
-          subject: '[Alianza · Cuota Oro] Interés de Apoyo — Trincabotz UFCI-MG',
-          body: 'Hola equipo Trincabotz UFCI-MG,\\n\\nTenemos interés en apoyar al equipo en la Cuota Oro (Logo en Armaduras — R$ 8k a 16k).\\n\\n• Nombre / Responsable: [Complete su nombre]\\n• Empresa / Institución: [Complete el nombre de la empresa]\\n• Cargo / Teléfono (WhatsApp): [Complete su teléfono]\\n• Robots o torneos de mayor interés: [Complete si lo desea]\\n• Disponibilidad para reunión con la capitanía: [Sugiera fechas/horarios]\\n\\n¡Quedamos atentos!'
+          subject: '[Alianza · Cuota Oro] Interés de Apoyo: Trincabotz UFCI-MG',
+          body: 'Hola equipo Trincabotz UFCI-MG,\\n\\nTenemos interés en apoyar al equipo en la Cuota Oro (Logo en Armaduras: R$ 8k a 16k).\\n\\n• Nombre / Responsable: [Complete su nombre]\\n• Empresa / Institución: [Complete el nombre de la empresa]\\n• Cargo / Teléfono (WhatsApp): [Complete su teléfono]\\n• Robots o torneos de mayor interés: [Complete si lo desea]\\n• Disponibilidad para reunión con la capitanía: [Sugiera fechas/horarios]\\n\\n¡Quedamos atentos!'
         }},
         diamante: {{
-          subject: '[Alianza · Cuota Diamante Master] Propuesta Estratégica — Trincabotz UFCI-MG',
-          body: 'Hola capitanía de Trincabotz UFCI-MG,\\n\\nTenemos interés en una alianza estratégica en la Cuota Diamante Master (Naming Rights — desde R$ 16k).\\n\\n• Nombre / Responsable: [Complete su nombre]\\n• Empresa / Institución: [Complete el nombre de la empresa]\\n• Cargo / Teléfono (WhatsApp): [Complete su teléfono]\\n• Objetivos de Naming Rights / Talento: [Detalle sus prioridades]\\n• Disponibilidad para reunión: [Sugiera fechas/horarios]\\n\\n¡Quedamos atentos!'
+          subject: '[Alianza · Cuota Diamante Master] Propuesta Estratégica: Trincabotz UFCI-MG',
+          body: 'Hola capitanía de Trincabotz UFCI-MG,\\n\\nTenemos interés en una alianza estratégica en la Cuota Diamante Master (Naming Rights: desde R$ 16k).\\n\\n• Nombre / Responsable: [Complete su nombre]\\n• Empresa / Institución: [Complete el nombre de la empresa]\\n• Cargo / Teléfono (WhatsApp): [Complete su teléfono]\\n• Objetivos de Naming Rights / Talento: [Detalle sus prioridades]\\n• Disponibilidad para reunión: [Sugiera fechas/horarios]\\n\\n¡Quedamos atentos!'
         }},
         geral: {{
-          subject: '[Contacto Institucional] Alianza / Consulta — Trincabotz UFCI-MG',
+          subject: '[Contacto Institucional] Alianza / Consulta: Trincabotz UFCI-MG',
           body: 'Hola equipo Trincabotz UFCI-MG,\\n\\nMe gustaría comunicarme con la capitanía respecto a:\\n\\n• Nombre / Responsable: [Complete su nombre]\\n• Empresa / Institución: [Complete si aplica]\\n• Teléfono / WhatsApp: [Complete su teléfono]\\n• Asunto (Apoyo, Acción Social, Visita Técnica o Prensa): [Describa aquí]\\n\\n¡Muchas gracias!'
         }}
       }}
@@ -9220,7 +9220,7 @@ html_content = f'''<!--
             items.push({{
               cat: 'Robôs',
               icon: ICONS.bot,
-              title: `${{r.name}} — ${{r.category}}`,
+              title: `${{r.name}}: ${{r.category}}`,
               sub: subText,
               keywords: `${{r.name}} ${{r.category}} ${{specVals.join(' ')}} ${{r.victories || ''}} ${{r.desc || ''}}`,
               run: () => {{
@@ -10114,7 +10114,7 @@ html_content = f'''<!--
           return;
         }}
 
-        // 4G Mobile Guard: require explicit tap on <768px before downloading 12–56 MB GLB
+        // 4G Mobile Guard: require explicit tap on <768px before downloading 12-56 MB GLB
         if (window.innerWidth < 768 && !window.__trinca3DUserConsented) {{
           if (placeholderTitle) placeholderTitle.textContent = `${{r.name.toUpperCase()}} · 3D PRONTO`;
           if (tapLoadBtn) tapLoadBtn.classList.remove('hidden');

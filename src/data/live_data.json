@@ -147,10 +147,10 @@
       "category": "Lightweight",
       "group": "combate",
       "weight": "27,2 kg (60 lb)",
-      "cardHighlight": "35V–22D · #2 RoboCore",
+      "cardHighlight": "35V-22D · #2 RoboCore",
       "status": "Ativo (desde 2016)",
-      "victories": "35V–22D (61%) · 25 nocautes (71% KO/TKO) · 7 pódios em 14 eventos (3 Ouros, 1 Prata, 3 Bronzes) · #2 de 80 RoboCore",
-      "description": "Robô de combate inversível de duas rodas da categoria Lightweight (27,2 kg / 60 lb), em atividade desde 2016 e equipado com disco vertical (vertical spinner). Ocupa o #2 lugar no ranking histórico da RoboCore na categoria, com 7 pódios oficiais — incluindo 1º lugar na RCX CPBR14 (2022), 2º na RCX CPBR17 (2025), 3º na RCX 2026 Mauá — e participações na RoboGames 2017 e 2018 (2V–2D em ambas).",
+      "victories": "35V-22D (61%) · 25 nocautes (71% KO/TKO) · 7 pódios em 14 eventos (3 Ouros, 1 Prata, 3 Bronzes) · #2 de 80 RoboCore",
+      "description": "Robô de combate inversível de duas rodas da categoria Lightweight (27,2 kg / 60 lb), em atividade desde 2016 e equipado com disco vertical (vertical spinner). Ocupa o #2 lugar no ranking histórico da RoboCore na categoria, com 7 pódios oficiais: incluindo 1º lugar na RCX CPBR14 (2022), 2º na RCX CPBR17 (2025), 3º na RCX 2026 Mauá: e participações na RoboGames 2017 e 2018 (2V-2D em ambas).",
       "officialSpecs": [
         {
           "label": "Categoria Oficial",
@@ -166,11 +166,11 @@
         },
         {
           "label": "Atividade Oficial",
-          "value": "2016 – 2026 (Tapout / RoboCore)"
+          "value": "2016-2026 (Tapout / RoboCore)"
         }
       ],
       "officialStats": {
-        "record": "35V – 22D (61% vitórias)",
+        "record": "35V-22D (61% vitórias)",
         "ko": "25 nocautes (71% KO/TKO)",
         "podiums": "7 pódios em 14 eventos (3 Ouros, 1 Prata, 3 Bronzes)",
         "fights": "57 lutas oficiais",
@@ -209,10 +209,10 @@
       "category": "Lightweight",
       "group": "combate",
       "weight": "27,2 kg (60 lb)",
-      "cardHighlight": "18V–13D · #3 RoboCore",
+      "cardHighlight": "18V-13D · #3 RoboCore",
       "status": "Ativo (desde 2018)",
-      "victories": "18V–13D (58%) · 13 nocautes (72% KO/TKO) · 3 pódios em 7 eventos (1 Ouro, 2 Bronzes) · #3 de 80 RoboCore",
-      "description": "Robô de combate inversível da categoria Lightweight (27,2 kg / 60 lb), em atividade desde 2018 e equipado com arma do tipo eggbeater. Ocupa o #3 lugar no ranking histórico da RoboCore na categoria, com destaque para o 1º lugar (Ouro) na RCX CPBR17 (2025), o 3º lugar (Bronze) na RCX CPBR16 (2024) e a medalha de bronze (3º lugar, 3V–2D) na RoboGames 2018.",
+      "victories": "18V-13D (58%) · 13 nocautes (72% KO/TKO) · 3 pódios em 7 eventos (1 Ouro, 2 Bronzes) · #3 de 80 RoboCore",
+      "description": "Robô de combate inversível da categoria Lightweight (27,2 kg / 60 lb), em atividade desde 2018 e equipado com arma do tipo eggbeater. Ocupa o #3 lugar no ranking histórico da RoboCore na categoria, com destaque para o 1º lugar (Ouro) na RCX CPBR17 (2025), o 3º lugar (Bronze) na RCX CPBR16 (2024) e a medalha de bronze (3º lugar, 3V-2D) na RoboGames 2018.",
       "officialSpecs": [
         {
           "label": "Categoria Oficial",
@@ -228,11 +228,11 @@
         },
         {
           "label": "Atividade Oficial",
-          "value": "2018 – 2025 (Tapout / RoboCore)"
+          "value": "2018-2025 (Tapout / RoboCore)"
         }
       ],
       "officialStats": {
-        "record": "18V – 13D (58% vitórias)",
+        "record": "18V-13D (58% vitórias)",
         "ko": "13 nocautes (72% KO/TKO)",
         "podiums": "3 pódios em 7 eventos (1 Ouro, 2 Bronzes)",
         "fights": "31 lutas oficiais",
@@ -269,9 +269,9 @@
       "category": "Featherweight",
       "group": "combate",
       "weight": "13,6 kg (30 lb)",
-      "cardHighlight": "7V–7D · Prata CPBR17",
+      "cardHighlight": "7V-7D · Prata CPBR17",
       "status": "Ativo (desde 2019)",
-      "victories": "7V–7D (50%) · 6 nocautes (86% KO/TKO) · 1 pódio em 4 eventos (Prata RCX CPBR17) · #25 de 82 RoboCore",
+      "victories": "7V-7D (50%) · 6 nocautes (86% KO/TKO) · 1 pódio em 4 eventos (Prata RCX CPBR17) · #25 de 82 RoboCore",
       "description": "Robô de combate da categoria Featherweight (13,6 kg / 30 lb) do Trincabotz, em atividade oficial desde 2019. Conquistou o 2º lugar (Prata) na RCX CPBR17 (2025) e soma 14 lutas oficiais com 86% das vitórias por nocaute (KO/TKO).",
       "officialSpecs": [
         {
@@ -280,11 +280,11 @@
         },
         {
           "label": "Atividade Oficial",
-          "value": "2019 – 2025 (Tapout / RoboCore)"
+          "value": "2019-2025 (Tapout / RoboCore)"
         }
       ],
       "officialStats": {
-        "record": "7V – 7D (50% vitórias)",
+        "record": "7V-7D (50% vitórias)",
         "ko": "6 nocautes (86% KO/TKO)",
         "podiums": "1 pódio em 4 eventos (1 Prata · RCX CPBR17)",
         "fights": "14 lutas oficiais",
@@ -314,9 +314,9 @@
       "category": "Hobbyweight",
       "group": "combate",
       "weight": "5,44 kg (12 lb)",
-      "cardHighlight": "25V–16D · #11 RoboCore",
-      "status": "Ativo (2015–2023)",
-      "victories": "25V–16D (61%) · 19 nocautes (76% KO/TKO) · 3 pódios em 8 eventos (1 Prata, 2 Bronzes) · Elo 1567 · #11 de 118 RoboCore",
+      "cardHighlight": "25V-16D · #11 RoboCore",
+      "status": "Ativo (2015-2023)",
+      "victories": "25V-16D (61%) · 19 nocautes (76% KO/TKO) · 3 pódios em 8 eventos (1 Prata, 2 Bronzes) · Elo 1567 · #11 de 118 RoboCore",
       "description": "Robô de combate da categoria Hobbyweight (5,44 kg / 12 lb) equipado com arma Vertical Spinner. Com histórico oficial desde 2015, acumula 41 lutas, 19 vitórias por nocaute (76% KO/TKO), 3 pódios em 8 eventos (1 prata e 2 bronzes) e o #11 lugar no ranking da RoboCore.",
       "officialSpecs": [
         {
@@ -329,11 +329,11 @@
         },
         {
           "label": "Atividade Oficial",
-          "value": "2015 – 2023 (Tapout / RoboCore)"
+          "value": "2015-2023 (Tapout / RoboCore)"
         }
       ],
       "officialStats": {
-        "record": "25V – 16D (61% vitórias)",
+        "record": "25V-16D (61% vitórias)",
         "ko": "19 nocautes (76% KO/TKO)",
         "podiums": "3 pódios em 8 eventos (1 Prata, 2 Bronzes)",
         "fights": "41 lutas oficiais",
@@ -365,9 +365,9 @@
       "category": "Hobbyweight",
       "group": "combate",
       "weight": "5,44 kg (12 lb)",
-      "cardHighlight": "26V–16D · #4 RoboCore",
-      "status": "Histórico (2014–2023)",
-      "victories": "26V–16D (62%) · 10 nocautes (39% KO/TKO) · 3 pódios em 9 eventos (3 Pratas) · Elo 1640 · #4 de 118 RoboCore",
+      "cardHighlight": "26V-16D · #4 RoboCore",
+      "status": "Histórico (2014-2023)",
+      "victories": "26V-16D (62%) · 10 nocautes (39% KO/TKO) · 3 pódios em 9 eventos (3 Pratas) · Elo 1640 · #4 de 118 RoboCore",
       "description": "Robô de combate da categoria Hobbyweight (5,44 kg / 12 lb) com histórico oficial de 2014 a 2023. Acumula 42 lutas, 62% de aproveitamento, 3 medalhas de prata em 9 eventos e o #4 lugar no ranking histórico da RoboCore na categoria.",
       "officialSpecs": [
         {
@@ -376,11 +376,11 @@
         },
         {
           "label": "Atividade Oficial",
-          "value": "2014 – 2023 (Tapout / RoboCore)"
+          "value": "2014-2023 (Tapout / RoboCore)"
         }
       ],
       "officialStats": {
-        "record": "26V – 16D (62% vitórias)",
+        "record": "26V-16D (62% vitórias)",
         "ko": "10 nocautes (39% KO/TKO)",
         "podiums": "3 pódios em 9 eventos (3 Pratas)",
         "fights": "42 lutas oficiais",
@@ -412,9 +412,9 @@
       "category": "Beetleweight",
       "group": "combate",
       "weight": "1,36 kg (3 lb)",
-      "cardHighlight": "51V–38D · #20 RoboCore",
-      "status": "Histórico (2014–2024)",
-      "victories": "51V–38D (57%) · 29 nocautes (57% KO/TKO) · 2 pódios em 19 eventos (1 Prata, 1 Bronze) · Elo 1624 · #20 de 360 RoboCore",
+      "cardHighlight": "51V-38D · #20 RoboCore",
+      "status": "Histórico (2014-2024)",
+      "victories": "51V-38D (57%) · 29 nocautes (57% KO/TKO) · 2 pódios em 19 eventos (1 Prata, 1 Bronze) · Elo 1624 · #20 de 360 RoboCore",
       "description": "Um dos robôs com maior histórico de arena do Trincabotz na categoria Beetleweight (1,36 kg / 3 lb). Entre 2014 e 2024 disputou 89 lutas oficiais em 19 eventos, somando 51 vitórias (29 por nocaute), 2 pódios e a #20 posição entre 360 robôs no ranking da RoboCore.",
       "officialSpecs": [
         {
@@ -423,11 +423,11 @@
         },
         {
           "label": "Atividade Oficial",
-          "value": "2014 – 2024 (Tapout / RoboCore)"
+          "value": "2014-2024 (Tapout / RoboCore)"
         }
       ],
       "officialStats": {
-        "record": "51V – 38D (57% vitórias)",
+        "record": "51V-38D (57% vitórias)",
         "ko": "29 nocautes (57% KO/TKO)",
         "podiums": "2 pódios em 19 eventos (1 Prata, 1 Bronze)",
         "fights": "89 lutas oficiais",
@@ -459,9 +459,9 @@
       "category": "Beetleweight",
       "group": "combate",
       "weight": "1,36 kg (3 lb)",
-      "cardHighlight": "23V–30D · 15 Eventos",
-      "status": "Ativo (2015–2025)",
-      "victories": "23V–30D (43%) · 12 nocautes (52% KO/TKO) · 1 pódio em 15 eventos (1 Bronze) · #87 de 113 Tapout",
+      "cardHighlight": "23V-30D · 15 Eventos",
+      "status": "Ativo (2015-2025)",
+      "victories": "23V-30D (43%) · 12 nocautes (52% KO/TKO) · 1 pódio em 15 eventos (1 Bronze) · #87 de 113 Tapout",
       "description": "Robô de combate da categoria Beetleweight (1,36 kg / 3 lb) em atividade oficial desde 2015. Soma 53 lutas em 15 eventos registrados na RoboCore e no Tapout, com 12 vitórias por nocaute e 1 medalha de bronze.",
       "officialSpecs": [
         {
@@ -470,11 +470,11 @@
         },
         {
           "label": "Atividade Oficial",
-          "value": "2015 – 2025 (Tapout / RoboCore)"
+          "value": "2015-2025 (Tapout / RoboCore)"
         }
       ],
       "officialStats": {
-        "record": "23V – 30D (43% vitórias)",
+        "record": "23V-30D (43% vitórias)",
         "ko": "12 nocautes (52% KO/TKO)",
         "podiums": "1 pódio em 15 eventos (1 Bronze)",
         "fights": "53 lutas oficiais",
@@ -505,9 +505,9 @@
       "category": "Beetleweight",
       "group": "combate",
       "weight": "1,36 kg (3 lb)",
-      "cardHighlight": "1V–7D · 3 Eventos",
+      "cardHighlight": "1V-7D · 3 Eventos",
       "status": "Ativo (desde 2025)",
-      "victories": "1V–7D (13%) · 8 lutas em 3 eventos (2025–2026) · #94 de 113 Tapout · #247 de 360 RoboCore",
+      "victories": "1V-7D (13%) · 8 lutas em 3 eventos (2025-2026) · #94 de 113 Tapout · #247 de 360 RoboCore",
       "description": "Robô de combate da categoria Beetleweight (1,36 kg / 3 lb) do Trincabotz, estreante no circuito oficial em 2025. Disputou 8 lutas em 3 eventos até a RCX 2026 Mauá. Utiliza eggbeater em aço 4340 temperado com hub-motor interno, tração tangencial totalmente brushless, anteparos em UHMW, barra traseira em alumínio e estrutura externa em TPU.",
       "officialSpecs": [
         {
@@ -516,7 +516,7 @@
         },
         {
           "label": "Atividade Oficial",
-          "value": "2025 – 2026 (Tapout / RoboCore)"
+          "value": "2025-2026 (Tapout / RoboCore)"
         },
         {
           "label": "Arma & Tração",
@@ -528,7 +528,7 @@
         }
       ],
       "officialStats": {
-        "record": "1V – 7D (13% vitórias)",
+        "record": "1V-7D (13% vitórias)",
         "fights": "8 lutas em 3 eventos",
         "rankRobocore": "#247 de 360 · Ranking RoboCore Beetleweight",
         "rankTapout": "#94 de 113 · Elo Tapout Beetleweight"
@@ -558,9 +558,9 @@
       "category": "Antweight",
       "group": "combate",
       "weight": "454 g (1 lb)",
-      "cardHighlight": "7V–6D · #49 RoboCore",
+      "cardHighlight": "7V-6D · #49 RoboCore",
       "status": "Ativo (desde 2024)",
-      "victories": "7V–6D (54%) · 3 nocautes (43% KO/TKO) · 13 lutas em 3 eventos (7º lugar RoboChallenge 2025) · #49 de 324 RoboCore",
+      "victories": "7V-6D (54%) · 3 nocautes (43% KO/TKO) · 13 lutas em 3 eventos (7º lugar RoboChallenge 2025) · #49 de 324 RoboCore",
       "description": "Robô de combate da categoria Antweight (454 g / 1 lb) em atividade desde 2024. Registra 13 lutas oficiais em 3 eventos, 54% de aproveitamento, 3 vitórias por nocaute e 7º lugar no RoboChallenge Brasil 2025. Inspirado no Astérion, possui estrutura impressa em 3D, disco com hub-motor integrado, tração tangencial, ímãs frontais para tração em aço, ESC 4-em-1 ou individuais, LiPo 3S 500 mAh e capacitor de 1000 µF / 25 V contra quedas de tensão.",
       "officialSpecs": [
         {
@@ -569,7 +569,7 @@
         },
         {
           "label": "Atividade Oficial",
-          "value": "2024 – 2025 (Tapout / RoboCore)"
+          "value": "2024-2025 (Tapout / RoboCore)"
         },
         {
           "label": "Arma & Tração",
@@ -581,7 +581,7 @@
         }
       ],
       "officialStats": {
-        "record": "7V – 6D (54% vitórias)",
+        "record": "7V-6D (54% vitórias)",
         "ko": "3 nocautes (43% KO/TKO)",
         "fights": "13 lutas em 3 eventos (melhor: 7º lugar · RCBR 2025)",
         "rankRobocore": "#49 de 324 · Ranking RoboCore Antweight",
@@ -612,9 +612,9 @@
       "category": "Antweight",
       "group": "combate",
       "weight": "454 g (1 lb)",
-      "cardHighlight": "29V–21D · 1 Prata · #40 RC",
-      "status": "Ativo (2020–2025)",
-      "victories": "Registro principal (2020–2025): 24V–19D (56%), 10 KOs, 1 Prata em 10 eventos (#40 de 324 RoboCore) | Etapa abr/2022 (SIRIUS_): 5V–2D (71%), 4 KOs (80% KO/TKO) em 1 evento",
+      "cardHighlight": "29V-21D · 1 Prata · #40 RC",
+      "status": "Ativo (2020-2025)",
+      "victories": "Registro principal (2020-2025): 24V-19D (56%), 10 KOs, 1 Prata em 10 eventos (#40 de 324 RoboCore) | Etapa abr/2022 (SIRIUS_): 5V-2D (71%), 4 KOs (80% KO/TKO) em 1 evento",
       "description": "Robô de combate da categoria Antweight (454 g / 1 lb) em atividade oficial desde 2020. Acumula 43 lutas em 10 eventos, 10 vitórias por nocaute, 1 medalha de prata e o #40 lugar entre 324 robôs no ranking da RoboCore.",
       "officialSpecs": [
         {
@@ -623,19 +623,19 @@
         },
         {
           "label": "Registros Oficiais",
-          "value": "Sirius (2020–2025) & SIRIUS_ (abr/2022)"
+          "value": "Sirius (2020-2025) & SIRIUS_ (abr/2022)"
         },
         {
           "label": "Combate Principal",
-          "value": "24V–19D · 1 Prata · #40 RoboCore"
+          "value": "24V-19D · 1 Prata · #40 RoboCore"
         },
         {
           "label": "Etapa SIRIUS_ (abr/2022)",
-          "value": "5V–2D (71%) · 4 KOs (80% KO/TKO)"
+          "value": "5V-2D (71%) · 4 KOs (80% KO/TKO)"
         }
       ],
       "officialStats": {
-        "record": "29V – 21D combinadas (Principal: 24V–19D · SIRIUS_ abr/22: 5V–2D)",
+        "record": "29V-21D combinadas (Principal: 24V-19D · SIRIUS_ abr/22: 5V-2D)",
         "ko": "14 nocautes (Principal: 10 KOs / 42% · SIRIUS_: 4 KOs / 80%)",
         "podiums": "1 Prata em 10 eventos (Principal) · 4º lugar etapa abr/2022",
         "fights": "50 lutas totais (43 principal + 7 registro abr/2022)",
@@ -667,10 +667,10 @@
       "category": "Antweight",
       "group": "combate",
       "weight": "454 g (1 lb)",
-      "cardHighlight": "14V–30D · #311 RoboCore",
-      "status": "Ativo (2017–2025)",
-      "victories": "14V–30D (32%) · 5 nocautes (36% KO/TKO) · 44 lutas em 15 eventos (melhor: 4º lugar RoboCore) · #311 de 324 RoboCore",
-      "description": "Robô de combate da categoria Antweight (454 g / 1 lb) do Trincabotz UFCI-MG, em atividade oficial desde 2017. Soma 44 lutas oficiais em 15 eventos (2017–2025), com 14 vitórias, 5 nocautes (36% KO/TKO), melhor colocação em 4º lugar na RoboCore e participação na RoboGames 2017 (EUA).",
+      "cardHighlight": "14V-30D · #311 RoboCore",
+      "status": "Ativo (2017-2025)",
+      "victories": "14V-30D (32%) · 5 nocautes (36% KO/TKO) · 44 lutas em 15 eventos (melhor: 4º lugar RoboCore) · #311 de 324 RoboCore",
+      "description": "Robô de combate da categoria Antweight (454 g / 1 lb) do Trincabotz UFCI-MG, em atividade oficial desde 2017. Soma 44 lutas oficiais em 15 eventos (2017-2025), com 14 vitórias, 5 nocautes (36% KO/TKO), melhor colocação em 4º lugar na RoboCore e participação na RoboGames 2017 (EUA).",
       "officialSpecs": [
         {
           "label": "Categoria Oficial",
@@ -678,11 +678,11 @@
         },
         {
           "label": "Atividade Oficial",
-          "value": "2017 – fev/2025 (Tapout / RoboCore)"
+          "value": "2017 - fev/2025 (Tapout / RoboCore)"
         }
       ],
       "officialStats": {
-        "record": "14V – 30D (32% vitórias)",
+        "record": "14V-30D (32% vitórias)",
         "ko": "5 nocautes (36% KO/TKO)",
         "fights": "44 lutas em 15 eventos (melhor: 4º lugar)",
         "rankRobocore": "#311 de 324 · Ranking RoboCore Antweight",
@@ -711,9 +711,9 @@
       "category": "Fairyweight",
       "group": "combate",
       "weight": "150 g",
-      "cardHighlight": "9V–10D · #62 RoboCore",
+      "cardHighlight": "9V-10D · #62 RoboCore",
       "status": "Ativo (desde 2024)",
-      "victories": "9V–10D (47%) · 3 nocautes (33% KO/TKO) · 19 lutas em 5 eventos (melhor: 5º lugar) · #62 de 232 RoboCore",
+      "victories": "9V-10D (47%) · 3 nocautes (33% KO/TKO) · 19 lutas em 5 eventos (melhor: 5º lugar) · #62 de 232 RoboCore",
       "description": "Robô de combate da categoria Fairyweight (150 g) do Trincabotz, em atividade oficial desde 2024. Disputou 19 lutas em 5 eventos até a RCX 2026 Mauá, alcançando o 5º lugar como melhor colocação e a #62 posição no ranking da RoboCore. Conta com estrutura impressa em 3D (chassi em TPU e tampa em fibra de carbono), arma ativa com hub-motor, tração por dois motores N20 com rodas de neoprene, ímãs para aderência em arena de aço, bateria LiPo 2S e placa controladora Medusa (também operou com Dino V2).",
       "officialSpecs": [
         {
@@ -722,7 +722,7 @@
         },
         {
           "label": "Atividade Oficial",
-          "value": "2024 – 2026 (Tapout / RoboCore)"
+          "value": "2024-2026 (Tapout / RoboCore)"
         },
         {
           "label": "Estrutura & Arma",
@@ -734,7 +734,7 @@
         }
       ],
       "officialStats": {
-        "record": "9V – 10D (47% vitórias)",
+        "record": "9V-10D (47% vitórias)",
         "ko": "3 nocautes (33% KO/TKO)",
         "fights": "19 lutas em 5 eventos (melhor: 5º lugar)",
         "rankRobocore": "#62 de 232 · Ranking RoboCore Fairyweight",
@@ -763,9 +763,9 @@
       "category": "Fairyweight",
       "group": "combate",
       "weight": "150 g",
-      "cardHighlight": "27V–10D · #7 RoboCore",
-      "status": "Aposentado (2020–2023)",
-      "victories": "27V–10D (73%) · 6 nocautes (22% KO/TKO) · 4 pódios em 8 eventos (2 Ouros, 2 Pratas) · Elo 1662 · #7 de 232 RoboCore",
+      "cardHighlight": "27V-10D · #7 RoboCore",
+      "status": "Aposentado (2020-2023)",
+      "victories": "27V-10D (73%) · 6 nocautes (22% KO/TKO) · 4 pódios em 8 eventos (2 Ouros, 2 Pratas) · Elo 1662 · #7 de 232 RoboCore",
       "description": "Robô de combate da categoria Fairyweight (150 g) com histórico oficial de 2020 a 2023. Soma 37 lutas oficiais, 73% de vitórias, 4 pódios em 8 eventos (2 ouros e 2 pratas) e ocupa a #7 posição entre 232 robôs no ranking da RoboCore.",
       "officialSpecs": [
         {
@@ -774,11 +774,11 @@
         },
         {
           "label": "Atividade Oficial",
-          "value": "2020 – 2023 (Tapout / RoboCore)"
+          "value": "2020-2023 (Tapout / RoboCore)"
         }
       ],
       "officialStats": {
-        "record": "27V – 10D (73% vitórias)",
+        "record": "27V-10D (73% vitórias)",
         "ko": "6 nocautes (22% KO/TKO)",
         "podiums": "4 pódios em 8 eventos (2 Ouros, 2 Pratas)",
         "fights": "37 lutas oficiais",
@@ -867,7 +867,7 @@
       "weight": null,
       "cardHighlight": "5 Pódios · 14 Eventos",
       "status": "Ativo (desde 2016)",
-      "victories": "Seguidor Pro: 5 pódios em 14 eventos (3 Pratas, 2 Bronzes) em 17 provas · Perseguidor: 1 Prata em 6 eventos (6V–10D)",
+      "victories": "Seguidor Pro: 5 pódios em 14 eventos (3 Pratas, 2 Bronzes) em 17 provas · Perseguidor: 1 Prata em 6 eventos (6V-10D)",
       "description": "Robô autônomo da categoria Seguidor de Linha Pro do Trincabotz, em atividade oficial desde 2016. Acumula 5 pódios em 14 eventos na categoria Seguidor de Linha Pro (3 pratas e 2 bronzes) e também compete na modalidade Perseguidor, onde soma 1 medalha de prata. Embarca microcontrolador PIC32MX170F256D, módulo Bluetooth HC-05 para telemetria, 7 sensores IR frontais + 3 sensores laterais de marcação, encoders magnéticos no eixo e firmware dividido nos modos de marcação e corrida.",
       "officialSpecs": [
         {
@@ -876,7 +876,7 @@
         },
         {
           "label": "Atividade Oficial",
-          "value": "2016 – 2025 (Tapout / RoboCore)"
+          "value": "2016-2025 (Tapout / RoboCore)"
         },
         {
           "label": "Microcontrolador & Com.",
@@ -890,7 +890,7 @@
       "officialStats": {
         "podiums": "5 pódios em 14 eventos no Seguidor Pro (3 Pratas, 2 Bronzes)",
         "events": "17 provas por tempo no Seguidor Pro (38% passagens completas)",
-        "bestResult": "Perseguidor: 1 Prata em 6 eventos (6V–10D · #28 de 31 no Elo Tapout)"
+        "bestResult": "Perseguidor: 1 Prata em 6 eventos (6V-10D · #28 de 31 no Elo Tapout)"
       },
       "sources": [
         {
@@ -932,7 +932,7 @@
         },
         {
           "label": "Atividade Oficial",
-          "value": "2018 – 2024 (Tapout / RoboCore)"
+          "value": "2018-2024 (Tapout / RoboCore)"
         },
         {
           "label": "Eletrônica",
@@ -1052,7 +1052,7 @@
         },
         {
           "label": "Atividade Oficial",
-          "value": "2024 – 2025"
+          "value": "2024-2025"
         },
         {
           "label": "Arquitetura & Sensores",
@@ -1089,7 +1089,7 @@
       "weight": "3 kg",
       "cardHighlight": "Bronze · RCX CPBR17",
       "status": "Aposentado",
-      "victories": "Raiden AUTO: 2V–2D · 3º lugar (Bronze) na RCX CPBR17 · Elo 1515 (#49 de 181 RoboCore) | Raiden R/C: 5º lugar RCX CPBR17 · #21 de 37 Tapout (#46 RoboCore)",
+      "victories": "Raiden AUTO: 2V-2D · 3º lugar (Bronze) na RCX CPBR17 · Elo 1515 (#49 de 181 RoboCore) | Raiden R/C: 5º lugar RCX CPBR17 · #21 de 37 Tapout (#46 RoboCore)",
       "description": "Robô de Sumô da categoria 3 kg do Trincabotz, competindo nas variantes Autônomo (Raiden AUTO) e Rádio-Controlado (Raiden R/C). Na RCX CPBR17 (2025), conquistou o 3º lugar (Bronze) no Sumô 3 kg Autônomo e o 5º lugar no Sumô 3 kg R/C.",
       "officialSpecs": [
         {
@@ -1102,7 +1102,7 @@
         }
       ],
       "officialStats": {
-        "record": "Raiden AUTO: 2V – 2D (50% vitórias)",
+        "record": "Raiden AUTO: 2V-2D (50% vitórias)",
         "podiums": "1 pódio em 1 evento (Bronze · RCX CPBR17 Auto) · 5º lugar (R/C)",
         "rankRobocore": "#49 de 181 (Auto) · #46 (R/C)",
         "elo": "1515 Elo (Auto) · #21 de 37 (R/C Tapout)"
@@ -1169,9 +1169,9 @@
       "category": "Sumô LEGO 1 kg (Auto)",
       "group": "sumo",
       "weight": "1 kg",
-      "cardHighlight": "3V–6D · 3 Eventos",
+      "cardHighlight": "3V-6D · 3 Eventos",
       "status": "Aposentado (Cadastrado na RoboCore (2023))",
-      "victories": "3V–6D (33%) · 9 lutas em 3 eventos (melhor: 11º lugar) · Elo 1464 · #322 de 374 RoboCore",
+      "victories": "3V-6D (33%) · 9 lutas em 3 eventos (melhor: 11º lugar) · Elo 1464 · #322 de 374 RoboCore",
       "description": "Robô autônomo da categoria Sumô LEGO 1 kg do Trincabotz. Disputou 9 lutas oficiais em 3 eventos da RoboCore, incluindo a RCX CPBR15 (2023), alcançando o 11º lugar como melhor colocação. Projeto desenvolvido com conceito de arma horizontal, estreado pela equipe na Iron Cup 2022.",
       "officialSpecs": [
         {
@@ -1188,7 +1188,7 @@
         }
       ],
       "officialStats": {
-        "record": "3V – 6D (33% vitórias)",
+        "record": "3V-6D (33% vitórias)",
         "fights": "9 lutas em 3 eventos (melhor: 11º lugar)",
         "rankRobocore": "#322 de 374 · Ranking RoboCore Sumô LEGO",
         "elo": "1464 Elo (Tapout)"
@@ -1218,9 +1218,9 @@
       "category": "Sumô LEGO 1 kg (Auto)",
       "group": "sumo",
       "weight": "1 kg",
-      "cardHighlight": "25V–24D · 1 Prata",
-      "status": "Aposentado (2015–2024)",
-      "victories": "25V–24D (51%) · 1 pódio em 13 eventos (1 Prata · Vice-Campeão) · 49 lutas · Elo 1498 · #108 de 374 RoboCore",
+      "cardHighlight": "25V-24D · 1 Prata",
+      "status": "Aposentado (2015-2024)",
+      "victories": "25V-24D (51%) · 1 pódio em 13 eventos (1 Prata · Vice-Campeão) · 49 lutas · Elo 1498 · #108 de 374 RoboCore",
       "description": "Robô autônomo da categoria Sumô LEGO 1 kg do Trincabotz, com histórico oficial de 2015 a 2024. Soma 49 lutas em 13 eventos registrados e 1 medalha de prata (2º lugar) na RoboCore.",
       "officialSpecs": [
         {
@@ -1229,11 +1229,11 @@
         },
         {
           "label": "Atividade Oficial",
-          "value": "2015 – 2024 (Tapout / RoboCore)"
+          "value": "2015-2024 (Tapout / RoboCore)"
         }
       ],
       "officialStats": {
-        "record": "25V – 24D (51% vitórias)",
+        "record": "25V-24D (51% vitórias)",
         "podiums": "1 pódio em 13 eventos (1 Prata)",
         "fights": "49 lutas oficiais",
         "rankRobocore": "#108 de 374 · Ranking RoboCore Sumô LEGO",
@@ -1262,9 +1262,9 @@
       "category": "Sumô LEGO 1 kg (Auto)",
       "group": "sumo",
       "weight": "1 kg",
-      "cardHighlight": "27V–24D · 1 Bronze · LEGO 1 kg",
-      "status": "Aposentado (2018–2024)",
-      "victories": "Modalidade principal (2018–2024): 27V–22D (55%) em 49 lutas (12 eventos), 1 Bronze (#160/374 RC) | Edição Remota Compactada (fev/2021): 0V–2D em 2 lutas (#38/39)",
+      "cardHighlight": "27V-24D · 1 Bronze · LEGO 1 kg",
+      "status": "Aposentado (2018-2024)",
+      "victories": "Modalidade principal (2018-2024): 27V-22D (55%) em 49 lutas (12 eventos), 1 Bronze (#160/374 RC) | Edição Remota Compactada (fev/2021): 0V-2D em 2 lutas (#38/39)",
       "description": "Robô autônomo da categoria Sumô LEGO 1 kg do Trincabotz (registrado na RoboCore e no Tapout como 7-Zippi). Em atividade oficial de 2018 a 2024, soma 49 lutas em 12 eventos e 1 medalha de bronze.",
       "officialSpecs": [
         {
@@ -1272,16 +1272,16 @@
           "value": "Sumô LEGO 1 kg (Auto & Remoto 2021)"
         },
         {
-          "label": "Principal (2018–2024)",
-          "value": "27V–22D (55%) · 1 Bronze · 49 lutas"
+          "label": "Principal (2018-2024)",
+          "value": "27V-22D (55%) · 1 Bronze · 49 lutas"
         },
         {
           "label": "Compactado / Remoto (fev/2021)",
-          "value": "0V–2D · 2 lutas em 1 evento (#38 de 39)"
+          "value": "0V-2D · 2 lutas em 1 evento (#38 de 39)"
         }
       ],
       "officialStats": {
-        "record": "27V – 24D combinadas (Principal: 27V–22D · Compactado fev/21: 0V–2D)",
+        "record": "27V-24D combinadas (Principal: 27V-22D · Compactado fev/21: 0V-2D)",
         "podiums": "1 pódio em 12 eventos (1 Bronze)",
         "fights": "51 lutas oficiais (49 principal + 2 modalidade remota 2021)",
         "rankRobocore": "#160 de 374 · Ranking RoboCore Sumô LEGO",
@@ -1316,7 +1316,7 @@
       "weight": "6,8 kg (Pro) / 3,4 kg (Mini)",
       "cardHighlight": "6 Pódios · #6 Mini",
       "status": "Ativo (desde 2021)",
-      "victories": "14V–17D (45%) · 6 pódios em 7 eventos (1 Ouro, 4 Pratas, 1 Bronze) · #6 RoboCore Mini (3,4 kg) · #22 Pro (6,8 kg)",
+      "victories": "14V-17D (45%) · 6 pódios em 7 eventos (1 Ouro, 4 Pratas, 1 Bronze) · #6 RoboCore Mini (3,4 kg) · #22 Pro (6,8 kg)",
       "description": "Time de robôs da modalidade Hockey do Trincabotz, competindo nas categorias Mini (3,4 kg) e Pro (6,8 kg) desde 2021. Soma 31 lutas oficiais e 6 pódios em 7 eventos (1 ouro, 4 pratas e 1 bronze), ocupando o #6 lugar no ranking da RoboCore na categoria Mini.",
       "officialSpecs": [
         {
@@ -1325,11 +1325,11 @@
         },
         {
           "label": "Atividade Oficial",
-          "value": "2021 – 2024 (Tapout / RoboCore)"
+          "value": "2021-2024 (Tapout / RoboCore)"
         }
       ],
       "officialStats": {
-        "record": "14V – 17D (45% vitórias)",
+        "record": "14V-17D (45% vitórias)",
         "podiums": "6 pódios em 7 eventos (1 Ouro, 4 Pratas, 1 Bronze)",
         "fights": "31 lutas oficiais",
         "rankRobocore": "#6 Mini (3,4 kg) · #22 Pro (6,8 kg) · RoboCore",
@@ -1360,10 +1360,10 @@
       "category": "Fairyweight",
       "group": "combate",
       "weight": "150 g",
-      "cardHighlight": "1V–2D · #103 RC",
-      "status": "Aposentado (2024 – jul 2024)",
-      "victories": "1V–2D (33%) · 0 nocautes (0% KO/TKO) · 3 lutas em 1 eventos · #103 de 232 · RoboCore",
-      "description": "Robô da categoria Fairyweight (150 g) do Trincabotz UFCI-MG, registrado oficialmente no Tapout em atividade (2024 – jul 2024). Soma 3 lutas em 1 eventos com retrospecto de 1V–2D (33%).",
+      "cardHighlight": "1V-2D · #103 RC",
+      "status": "Aposentado (2024 a jul 2024)",
+      "victories": "1V-2D (33%) · 0 nocautes (0% KO/TKO) · 3 lutas em 1 eventos · #103 de 232 · RoboCore",
+      "description": "Robô da categoria Fairyweight (150 g) do Trincabotz UFCI-MG, registrado oficialmente no Tapout em atividade (2024 a jul 2024). Soma 3 lutas em 1 eventos com retrospecto de 1V-2D (33%).",
       "officialSpecs": [
         {
           "label": "Categoria Oficial",
@@ -1371,11 +1371,11 @@
         },
         {
           "label": "Atividade Oficial",
-          "value": "2024 – jul 2024 (Tapout / RoboCore)"
+          "value": "2024 a jul 2024 (Tapout / RoboCore)"
         }
       ],
       "officialStats": {
-        "record": "1V–2D (33%)",
+        "record": "1V-2D (33%)",
         "ko": "0 nocautes (0% KO/TKO)",
         "fights": "3 lutas em 1 eventos",
         "rankRobocore": "#103 de 232 · RoboCore"
@@ -1401,9 +1401,9 @@
       "category": "Antweight",
       "group": "combate",
       "weight": "454 g (1 lb)",
-      "cardHighlight": "1V–4D · #285 RoboCore",
+      "cardHighlight": "1V-4D · #285 RoboCore",
       "status": "Tapout Oficial",
-      "victories": "1V–4D (20%) · 5 lutas oficiais registradas no circuito RoboCore · #285 de 324 RoboCore Antweight",
+      "victories": "1V-4D (20%) · 5 lutas oficiais registradas no circuito RoboCore · #285 de 324 RoboCore Antweight",
       "description": "Robô registrado oficialmente no elenco do Trincabotz CEFET-MG no Tapout.",
       "officialSpecs": [
         {
@@ -1412,7 +1412,7 @@
         }
       ],
       "officialStats": {
-        "record": "1V – 4D (20% vitórias)",
+        "record": "1V-4D (20% vitórias)",
         "fights": "5 lutas oficiais (RCX / RoboCore)",
         "rankRobocore": "#285 de 324 · Ranking RoboCore Antweight"
       },
@@ -1439,9 +1439,9 @@
       "category": "Beetleweight",
       "group": "combate",
       "weight": "1,36 kg (3 lb)",
-      "cardHighlight": "0V–1D · #181 RoboCore",
+      "cardHighlight": "0V-1D · #181 RoboCore",
       "status": "Aposentado (Tapout Oficial)",
-      "victories": "0V–1D · 1 luta oficial registrada (fev/2025) · 18º lugar listado no evento · #181 de 360 RoboCore",
+      "victories": "0V-1D · 1 luta oficial registrada (fev/2025) · 18º lugar listado no evento · #181 de 360 RoboCore",
       "description": "Robô da categoria Beetleweight (1,36 kg / 3 lb) registrado oficialmente no elenco do Trincabotz CEFET-MG no Tapout e na RoboCore.",
       "officialSpecs": [
         {
@@ -1450,7 +1450,7 @@
         }
       ],
       "officialStats": {
-        "record": "0V – 1D",
+        "record": "0V-1D",
         "fights": "1 luta oficial (fev/2025)",
         "rankRobocore": "#181 de 360 · Ranking RoboCore Beetleweight"
       },
@@ -1475,9 +1475,9 @@
       "category": "Beetleweight",
       "group": "combate",
       "weight": "1,36 kg (3 lb)",
-      "cardHighlight": "0V–1D · #206 RoboCore",
+      "cardHighlight": "0V-1D · #206 RoboCore",
       "status": "Tapout Oficial",
-      "victories": "0V–1D · 1 luta oficial registrada (jul/2016 · WC XII) · #206 de 360 RoboCore",
+      "victories": "0V-1D · 1 luta oficial registrada (jul/2016 · WC XII) · #206 de 360 RoboCore",
       "description": "Robô registrado oficialmente no elenco do Trincabotz CEFET-MG no Tapout.",
       "officialSpecs": [
         {
@@ -1486,7 +1486,7 @@
         }
       ],
       "officialStats": {
-        "record": "0V – 1D",
+        "record": "0V-1D",
         "fights": "1 luta oficial (WC XII · jul/2016)",
         "rankRobocore": "#206 de 360 · Ranking RoboCore Beetleweight"
       },
@@ -1513,9 +1513,9 @@
       "category": "Combate / Arena",
       "group": "combate",
       "weight": null,
-      "cardHighlight": "0V–3D · #294 RoboCore",
+      "cardHighlight": "0V-3D · #294 RoboCore",
       "status": "Tapout Oficial",
-      "victories": "0V–3D · 3 lutas oficiais registradas (Iron Cup 2023) · #294 de 360 RoboCore Beetleweight",
+      "victories": "0V-3D · 3 lutas oficiais registradas (Iron Cup 2023) · #294 de 360 RoboCore Beetleweight",
       "description": "Robô registrado oficialmente no elenco do Trincabotz CEFET-MG no Tapout.",
       "officialSpecs": [
         {
@@ -1524,7 +1524,7 @@
         }
       ],
       "officialStats": {
-        "record": "0V – 3D",
+        "record": "0V-3D",
         "fights": "3 lutas oficiais (Iron Cup 2023)",
         "rankRobocore": "#294 de 360 · Ranking RoboCore Beetleweight"
       },
@@ -1585,10 +1585,10 @@
       "category": "Featherweight",
       "group": "combate",
       "weight": "13,6 kg (30 lb)",
-      "cardHighlight": "23V–16D · #7 RC",
-      "status": "Aposentado (2014 – set 2019)",
-      "victories": "23V–16D (59%) · 2 pódios em 9 eventos (Prata Summer Challenge 3ª Ed. e Bronze Campus Party 2015) · #7 de 82 RoboCore.",
-      "description": "Robô da categoria Featherweight (13,6 kg (30 lb)) do Trincabotz UFCI-MG, registrado oficialmente no Tapout em atividade (2014 – set 2019). Soma 39 lutas em 8 eventos com retrospecto de 23V–16D (59%).",
+      "cardHighlight": "23V-16D · #7 RC",
+      "status": "Aposentado (2014 a set 2019)",
+      "victories": "23V-16D (59%) · 2 pódios em 9 eventos (Prata Summer Challenge 3ª Ed. e Bronze Campus Party 2015) · #7 de 82 RoboCore.",
+      "description": "Robô da categoria Featherweight (13,6 kg (30 lb)) do Trincabotz UFCI-MG, registrado oficialmente no Tapout em atividade (2014 a set 2019). Soma 39 lutas em 8 eventos com retrospecto de 23V-16D (59%).",
       "officialSpecs": [
         {
           "label": "Categoria Oficial",
@@ -1596,11 +1596,11 @@
         },
         {
           "label": "Atividade Oficial",
-          "value": "2014 – set 2019 (Tapout / RoboCore)"
+          "value": "2014 a set 2019 (Tapout / RoboCore)"
         }
       ],
       "officialStats": {
-        "record": "23V–16D (59%)",
+        "record": "23V-16D (59%)",
         "ko": "17 nocautes (74% KO/TKO)",
         "podiums": "2 pódios em 9 eventos",
         "fights": "39 lutas em 8 eventos",
@@ -1631,10 +1631,10 @@
       "category": "Featherweight",
       "group": "combate",
       "weight": "13,6 kg (30 lb)",
-      "cardHighlight": "3V–4D · #61 RC",
-      "status": "Aposentado (2016 – jan 2017)",
-      "victories": "3V–4D (43%) · 1 nocautes (33% KO/TKO) · 7 lutas em 2 eventos · #61 de 82 · RoboCore",
-      "description": "Robô da categoria Featherweight (13,6 kg (30 lb)) do Trincabotz UFCI-MG, registrado oficialmente no Tapout em atividade (2016 – jan 2017). Soma 7 lutas em 2 eventos com retrospecto de 3V–4D (43%).",
+      "cardHighlight": "3V-4D · #61 RC",
+      "status": "Aposentado (2016 a jan 2017)",
+      "victories": "3V-4D (43%) · 1 nocautes (33% KO/TKO) · 7 lutas em 2 eventos · #61 de 82 · RoboCore",
+      "description": "Robô da categoria Featherweight (13,6 kg (30 lb)) do Trincabotz UFCI-MG, registrado oficialmente no Tapout em atividade (2016 a jan 2017). Soma 7 lutas em 2 eventos com retrospecto de 3V-4D (43%).",
       "officialSpecs": [
         {
           "label": "Categoria Oficial",
@@ -1642,11 +1642,11 @@
         },
         {
           "label": "Atividade Oficial",
-          "value": "2016 – jan 2017 (Tapout / RoboCore)"
+          "value": "2016 a jan 2017 (Tapout / RoboCore)"
         }
       ],
       "officialStats": {
-        "record": "3V–4D (43%)",
+        "record": "3V-4D (43%)",
         "ko": "1 nocautes (33% KO/TKO)",
         "fights": "7 lutas em 2 eventos",
         "rankRobocore": "#61 de 82 · RoboCore"
@@ -1675,30 +1675,30 @@
       "category": "Mini Sumô 500 g",
       "group": "sumo",
       "weight": "500 g",
-      "cardHighlight": "27V–32D · 59 Lutas · Auto, R/C & 8bit",
-      "status": "Aposentado (2019 – jul 2024)",
-      "victories": "Auto (2019–2024): 18V–20D (47%) em 38 lutas (10 eventos, #171/531) | R/C (2023–2024): 8V–10D (44%) em 18 lutas (5 eventos, #159/343) | Dino 8bit (fev/2021): 1V–2D (33%) em 3 lutas (#33/46)",
-      "description": "Mini-sumô versátil da categoria 500 g do Trincabotz UFCI-MG, competindo nas modalidades Autônomo (2019–2024), Rádio-Controlado (2023–2024) e na edição 8-bit remota (fev/2021).",
+      "cardHighlight": "27V-32D · 59 Lutas · Auto, R/C & 8bit",
+      "status": "Aposentado (2019 a jul 2024)",
+      "victories": "Auto (2019-2024): 18V-20D (47%) em 38 lutas (10 eventos, #171/531) | R/C (2023-2024): 8V-10D (44%) em 18 lutas (5 eventos, #159/343) | Dino 8bit (fev/2021): 1V-2D (33%) em 3 lutas (#33/46)",
+      "description": "Mini-sumô versátil da categoria 500 g do Trincabotz UFCI-MG, competindo nas modalidades Autônomo (2019-2024), Rádio-Controlado (2023-2024) e na edição 8-bit remota (fev/2021).",
       "officialSpecs": [
         {
           "label": "Categoria Oficial",
           "value": "Mini Sumô 500 g (Autônomo, R/C & 8bit)"
         },
         {
-          "label": "Desempenho Auto (2019–2024)",
-          "value": "18V–20D (47%) · 38 lutas · #171 de 531 RC"
+          "label": "Desempenho Auto (2019-2024)",
+          "value": "18V-20D (47%) · 38 lutas · #171 de 531 RC"
         },
         {
-          "label": "Desempenho R/C (2023–2024)",
-          "value": "8V–10D (44%) · 18 lutas · #159 de 343 RC"
+          "label": "Desempenho R/C (2023-2024)",
+          "value": "8V-10D (44%) · 18 lutas · #159 de 343 RC"
         },
         {
           "label": "Edição 8bit (fev/2021)",
-          "value": "1V–2D (33%) · 3 lutas · #33 de 46 RC"
+          "value": "1V-2D (33%) · 3 lutas · #33 de 46 RC"
         }
       ],
       "officialStats": {
-        "record": "27V – 32D combinadas (Auto: 18V–20D · R/C: 8V–10D · 8bit: 1V–2D)",
+        "record": "27V-32D combinadas (Auto: 18V-20D · R/C: 8V-10D · 8bit: 1V-2D)",
         "fights": "59 lutas oficiais (38 Auto + 18 R/C + 3 8bit)",
         "rankRobocore": "#171 de 531 (Auto) · #159 de 343 (R/C) · #33 de 46 (8bit)"
       },
@@ -1731,10 +1731,10 @@
       "category": "Mini Sumô 500 g (Auto)",
       "group": "sumo",
       "weight": "500 g",
-      "cardHighlight": "1V–6D · #516 RC",
-      "status": "Aposentado (2023 – jul 2023)",
-      "victories": "1V–6D (14%) · 0 nocautes (0% KO/TKO) · 7 lutas em 3 eventos · #516 de 531 · RoboCore",
-      "description": "Robô da categoria Mini Sumô 500 g (Auto) (500 g) do Trincabotz UFCI-MG, registrado oficialmente no Tapout em atividade (2023 – jul 2023). Soma 7 lutas em 3 eventos com retrospecto de 1V–6D (14%).",
+      "cardHighlight": "1V-6D · #516 RC",
+      "status": "Aposentado (2023 a jul 2023)",
+      "victories": "1V-6D (14%) · 0 nocautes (0% KO/TKO) · 7 lutas em 3 eventos · #516 de 531 · RoboCore",
+      "description": "Robô da categoria Mini Sumô 500 g (Auto) (500 g) do Trincabotz UFCI-MG, registrado oficialmente no Tapout em atividade (2023 a jul 2023). Soma 7 lutas em 3 eventos com retrospecto de 1V-6D (14%).",
       "officialSpecs": [
         {
           "label": "Categoria Oficial",
@@ -1742,11 +1742,11 @@
         },
         {
           "label": "Atividade Oficial",
-          "value": "2023 – jul 2023 (Tapout / RoboCore)"
+          "value": "2023 a jul 2023 (Tapout / RoboCore)"
         }
       ],
       "officialStats": {
-        "record": "1V–6D (14%)",
+        "record": "1V-6D (14%)",
         "ko": "0 nocautes (0% KO/TKO)",
         "fights": "7 lutas em 3 eventos",
         "rankRobocore": "#516 de 531 · RoboCore"
@@ -1772,10 +1772,10 @@
       "category": "Mini Sumô 500 g (Auto)",
       "group": "sumo",
       "weight": "500 g",
-      "cardHighlight": "0V–6D · #521 RC",
-      "status": "Aposentado (2017 – jul 2018)",
-      "victories": "0V–6D (0%) · 0 nocautes (0% KO/TKO) · 6 lutas em 3 eventos · #521 de 531 · RoboCore",
-      "description": "Robô da categoria Mini Sumô 500 g (Auto) (500 g) do Trincabotz UFCI-MG, registrado oficialmente no Tapout em atividade (2017 – jul 2018). Soma 6 lutas em 3 eventos com retrospecto de 0V–6D (0%).",
+      "cardHighlight": "0V-6D · #521 RC",
+      "status": "Aposentado (2017 a jul 2018)",
+      "victories": "0V-6D (0%) · 0 nocautes (0% KO/TKO) · 6 lutas em 3 eventos · #521 de 531 · RoboCore",
+      "description": "Robô da categoria Mini Sumô 500 g (Auto) (500 g) do Trincabotz UFCI-MG, registrado oficialmente no Tapout em atividade (2017 a jul 2018). Soma 6 lutas em 3 eventos com retrospecto de 0V-6D (0%).",
       "officialSpecs": [
         {
           "label": "Categoria Oficial",
@@ -1783,11 +1783,11 @@
         },
         {
           "label": "Atividade Oficial",
-          "value": "2017 – jul 2018 (Tapout / RoboCore)"
+          "value": "2017 a jul 2018 (Tapout / RoboCore)"
         }
       ],
       "officialStats": {
-        "record": "0V–6D (0%)",
+        "record": "0V-6D (0%)",
         "ko": "0 nocautes (0% KO/TKO)",
         "fights": "6 lutas em 3 eventos",
         "rankRobocore": "#521 de 531 · RoboCore"
@@ -1815,30 +1815,30 @@
       "category": "Mini Sumô 500 g",
       "group": "sumo",
       "weight": "500 g",
-      "cardHighlight": "16V–30D · 46 Lutas (Auto & R/C)",
-      "status": "Aposentado (2018 – jul 2024)",
-      "victories": "Auto (2018–2024): 15V–22D (41%) em 37 lutas (11 eventos, #474/531) | R/C (2023–2024): 1V–8D (11%) em 9 lutas (4 eventos, #339/343)",
-      "description": "Plataforma Mini Sumô 500 g clássica da equipe Trincabotz UFCI-MG, com atuação principal no Autônomo (2018–2024) e participações no Rádio-Controlado (2023–2024).",
+      "cardHighlight": "16V-30D · 46 Lutas (Auto & R/C)",
+      "status": "Aposentado (2018 a jul 2024)",
+      "victories": "Auto (2018-2024): 15V-22D (41%) em 37 lutas (11 eventos, #474/531) | R/C (2023-2024): 1V-8D (11%) em 9 lutas (4 eventos, #339/343)",
+      "description": "Plataforma Mini Sumô 500 g clássica da equipe Trincabotz UFCI-MG, com atuação principal no Autônomo (2018-2024) e participações no Rádio-Controlado (2023-2024).",
       "officialSpecs": [
         {
           "label": "Categoria Oficial",
           "value": "Mini Sumô 500 g (Autônomo & R/C)"
         },
         {
-          "label": "Desempenho Auto (2018–2024)",
-          "value": "15V–22D (41%) · 37 lutas em 11 eventos"
+          "label": "Desempenho Auto (2018-2024)",
+          "value": "15V-22D (41%) · 37 lutas em 11 eventos"
         },
         {
-          "label": "Desempenho R/C (2023–2024)",
-          "value": "1V–8D (11%) · 9 lutas em 4 eventos"
+          "label": "Desempenho R/C (2023-2024)",
+          "value": "1V-8D (11%) · 9 lutas em 4 eventos"
         },
         {
           "label": "Atividade Oficial",
-          "value": "2018 – jul 2024 (Aposentado)"
+          "value": "2018 a jul 2024 (Aposentado)"
         }
       ],
       "officialStats": {
-        "record": "16V – 30D combinadas (Auto: 15V–22D · R/C: 1V–8D)",
+        "record": "16V-30D combinadas (Auto: 15V-22D · R/C: 1V-8D)",
         "fights": "46 lutas oficiais (37 Auto em 11 eventos · 9 R/C em 4 eventos)",
         "rankRobocore": "#474 de 531 (Auto) · #339 de 343 (R/C)"
       },
@@ -1869,10 +1869,10 @@
       "category": "Mini Sumô 500 g (R/C)",
       "group": "sumo",
       "weight": "500 g",
-      "cardHighlight": "4V–8D · #318 RC",
-      "status": "Aposentado (2023 – abr 2024)",
-      "victories": "4V–8D (33%) · 0 nocautes (0% KO/TKO) · 12 lutas em 4 eventos · #318 de 343 · RoboCore",
-      "description": "Robô da categoria Mini Sumô 500 g (R/C) (500 g) do Trincabotz UFCI-MG, registrado oficialmente no Tapout em atividade (2023 – abr 2024). Soma 12 lutas em 4 eventos com retrospecto de 4V–8D (33%).",
+      "cardHighlight": "4V-8D · #318 RC",
+      "status": "Aposentado (2023 a abr 2024)",
+      "victories": "4V-8D (33%) · 0 nocautes (0% KO/TKO) · 12 lutas em 4 eventos · #318 de 343 · RoboCore",
+      "description": "Robô da categoria Mini Sumô 500 g (R/C) (500 g) do Trincabotz UFCI-MG, registrado oficialmente no Tapout em atividade (2023 a abr 2024). Soma 12 lutas em 4 eventos com retrospecto de 4V-8D (33%).",
       "officialSpecs": [
         {
           "label": "Categoria Oficial",
@@ -1880,11 +1880,11 @@
         },
         {
           "label": "Atividade Oficial",
-          "value": "2023 – abr 2024 (Tapout / RoboCore)"
+          "value": "2023 a abr 2024 (Tapout / RoboCore)"
         }
       ],
       "officialStats": {
-        "record": "4V–8D (33%)",
+        "record": "4V-8D (33%)",
         "ko": "0 nocautes (0% KO/TKO)",
         "fights": "12 lutas em 4 eventos",
         "rankRobocore": "#318 de 343 · RoboCore"
@@ -1910,9 +1910,9 @@
       "category": "Sumô LEGO 1 kg (Auto)",
       "group": "sumo",
       "weight": "1 kg",
-      "cardHighlight": "15V–12D · 1 Bronze · #34 RC",
+      "cardHighlight": "15V-12D · 1 Bronze · #34 RC",
       "status": "Aposentado (Tapout Oficial)",
-      "victories": "15V–12D (56%) · 27 lutas oficiais · 3º Lugar (Bronze) na IronCup 2018 · #34 RoboCore Sumô LEGO",
+      "victories": "15V-12D (56%) · 27 lutas oficiais · 3º Lugar (Bronze) na IronCup 2018 · #34 RoboCore Sumô LEGO",
       "description": "Robô de Sumô LEGO 1 kg (Autônomo) do Trincabotz UFCI-MG, com pódio oficial de 3º lugar (Bronze) conquistado na IronCup 2018.",
       "officialSpecs": [
         {
@@ -1921,7 +1921,7 @@
         }
       ],
       "officialStats": {
-        "record": "15V – 12D (56% vitórias)",
+        "record": "15V-12D (56% vitórias)",
         "podiums": "1 Bronze (IronCup 2018)",
         "fights": "27 lutas oficiais",
         "rankRobocore": "#34 · Ranking RoboCore Sumô LEGO"
@@ -1949,10 +1949,10 @@
       "category": "Sumô LEGO 1 kg (Auto)",
       "group": "sumo",
       "weight": "1 kg",
-      "cardHighlight": "23V–16D · #46 RC",
-      "status": "Aposentado (2014 – fev 2020)",
-      "victories": "23V–16D (59%) · 1 pódio em 14 eventos (3º Lugar Bronze no 9º ENECA) · #46 de 374 RoboCore.",
-      "description": "Robô da categoria Sumô LEGO 1 kg (Auto) (1 kg) do Trincabotz UFCI-MG, registrado oficialmente no Tapout em atividade (2014 – fev 2020). Soma 39 lutas em 8 eventos com retrospecto de 23V–16D (59%).",
+      "cardHighlight": "23V-16D · #46 RC",
+      "status": "Aposentado (2014 a fev 2020)",
+      "victories": "23V-16D (59%) · 1 pódio em 14 eventos (3º Lugar Bronze no 9º ENECA) · #46 de 374 RoboCore.",
+      "description": "Robô da categoria Sumô LEGO 1 kg (Auto) (1 kg) do Trincabotz UFCI-MG, registrado oficialmente no Tapout em atividade (2014 a fev 2020). Soma 39 lutas em 8 eventos com retrospecto de 23V-16D (59%).",
       "officialSpecs": [
         {
           "label": "Categoria Oficial",
@@ -1960,11 +1960,11 @@
         },
         {
           "label": "Atividade Oficial",
-          "value": "2014 – fev 2020 (Tapout / RoboCore)"
+          "value": "2014 a fev 2020 (Tapout / RoboCore)"
         }
       ],
       "officialStats": {
-        "record": "23V–16D (59%)",
+        "record": "23V-16D (59%)",
         "ko": "0 nocautes (0% KO/TKO)",
         "podiums": "1 pódios em 14 eventos",
         "fights": "39 lutas em 8 eventos",
@@ -1993,10 +1993,10 @@
       "category": "Sumô LEGO 1 kg (Auto)",
       "group": "sumo",
       "weight": "1 kg",
-      "cardHighlight": "0V–8D · #369 RC",
-      "status": "Aposentado (2022 – jul 2023)",
-      "victories": "0V–8D (0%) · 0 nocautes (0% KO/TKO) · 8 lutas em 4 eventos · #369 de 374 · RoboCore",
-      "description": "Robô da categoria Sumô LEGO 1 kg (Auto) (1 kg) do Trincabotz UFCI-MG, registrado oficialmente no Tapout em atividade (2022 – jul 2023). Soma 8 lutas em 4 eventos com retrospecto de 0V–8D (0%).",
+      "cardHighlight": "0V-8D · #369 RC",
+      "status": "Aposentado (2022 a jul 2023)",
+      "victories": "0V-8D (0%) · 0 nocautes (0% KO/TKO) · 8 lutas em 4 eventos · #369 de 374 · RoboCore",
+      "description": "Robô da categoria Sumô LEGO 1 kg (Auto) (1 kg) do Trincabotz UFCI-MG, registrado oficialmente no Tapout em atividade (2022 a jul 2023). Soma 8 lutas em 4 eventos com retrospecto de 0V-8D (0%).",
       "officialSpecs": [
         {
           "label": "Categoria Oficial",
@@ -2004,11 +2004,11 @@
         },
         {
           "label": "Atividade Oficial",
-          "value": "2022 – jul 2023 (Tapout / RoboCore)"
+          "value": "2022 a jul 2023 (Tapout / RoboCore)"
         }
       ],
       "officialStats": {
-        "record": "0V–8D (0%)",
+        "record": "0V-8D (0%)",
         "ko": "0 nocautes (0% KO/TKO)",
         "fights": "8 lutas em 4 eventos",
         "rankRobocore": "#369 de 374 · RoboCore"
@@ -2034,10 +2034,10 @@
       "category": "Sumô LEGO 1 kg (Auto)",
       "group": "sumo",
       "weight": "1 kg",
-      "cardHighlight": "3V–4D · #194 RC",
-      "status": "Aposentado (2022 – nov 2022)",
-      "victories": "3V–4D (43%) · 0 nocautes (0% KO/TKO) · 7 lutas em 2 eventos · #194 de 374 · RoboCore",
-      "description": "Robô da categoria Sumô LEGO 1 kg (Auto) (1 kg) do Trincabotz UFCI-MG, registrado oficialmente no Tapout em atividade (2022 – nov 2022). Soma 7 lutas em 2 eventos com retrospecto de 3V–4D (43%).",
+      "cardHighlight": "3V-4D · #194 RC",
+      "status": "Aposentado (2022 a nov 2022)",
+      "victories": "3V-4D (43%) · 0 nocautes (0% KO/TKO) · 7 lutas em 2 eventos · #194 de 374 · RoboCore",
+      "description": "Robô da categoria Sumô LEGO 1 kg (Auto) (1 kg) do Trincabotz UFCI-MG, registrado oficialmente no Tapout em atividade (2022 a nov 2022). Soma 7 lutas em 2 eventos com retrospecto de 3V-4D (43%).",
       "officialSpecs": [
         {
           "label": "Categoria Oficial",
@@ -2045,11 +2045,11 @@
         },
         {
           "label": "Atividade Oficial",
-          "value": "2022 – nov 2022 (Tapout / RoboCore)"
+          "value": "2022 a nov 2022 (Tapout / RoboCore)"
         }
       ],
       "officialStats": {
-        "record": "3V–4D (43%)",
+        "record": "3V-4D (43%)",
         "ko": "0 nocautes (0% KO/TKO)",
         "fights": "7 lutas em 2 eventos",
         "rankRobocore": "#194 de 374 · RoboCore"
@@ -2075,10 +2075,10 @@
       "category": "Sumô LEGO 1 kg (Auto)",
       "group": "sumo",
       "weight": "1 kg",
-      "cardHighlight": "3V–4D · #66 RC",
-      "status": "Aposentado (2017 – jul 2018)",
-      "victories": "3V–4D (43%) · 0 nocautes (0% KO/TKO) · 7 lutas em 2 eventos · #66 de 121 · RoboCore",
-      "description": "Robô da categoria Sumô LEGO 1 kg (Auto) (1 kg) do Trincabotz UFCI-MG, registrado oficialmente no Tapout em atividade (2017 – jul 2018). Soma 7 lutas em 2 eventos com retrospecto de 3V–4D (43%).",
+      "cardHighlight": "3V-4D · #66 RC",
+      "status": "Aposentado (2017 a jul 2018)",
+      "victories": "3V-4D (43%) · 0 nocautes (0% KO/TKO) · 7 lutas em 2 eventos · #66 de 121 · RoboCore",
+      "description": "Robô da categoria Sumô LEGO 1 kg (Auto) (1 kg) do Trincabotz UFCI-MG, registrado oficialmente no Tapout em atividade (2017 a jul 2018). Soma 7 lutas em 2 eventos com retrospecto de 3V-4D (43%).",
       "officialSpecs": [
         {
           "label": "Categoria Oficial",
@@ -2086,11 +2086,11 @@
         },
         {
           "label": "Atividade Oficial",
-          "value": "2017 – jul 2018 (Tapout / RoboCore)"
+          "value": "2017 a jul 2018 (Tapout / RoboCore)"
         }
       ],
       "officialStats": {
-        "record": "3V–4D (43%)",
+        "record": "3V-4D (43%)",
         "ko": "0 nocautes (0% KO/TKO)",
         "fights": "7 lutas em 2 eventos",
         "rankRobocore": "#66 de 121 · RoboCore"
@@ -2116,10 +2116,10 @@
       "category": "Sumô 3 kg (Auto)",
       "group": "sumo",
       "weight": "3 kg",
-      "cardHighlight": "6V–6D · #50 RC",
-      "status": "Aposentado (2014 – jul 2018)",
-      "victories": "6V–6D (50%) · 0 nocautes (0% KO/TKO) · 12 lutas em 3 eventos · #50 de 181 · RoboCore",
-      "description": "Robô da categoria Sumô 3 kg (Auto) (3 kg) do Trincabotz UFCI-MG, registrado oficialmente no Tapout em atividade (2014 – jul 2018). Soma 12 lutas em 3 eventos com retrospecto de 6V–6D (50%).",
+      "cardHighlight": "6V-6D · #50 RC",
+      "status": "Aposentado (2014 a jul 2018)",
+      "victories": "6V-6D (50%) · 0 nocautes (0% KO/TKO) · 12 lutas em 3 eventos · #50 de 181 · RoboCore",
+      "description": "Robô da categoria Sumô 3 kg (Auto) (3 kg) do Trincabotz UFCI-MG, registrado oficialmente no Tapout em atividade (2014 a jul 2018). Soma 12 lutas em 3 eventos com retrospecto de 6V-6D (50%).",
       "officialSpecs": [
         {
           "label": "Categoria Oficial",
@@ -2127,11 +2127,11 @@
         },
         {
           "label": "Atividade Oficial",
-          "value": "2014 – jul 2018 (Tapout / RoboCore)"
+          "value": "2014 a jul 2018 (Tapout / RoboCore)"
         }
       ],
       "officialStats": {
-        "record": "6V–6D (50%)",
+        "record": "6V-6D (50%)",
         "ko": "0 nocautes (0% KO/TKO)",
         "fights": "12 lutas em 3 eventos",
         "rankRobocore": "#50 de 181 · RoboCore"
@@ -2157,26 +2157,26 @@
       "category": "Sumô 3 kg",
       "group": "sumo",
       "weight": "3 kg",
-      "cardHighlight": "51V–60D · 4 Pódios (1 Ouro, 3 Bronzes)",
-      "status": "Aposentado (2014 – jul 2024)",
-      "victories": "R/C (2014–2024): 33V–34D (49%) em 67 lutas, 1 Ouro (IRONCup 2020) e 1 Bronze (IRONCup 2023), #48 de 160 RC | AUTO (2019–2024): 18V–26D (41%) em 44 lutas, 2 Bronzes (RSM 2022 e Summit 2023), #167 de 181 RC",
-      "description": "Robô tradicional da categoria Sumô 3 kg do Trincabotz UFCI-MG, com longa trajetória competindo tanto no Autônomo (Hariyama AUTO, 2019–2024) quanto no Rádio-Controlado (Hariyama R/C, 2014–2024), acumulando 111 lutas oficiais e 4 pódios entre as duas modalidades. 3º sumô 3 kg da equipe: a variante Auto estreou a PCB customizada Afrodite com módulo Microstart, enquanto a versão R/C utiliza ESCs reprogramados, rodas vulcanizadas e lâmina frontal.",
+      "cardHighlight": "51V-60D · 4 Pódios (1 Ouro, 3 Bronzes)",
+      "status": "Aposentado (2014 a jul 2024)",
+      "victories": "R/C (2014-2024): 33V-34D (49%) em 67 lutas, 1 Ouro (IRONCup 2020) e 1 Bronze (IRONCup 2023), #48 de 160 RC | AUTO (2019-2024): 18V-26D (41%) em 44 lutas, 2 Bronzes (RSM 2022 e Summit 2023), #167 de 181 RC",
+      "description": "Robô tradicional da categoria Sumô 3 kg do Trincabotz UFCI-MG, com longa trajetória competindo tanto no Autônomo (Hariyama AUTO, 2019-2024) quanto no Rádio-Controlado (Hariyama R/C, 2014-2024), acumulando 111 lutas oficiais e 4 pódios entre as duas modalidades. 3º sumô 3 kg da equipe: a variante Auto estreou a PCB customizada Afrodite com módulo Microstart, enquanto a versão R/C utiliza ESCs reprogramados, rodas vulcanizadas e lâmina frontal.",
       "officialSpecs": [
         {
           "label": "Categoria Oficial",
           "value": "Sumô 3 kg (Autônomo & Rádio-Controlado)"
         },
         {
-          "label": "Conquistas R/C (2014–2024)",
-          "value": "33V–34D · Ouro IRONCup 2020 · Bronze IRONCup 2023"
+          "label": "Conquistas R/C (2014-2024)",
+          "value": "33V-34D · Ouro IRONCup 2020 · Bronze IRONCup 2023"
         },
         {
-          "label": "Conquistas AUTO (2019–2024)",
-          "value": "18V–26D · Bronze RSM Challenge 2022 · Bronze Summit 2023"
+          "label": "Conquistas AUTO (2019-2024)",
+          "value": "18V-26D · Bronze RSM Challenge 2022 · Bronze Summit 2023"
         },
         {
           "label": "Atividade Oficial",
-          "value": "2014 – jul 2024 (Aposentado)"
+          "value": "2014 a jul 2024 (Aposentado)"
         },
         {
           "label": "Eletrônica & Mecânica",
@@ -2184,7 +2184,7 @@
         }
       ],
       "officialStats": {
-        "record": "51V – 60D combinadas (R/C: 33V–34D / 49% · AUTO: 18V–26D / 41%)",
+        "record": "51V-60D combinadas (R/C: 33V-34D / 49% · AUTO: 18V-26D / 41%)",
         "podiums": "R/C: 1 Ouro (IRONCup 2020) + 1 Bronze (IRONCup 2023) | AUTO: 2 Bronzes (RSM 2022 e Summit 2023)",
         "fights": "111 lutas oficiais (R/C: 67 lutas em 17 eventos · AUTO: 44 lutas em 13 eventos)",
         "rankRobocore": "#48 de 160 (R/C) · #167 de 181 (Auto) · RoboCore"
@@ -2218,10 +2218,10 @@
       "category": "Sumô 3 kg (Auto)",
       "group": "sumo",
       "weight": "3 kg",
-      "cardHighlight": "1V–6D · #179 RC",
-      "status": "Aposentado (2015 – jul 2016)",
-      "victories": "1V–6D (14%) · 0 nocautes (0% KO/TKO) · 7 lutas em 3 eventos · #179 de 181 · RoboCore",
-      "description": "Robô da categoria Sumô 3 kg (Auto) (3 kg) do Trincabotz UFCI-MG, registrado oficialmente no Tapout em atividade (2015 – jul 2016). Soma 7 lutas em 3 eventos com retrospecto de 1V–6D (14%).",
+      "cardHighlight": "1V-6D · #179 RC",
+      "status": "Aposentado (2015 a jul 2016)",
+      "victories": "1V-6D (14%) · 0 nocautes (0% KO/TKO) · 7 lutas em 3 eventos · #179 de 181 · RoboCore",
+      "description": "Robô da categoria Sumô 3 kg (Auto) (3 kg) do Trincabotz UFCI-MG, registrado oficialmente no Tapout em atividade (2015 a jul 2016). Soma 7 lutas em 3 eventos com retrospecto de 1V-6D (14%).",
       "officialSpecs": [
         {
           "label": "Categoria Oficial",
@@ -2229,11 +2229,11 @@
         },
         {
           "label": "Atividade Oficial",
-          "value": "2015 – jul 2016 (Tapout / RoboCore)"
+          "value": "2015 a jul 2016 (Tapout / RoboCore)"
         }
       ],
       "officialStats": {
-        "record": "1V–6D (14%)",
+        "record": "1V-6D (14%)",
         "ko": "0 nocautes (0% KO/TKO)",
         "fights": "7 lutas em 3 eventos",
         "rankRobocore": "#179 de 181 · RoboCore"
@@ -2262,10 +2262,10 @@
       "category": "Sumô 3 kg (R/C)",
       "group": "sumo",
       "weight": "3 kg",
-      "cardHighlight": "4V–6D · #130 RC",
-      "status": "Aposentado (2015 – jul 2016)",
-      "victories": "4V–6D (40%) · 0 nocautes (0% KO/TKO) · 10 lutas em 3 eventos · #130 de 160 · RoboCore",
-      "description": "Robô da categoria Sumô 3 kg (R/C) (3 kg) do Trincabotz UFCI-MG, registrado oficialmente no Tapout em atividade (2015 – jul 2016). Soma 10 lutas em 3 eventos com retrospecto de 4V–6D (40%).",
+      "cardHighlight": "4V-6D · #130 RC",
+      "status": "Aposentado (2015 a jul 2016)",
+      "victories": "4V-6D (40%) · 0 nocautes (0% KO/TKO) · 10 lutas em 3 eventos · #130 de 160 · RoboCore",
+      "description": "Robô da categoria Sumô 3 kg (R/C) (3 kg) do Trincabotz UFCI-MG, registrado oficialmente no Tapout em atividade (2015 a jul 2016). Soma 10 lutas em 3 eventos com retrospecto de 4V-6D (40%).",
       "officialSpecs": [
         {
           "label": "Categoria Oficial",
@@ -2273,11 +2273,11 @@
         },
         {
           "label": "Atividade Oficial",
-          "value": "2015 – jul 2016 (Tapout / RoboCore)"
+          "value": "2015 a jul 2016 (Tapout / RoboCore)"
         }
       ],
       "officialStats": {
-        "record": "4V–6D (40%)",
+        "record": "4V-6D (40%)",
         "ko": "0 nocautes (0% KO/TKO)",
         "fights": "10 lutas em 3 eventos",
         "rankRobocore": "#130 de 160 · RoboCore"
