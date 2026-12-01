@@ -2575,8 +2575,10 @@ html_content = f'''<!--
     /* SOCIAL BUTTONS ESTILO BANNER EM DUAS ETAPAS (REFERÊNCIA DE DESIGN) */
     .social-banner-btn {{
       display: flex;
-      align-items: center;
+      align-items: stretch;
       width: 100%;
+      height: 2.25rem !important;
+      min-height: 2.25rem !important;
       border-radius: 0.5rem;
       overflow: hidden;
       color: #FFFFFF !important;
@@ -2592,7 +2594,7 @@ html_content = f'''<!--
     .social-banner-btn:hover {{
       transform: translateY(-2px);
       box-shadow: 0 6px 16px rgba(0, 0, 0, 0.32);
-      filter: brightness(1.08);
+      filter: brightness(1.06);
     }}
     .social-banner-btn:active {{
       transform: scale(0.98);
@@ -2601,8 +2603,9 @@ html_content = f'''<!--
       display: flex;
       align-items: center;
       justify-content: center;
-      width: 1.85rem;
-      height: 1.85rem;
+      width: 2.15rem;
+      height: 100%;
+      align-self: stretch;
       flex-shrink: 0;
       background: rgba(0, 0, 0, 0.22);
       border-right: 1px solid rgba(255, 255, 255, 0.15);
@@ -2632,7 +2635,17 @@ html_content = f'''<!--
       background: linear-gradient(90deg, #005582 0%, #0077B5 100%);
     }}
     .social-banner-btn.btn-robocore {{
-      background: linear-gradient(90deg, #D94E0F 0%, #F26522 100%);
+      background: linear-gradient(90deg, #E5A800 0%, #F7C200 100%);
+      color: #111827 !important;
+    }}
+    .social-banner-btn.btn-robocore .social-banner-icon {{
+      background: rgba(0, 0, 0, 0.16);
+      border-right: 1px solid rgba(17, 24, 39, 0.16);
+      color: #111827 !important;
+    }}
+    .social-banner-btn.btn-robocore .social-banner-label,
+    .social-banner-btn.btn-robocore .social-banner-label span {{
+      color: #111827 !important;
     }}
 
     /* CONQUISTAS & IMPACTO CARDS (SECAO APOIADORES) */
