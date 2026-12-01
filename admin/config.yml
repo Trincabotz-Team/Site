@@ -36,7 +36,8 @@ collections:
               - { label: "Aposentado?", name: "retired", widget: "boolean", default: false }
               - { label: "Vitórias / Resumo", name: "victories", widget: "string", required: false }
               - { label: "Descrição", name: "description", widget: "text" }
-              - { label: "Imagem de Capa", name: "image", widget: "image" }
+              - { label: "Imagem de Capa", name: "image", widget: "image", required: false }
+              - { label: "Enquadramento da Capa (ex: 50% 20% para rostos)", name: "imagePosition", widget: "string", required: false }
               - name: "gallery"
                 label: "Galeria de Fotos"
                 widget: "list"
@@ -100,7 +101,8 @@ collections:
               - { label: "Local / Sede", name: "location", widget: "string" }
               - { label: "Destaque do Card", name: "cardHighlight", widget: "string", required: false }
               - { label: "Descrição", name: "description", widget: "text" }
-              - { label: "Imagem de Capa", name: "image", widget: "image" }
+              - { label: "Imagem de Capa", name: "image", widget: "image", required: false }
+              - { label: "Enquadramento da Capa (ex: 50% 20% para rostos)", name: "imagePosition", widget: "string", required: false }
               - name: "gallery"
                 label: "Galeria de Fotos"
                 widget: "list"

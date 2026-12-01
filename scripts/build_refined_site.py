@@ -76,10 +76,20 @@ for r in robots:
     if top_right_badges:
         top_right_html = '<div class="card-top-right-badges">' + ''.join(top_right_badges) + '</div>'
 
+    r_img = r.get('image')
+    r_pos = r.get('imagePosition') or '50% 50%'
+    if r_img:
+        r_media_html = f'<img src="{r_img}" alt="" aria-hidden="true" style="object-position: {r_pos};" class="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.025]">'
+    else:
+        r_media_html = '''<div class="w-full h-full flex flex-col items-center justify-center gap-2.5 select-none" style="background: radial-gradient(circle at 50% 42%, rgba(227, 27, 35, 0.14), transparent 65%), repeating-linear-gradient(135deg, rgba(148, 163, 184, 0.06) 0 1px, transparent 1px 16px);">
+                <img src="assets/logos/favicon.png" alt="" aria-hidden="true" class="w-10 h-10 object-contain opacity-65">
+                <span class="text-[10px] font-mono uppercase tracking-[0.2em] text-titanium-400">Registro Oficial · Sem Foto</span>
+              </div>'''
+
     card = f'''          <!-- CARD: {r['name']} -->
           <div data-group="{r['group']}" data-retired="{'true' if is_retired else 'false'}" data-search="{search_keywords}" role="button" tabindex="0" onclick="openRobotModal('{r['id']}')" onkeydown="if(event.key==='Enter'||event.key===' '){{event.preventDefault();openRobotModal('{r['id']}');}}" class="project-card agency-card group rounded-xl bg-surface/90 border border-surface-border hover:border-primary/50 transition-all duration-300 overflow-hidden cursor-pointer flex flex-col justify-between hover:-translate-y-0.5 active:scale-[0.98] relative focus:outline-none focus-visible:ring-2 focus-visible:ring-primary{' project-card-retired' if is_retired else ''}">
             <div class="relative h-52 w-full overflow-hidden bg-surface-raised agency-img-frame">
-              <img src="{r['image']}" alt="" aria-hidden="true" class="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.025]">
+              {r_media_html}
               <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/20 to-transparent"></div>
               <span class="absolute top-3 left-3 text-[10px] font-mono uppercase tracking-wider px-2 py-0.5 rounded bg-surface-raised/90 text-titanium-300 border border-surface-border">{r['category']}</span>
               {top_right_html}
@@ -128,8 +138,9 @@ for r in robots:
         'officialSpecs': r.get('officialSpecs', []),
         'officialStats': r.get('officialStats', {}),
         'sources': r.get('sources', []),
-        'image': r['image'],
-        'gallery': r.get('gallery', [r['image']]),
+        'image': r.get('image'),
+        'imagePosition': r.get('imagePosition') or '50% 50%',
+        'gallery': r.get('gallery') if r.get('gallery') else ([r['image']] if r.get('image') else []),
         'model3d': r.get('model3d')
     }
 
@@ -151,12 +162,21 @@ event_data_js = {}
 for ev in events_list:
     details_text = ' '.join(f"{d.get('label', '')} {d.get('value', '')}" for d in ev.get('details', []))
     ev_search = f"{ev['title']} {ev['category']} {ev.get('year', '')} {ev.get('dateLabel', '')} {ev.get('location', '')} {ev.get('cardHighlight', '')} {ev['description']} {details_text}".replace('"', '&quot;')
-    ev_gallery = ev.get('gallery') if ev.get('gallery') else [ev['image']]
+    ev_img = ev.get('image')
+    ev_pos = ev.get('imagePosition') or '50% 50%'
+    ev_gallery = ev.get('gallery') if ev.get('gallery') else ([ev_img] if ev_img else [])
+    if ev_img:
+        ev_media_html = f'<img src="{ev_img}" alt="" aria-hidden="true" loading="lazy" style="object-position: {ev_pos};" class="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.025]">'
+    else:
+        ev_media_html = '''<div class="w-full h-full flex flex-col items-center justify-center gap-2.5 select-none" style="background: radial-gradient(circle at 50% 42%, rgba(227, 27, 35, 0.14), transparent 65%), repeating-linear-gradient(135deg, rgba(148, 163, 184, 0.06) 0 1px, transparent 1px 16px);">
+                <img src="assets/logos/favicon.png" alt="" aria-hidden="true" class="w-10 h-10 object-contain opacity-65">
+                <span class="text-[10px] font-mono uppercase tracking-[0.2em] text-titanium-400">Registro Oficial · Sem Foto</span>
+              </div>'''
     gallery_count_badge = f'<span class="text-[10px] font-mono uppercase tracking-wider px-2 py-0.5 rounded bg-surface-raised/90 text-titanium-300 border border-surface-border">{ev.get("year", "")}</span>'
     ev_card = f'''          <!-- EVENT CARD: {ev['title']} -->
           <div data-event-group="{ev['group']}" data-event-year="{ev.get('year', '')}" data-event-search="{ev_search}" role="button" tabindex="0" onclick="openEventModal('{ev['id']}')" onkeydown="if(event.key==='Enter'||event.key===' '){{event.preventDefault();openEventModal('{ev['id']}');}}" class="event-card agency-card group rounded-xl bg-surface/90 border border-surface-border hover:border-primary/50 transition-all duration-300 overflow-hidden cursor-pointer flex flex-col justify-between hover:-translate-y-0.5 active:scale-[0.98] relative focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
             <div class="relative h-52 w-full overflow-hidden bg-surface-raised agency-img-frame">
-              <img src="{ev['image']}" alt="" aria-hidden="true" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.025]">
+              {ev_media_html}
               <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/20 to-transparent"></div>
               <span class="absolute top-3 left-3 text-[10px] font-mono uppercase tracking-wider px-2 py-0.5 rounded bg-surface-raised/90 text-titanium-300 border border-surface-border">{ev['category']}</span>
               <div class="card-top-right-badges">{gallery_count_badge}</div>
@@ -198,7 +218,8 @@ for ev in events_list:
         'desc': ev['description'],
         'details': ev.get('details', []),
         'sources': ev.get('sources', []),
-        'image': ev['image'],
+        'image': ev_img,
+        'imagePosition': ev_pos,
         'gallery': ev_gallery
     }
 
@@ -6296,7 +6317,7 @@ html_content = f'''<!--
       const ev = eventData[id];
       if (!ev) return;
       prevRobotModalFocus = document.activeElement;
-      currentModalImages = ev.gallery && ev.gallery.length > 0 ? ev.gallery : [ev.image];
+      currentModalImages = (ev.gallery && ev.gallery.length > 0) ? ev.gallery : (ev.image ? [ev.image] : []);
       currentModalImageIndex = 0;
 
       const t = MODAL_I18N[currentAppLang] || MODAL_I18N.pt;
@@ -6348,7 +6369,8 @@ html_content = f'''<!--
 
           <div class="lg:col-span-5 min-w-0">
             <div class="relative h-60 sm:h-72 lg:h-80 w-full rounded-xl overflow-hidden bg-surface-raised mb-3 border border-surface-border group">
-              <img id="modal-showcase-img" src="${{currentModalImages[0]}}" alt="${{ev.title}}" class="w-full h-full object-cover transition-opacity duration-200">
+              ${{currentModalImages.length > 0 ? `
+              <img id="modal-showcase-img" src="${{currentModalImages[0]}}" alt="${{ev.title}}" style="object-position: ${{ev.imagePosition || '50% 50%'}};" class="w-full h-full object-cover transition-opacity duration-200">
               <div class="absolute inset-0 bg-gradient-to-t from-surface/80 via-transparent to-transparent pointer-events-none"></div>
 
               <div class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-surface/90 border border-surface-border text-[11px] font-mono text-titanium-300 backdrop-blur-md z-10 pointer-events-none">
@@ -6363,6 +6385,12 @@ html_content = f'''<!--
                 {SVG_ARROW_RIGHT}
               </button>
               ` : ''}}
+              ` : `
+              <div class="w-full h-full flex flex-col items-center justify-center gap-3 p-6 text-center select-none" style="background: radial-gradient(circle at 50% 42%, rgba(227, 27, 35, 0.16), transparent 65%), repeating-linear-gradient(135deg, rgba(148, 163, 184, 0.07) 0 1px, transparent 1px 16px);">
+                <img src="assets/logos/favicon.png" alt="Trincabotz" class="w-12 h-12 object-contain opacity-70">
+                <span class="text-[11px] font-mono uppercase tracking-[0.2em] text-titanium-400">Registro Oficial · Sem Foto no Acervo</span>
+              </div>
+              `}}
             </div>
 
             ${{currentModalImages.length > 1 ? `
@@ -6473,7 +6501,7 @@ html_content = f'''<!--
       const r = robotData[id];
       if (!r) return;
       prevRobotModalFocus = document.activeElement;
-      currentModalImages = r.gallery && r.gallery.length > 0 ? r.gallery : [r.image];
+      currentModalImages = (r.gallery && r.gallery.length > 0) ? r.gallery : (r.image ? [r.image] : []);
       currentModalImageIndex = 0;
 
       const t = MODAL_I18N[currentAppLang] || MODAL_I18N.pt;
@@ -6557,7 +6585,8 @@ html_content = f'''<!--
           <div class="lg:col-span-5 min-w-0">
             <!-- GALERIA INTERATIVA DE FOTOS (COMPETIÇÕES & EQUIPE) -->
             <div class="relative h-60 sm:h-72 lg:h-80 w-full rounded-xl overflow-hidden bg-surface-raised mb-3 border border-surface-border group">
-              <img id="modal-showcase-img" src="${{currentModalImages[0]}}" alt="${{r.name}}" class="w-full h-full object-cover transition-opacity duration-200">
+              ${{currentModalImages.length > 0 ? `
+              <img id="modal-showcase-img" src="${{currentModalImages[0]}}" alt="${{r.name}}" style="object-position: ${{r.imagePosition || '50% 50%'}};" class="w-full h-full object-cover transition-opacity duration-200">
               <div class="absolute inset-0 bg-gradient-to-t from-surface/80 via-transparent to-transparent pointer-events-none"></div>
 
               <!-- CONTADOR DE FOTOS -->
@@ -6574,6 +6603,12 @@ html_content = f'''<!--
                 {SVG_ARROW_RIGHT}
               </button>
               ` : ''}}
+              ` : `
+              <div class="w-full h-full flex flex-col items-center justify-center gap-3 p-6 text-center select-none" style="background: radial-gradient(circle at 50% 42%, rgba(227, 27, 35, 0.16), transparent 65%), repeating-linear-gradient(135deg, rgba(148, 163, 184, 0.07) 0 1px, transparent 1px 16px);">
+                <img src="assets/logos/favicon.png" alt="Trincabotz" class="w-12 h-12 object-contain opacity-70">
+                <span class="text-[11px] font-mono uppercase tracking-[0.2em] text-titanium-400">Registro Oficial · Sem Foto no Acervo</span>
+              </div>
+              `}}
             </div>
 
             <!-- GRADE DE MINIATURAS (THUMBNAILS) -->

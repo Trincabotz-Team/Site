@@ -303,8 +303,7 @@
       ],
       "image": "assets/robos/f18.jpg",
       "gallery": [
-        "assets/robos/f18.jpg",
-        "assets/robos/gallery/ironcup_insta_1.jpg"
+        "assets/robos/f18.jpg"
       ],
       "model3d": "assets/modelos/f18.glb",
       "retired": false
@@ -657,8 +656,7 @@
       "gallery": [
         "assets/robos/sirius.jpg",
         "assets/robos/gallery/sirius_bench.jpg",
-        "assets/robos/gallery/sirius_pit.jpg",
-        "assets/robos/gallery/ironcup_insta_1.jpg"
+        "assets/robos/gallery/sirius_pit.jpg"
       ],
       "model3d": null,
       "retired": false
@@ -752,10 +750,8 @@
           "url": "https://events.robocore.net/teams/13"
         }
       ],
-      "image": "assets/robos/plankton.jpg",
+      "image": "assets/robos/gallery/plankton_pit.jpg",
       "gallery": [
-        "assets/robos/plankton.jpg",
-        "assets/robos/gallery/plankton_detail.jpg",
         "assets/robos/gallery/plankton_pit.jpg"
       ],
       "model3d": null,
@@ -858,8 +854,7 @@
       ],
       "image": "assets/robos/celeritas.jpg",
       "gallery": [
-        "assets/robos/celeritas.jpg",
-        "assets/robos/gallery/artemis_bench.jpg"
+        "assets/robos/celeritas.jpg"
       ],
       "model3d": null,
       "retired": false
@@ -915,8 +910,7 @@
       "gallery": [
         "assets/robos/artemis.jpg",
         "assets/robos/gallery/artemis_track_2.jpg",
-        "assets/robos/gallery/artemis_side.jpg",
-        "assets/robos/gallery/artemis_studio.jpg"
+        "assets/robos/gallery/artemis_side.jpg"
       ],
       "model3d": null,
       "retired": true
@@ -1127,8 +1121,7 @@
       "gallery": [
         "assets/robos/raiden.jpg",
         "assets/robos/gallery/raiden_side.jpg",
-        "assets/robos/gallery/raiden_bench.jpg",
-        "assets/robos/gallery/ironcup_insta_1.jpg"
+        "assets/robos/gallery/raiden_bench.jpg"
       ],
       "model3d": "assets/modelos/raiden.glb",
       "retired": true
@@ -1354,7 +1347,9 @@
       ],
       "image": "assets/robos/hockey_pro.jpg",
       "gallery": [
-        "assets/robos/hockey_pro.jpg"
+        "assets/robos/hockey_pro.jpg",
+        "assets/robos/gallery/frankie_match.jpg",
+        "assets/robos/gallery/frankie_rink.jpg"
       ],
       "model3d": null,
       "retired": false
@@ -1395,10 +1390,8 @@
           "url": "https://events.robocore.net/teams/13"
         }
       ],
-      "image": "assets/robos/stonks.jpg",
-      "gallery": [
-        "assets/robos/stonks.jpg"
-      ],
+      "image": null,
+      "gallery": [],
       "model3d": null,
       "retired": true
     },
@@ -1471,10 +1464,8 @@
           "url": "https://events.robocore.net/teams/13"
         }
       ],
-      "image": "assets/robos/gallery/asterion_pit_team.jpg",
-      "gallery": [
-        "assets/robos/gallery/asterion_pit_team.jpg"
-      ],
+      "image": null,
+      "gallery": [],
       "model3d": null,
       "retired": true
     },
@@ -1583,10 +1574,8 @@
           "url": "https://events.robocore.net/teams/13"
         }
       ],
-      "image": "assets/robos/gallery/asterion_pit_team.jpg",
-      "gallery": [
-        "assets/robos/gallery/asterion_pit_team.jpg"
-      ],
+      "image": null,
+      "gallery": [],
       "model3d": null,
       "retired": true
     },
@@ -1772,10 +1761,8 @@
           "url": "https://events.robocore.net/teams/13"
         }
       ],
-      "image": "assets/robos/furia_da_noite.jpg",
-      "gallery": [
-        "assets/robos/furia_da_noite.jpg"
-      ],
+      "image": null,
+      "gallery": [],
       "model3d": null,
       "retired": true
     },
@@ -1912,10 +1899,8 @@
           "url": "https://events.robocore.net/teams/13"
         }
       ],
-      "image": "assets/robos/furia_da_noite.jpg",
-      "gallery": [
-        "assets/robos/furia_da_noite.jpg"
-      ],
+      "image": null,
+      "gallery": [],
       "model3d": null,
       "retired": true
     },
@@ -2038,10 +2023,8 @@
           "url": "https://events.robocore.net/teams/13"
         }
       ],
-      "image": "assets/robos/legoberto.jpg",
-      "gallery": [
-        "assets/robos/legoberto.jpg"
-      ],
+      "image": null,
+      "gallery": [],
       "model3d": null,
       "retired": true
     },
@@ -2081,10 +2064,8 @@
           "url": "https://events.robocore.net/teams/13"
         }
       ],
-      "image": "assets/robos/legoberto.jpg",
-      "gallery": [
-        "assets/robos/legoberto.jpg"
-      ],
+      "image": null,
+      "gallery": [],
       "model3d": null,
       "retired": true
     },
@@ -2124,10 +2105,8 @@
           "url": "https://events.robocore.net/teams/13"
         }
       ],
-      "image": "assets/robos/legoberto.jpg",
-      "gallery": [
-        "assets/robos/legoberto.jpg"
-      ],
+      "image": null,
+      "gallery": [],
       "model3d": null,
       "retired": true
     },
@@ -2167,10 +2146,8 @@
           "url": "https://events.robocore.net/teams/13"
         }
       ],
-      "image": "assets/robos/raiden.jpg",
-      "gallery": [
-        "assets/robos/raiden.jpg"
-      ],
+      "image": null,
+      "gallery": [],
       "model3d": null,
       "retired": true
     },
@@ -2523,10 +2500,8 @@
           "url": "https://www.trincabotz.com.br/"
         }
       ],
-      "image": "assets/robos/placa_hades.jpg",
-      "gallery": [
-        "assets/robos/placa_hades.jpg"
-      ],
+      "image": null,
+      "gallery": [],
       "model3d": null,
       "retired": false
     },

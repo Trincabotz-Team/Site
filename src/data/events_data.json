@@ -52,7 +52,8 @@
           "label": "LinkedIn · RCX 2026 (IMT Mauá)",
           "url": "https://www.linkedin.com/feed/update/urn:li:activity:7517625679140696064/"
         }
-      ]
+      ],
+      "imagePosition": "50% 45%"
     },
     {
       "id": "copa-redelease-2026",
@@ -75,10 +76,8 @@
           "value": "Tapout.gg / RoboCore"
         }
       ],
-      "image": "assets/competicoes/rcx_arena_2.jpg",
-      "gallery": [
-        "assets/competicoes/rcx_arena_2.jpg"
-      ],
+      "image": null,
+      "gallery": [],
       "sources": [
         {
           "label": "Tapout · Trincabotz CEFET-MG",
@@ -124,7 +123,8 @@
           "label": "Instagram · @trincabotz no CRJ",
           "url": "https://www.instagram.com/trincabotz/p/DYsxizIkQSc/"
         }
-      ]
+      ],
+      "imagePosition": "50% 22%"
     },
     {
       "id": "evento-workshop-feira-ps-2026",
@@ -151,11 +151,8 @@
           "value": "1ª Reunião de Conselho de 2026 (10/03/2026)"
         }
       ],
-      "image": "assets/hero_divisoes_bg.jpg",
-      "gallery": [
-        "assets/hero_divisoes_bg.jpg",
-        "assets/robos/gallery/asterion_pit_team.jpg"
-      ],
+      "image": null,
+      "gallery": [],
       "sources": [
         {
           "label": "GitBook Oficial · Trincabotz CEFET-MG",
@@ -184,10 +181,8 @@
           "value": "Inatel — Santa Rita do Sapucaí, MG"
         }
       ],
-      "image": "assets/robos/gallery/ironcup_insta_1.jpg",
-      "gallery": [
-        "assets/robos/gallery/ironcup_insta_1.jpg"
-      ],
+      "image": null,
+      "gallery": [],
       "sources": [
         {
           "label": "Tapout · Trincabotz CEFET-MG",
@@ -220,10 +215,8 @@
           "value": "RSM Robótica · Tapout.gg"
         }
       ],
-      "image": "assets/robos/gallery/excalihub_arena_2.jpg",
-      "gallery": [
-        "assets/robos/gallery/excalihub_arena_2.jpg"
-      ],
+      "image": null,
+      "gallery": [],
       "sources": [
         {
           "label": "Tapout · Trincabotz CEFET-MG",
@@ -269,7 +262,8 @@
           "label": "LinkedIn · Visita AVEC MG",
           "url": "https://www.linkedin.com/feed/update/urn:li:activity:7396192122309279744/"
         }
-      ]
+      ],
+      "imagePosition": "50% 45%"
     },
     {
       "id": "acao-avec-aniversario-2025",
@@ -298,15 +292,15 @@
       ],
       "image": "assets/eventos/avec_aniversario_2025.jpg",
       "gallery": [
-        "assets/eventos/avec_aniversario_2025.jpg",
-        "assets/eventos/avec_2025.jpg"
+        "assets/eventos/avec_aniversario_2025.jpg"
       ],
       "sources": [
         {
           "label": "Instagram · Reel AVEC MG & Trincabotz",
           "url": "https://www.instagram.com/avec_mg/reel/DQcGEQhjleb/"
         }
-      ]
+      ],
+      "imagePosition": "50% 18%"
     },
     {
       "id": "rcbr-2025",
@@ -341,8 +335,7 @@
       "gallery": [
         "assets/eventos/rcbr_2025.jpg",
         "assets/eventos/rcbr_2025_2.jpg",
-        "assets/eventos/rcbr_2025_3.jpg",
-        "assets/robos/gallery/micromouse_maze.jpg"
+        "assets/eventos/rcbr_2025_3.jpg"
       ],
       "sources": [
         {
@@ -357,7 +350,8 @@
           "label": "Tapout · Trincabotz CEFET-MG",
           "url": "https://app.tapout.gg/teams/Trincabotz%20CEFET-MG"
         }
-      ]
+      ],
+      "imagePosition": "50% 25%"
     },
     {
       "id": "brasilia-ti-2025",
@@ -399,7 +393,8 @@
           "label": "Instagram · Inspeção Brasília + T.I.",
           "url": "https://www.instagram.com/trincabotz/p/DNlECVBxwJJ/"
         }
-      ]
+      ],
+      "imagePosition": "50% 28%"
     },
     {
       "id": "evento-parceiros-industriais-2025",
@@ -445,7 +440,8 @@
           "label": "Instagram · Líder Parafusos",
           "url": "https://www.instagram.com/trincabotz/p/DRFZy23kXb5/"
         }
-      ]
+      ],
+      "imagePosition": "50% 50%"
     },
     {
       "id": "acao-colegio-dimensao-2025",
@@ -486,7 +482,8 @@
           "label": "LinkedIn · Colégio Dimensão",
           "url": "https://www.linkedin.com/feed/update/urn:li:activity:7358246672788791296/"
         }
-      ]
+      ],
+      "imagePosition": "50% 22%"
     },
     {
       "id": "rcx-cpbr17-2025",
@@ -522,7 +519,9 @@
         "assets/eventos/rcx_2025.jpg",
         "assets/eventos/rcx_2025_2.jpg",
         "assets/eventos/rcx_2025_3.jpg",
-        "assets/robos/gallery/caragor_team.jpg"
+        "assets/competicoes/rcx_arena_1.jpg",
+        "assets/competicoes/rcx_arena_2.jpg",
+        "assets/competicoes/rcx_arena_3.jpg"
       ],
       "sources": [
         {
@@ -541,7 +540,8 @@
           "label": "LinkedIn · RCX 2025 CPBR17",
           "url": "https://www.linkedin.com/feed/update/urn:li:activity:7345513207035310083/"
         }
-      ]
+      ],
+      "imagePosition": "50% 45%"
     },
     {
       "id": "evento-scratch-day-cefetmg",
@@ -568,11 +568,8 @@
           "value": "GitBook · Papo de Oficina (SCRATCH DAY)"
         }
       ],
-      "image": "assets/robos/gallery/artemis_track_2.jpg",
-      "gallery": [
-        "assets/robos/gallery/artemis_track_2.jpg",
-        "assets/robos/celeritas.jpg"
-      ],
+      "image": null,
+      "gallery": [],
       "sources": [
         {
           "label": "Instagram · @trincabotz",
@@ -618,7 +615,8 @@
           "label": "LinkedIn · Visita IFMG Betim",
           "url": "https://www.linkedin.com/feed/update/urn:li:activity:7325544020418404353/"
         }
-      ]
+      ],
+      "imagePosition": "50% 20%"
     },
     {
       "id": "acao-fapemig-praca-liberdade-2025",
@@ -645,10 +643,8 @@
           "value": "Robôs diversos, Hockeys, LEGOs, troféus, pôsteres e mascote"
         }
       ],
-      "image": "assets/acoes/oficina_madre_gertrudes_3.jpg",
-      "gallery": [
-        "assets/acoes/oficina_madre_gertrudes_3.jpg"
-      ],
+      "image": null,
+      "gallery": [],
       "sources": [
         {
           "label": "Calendário Oficial de Ações Sociais 2025 (GitBook)",
@@ -687,9 +683,7 @@
       ],
       "image": "assets/eventos/ironcup_2025_ig.jpg",
       "gallery": [
-        "assets/eventos/ironcup_2025_ig.jpg",
-        "assets/robos/gallery/plankton_pit.jpg",
-        "assets/robos/gallery/mercurio_arena.jpg"
+        "assets/eventos/ironcup_2025_ig.jpg"
       ],
       "sources": [
         {
@@ -704,7 +698,8 @@
           "label": "Instagram · Balanço IRONCup 2025",
           "url": "https://www.instagram.com/trincabotz/p/DGgaAolRpeV/"
         }
-      ]
+      ],
+      "imagePosition": "50% 20%"
     },
     {
       "id": "evento-mostra-sct-cefetmg",
@@ -731,11 +726,8 @@
           "value": "Estudantes do ensino fundamental, médio e comunidade acadêmica"
         }
       ],
-      "image": "assets/hero_principios_bg.jpg",
-      "gallery": [
-        "assets/hero_principios_bg.jpg",
-        "assets/robos/gallery/asterion_pit_team.jpg"
-      ],
+      "image": null,
+      "gallery": [],
       "sources": [
         {
           "label": "Portal Oficial do CEFET-MG",
@@ -768,10 +760,8 @@
           "value": "Instituto Mauá de Tecnologia (Mauá, SP)"
         }
       ],
-      "image": "assets/competicoes/rcx_arena_3.jpg",
-      "gallery": [
-        "assets/competicoes/rcx_arena_3.jpg"
-      ],
+      "image": null,
+      "gallery": [],
       "sources": [
         {
           "label": "Tapout · Trincabotz CEFET-MG",
@@ -782,6 +772,45 @@
           "url": "https://events.robocore.net/teams/13/results"
         }
       ]
+    },
+    {
+      "id": "acao-madre-gertrudes",
+      "title": "Oficinas de Robótica na Escola Madre Gertrudes",
+      "category": "Ação Social · Escolas Públicas",
+      "group": "acoes-sociais",
+      "year": 2024,
+      "date": "2024-09-21",
+      "dateLabel": "Set 2024",
+      "location": "Escola Madre Gertrudes · Belo Horizonte, MG",
+      "cardHighlight": "Oficinas Práticas",
+      "description": "Membros do Trincabotz levaram circuitos eletrônicos, kits didáticos e demonstrações práticas de robótica para estudantes da rede pública em Belo Horizonte, estimulando o raciocínio lógico, a matemática e o interesse pelas carreiras de engenharia.",
+      "details": [
+        {
+          "label": "Local",
+          "value": "Escola Madre Gertrudes — Belo Horizonte, MG"
+        },
+        {
+          "label": "Atividades",
+          "value": "Oficinas práticas de circuitos, kits didáticos e demonstrações de robôs"
+        },
+        {
+          "label": "Público",
+          "value": "Estudantes da rede pública estadual e municipal"
+        }
+      ],
+      "image": "assets/acoes/oficina_madre_gertrudes.jpg",
+      "gallery": [
+        "assets/acoes/oficina_madre_gertrudes.jpg",
+        "assets/acoes/oficina_madre_gertrudes_2.jpg",
+        "assets/acoes/oficina_madre_gertrudes_3.jpg"
+      ],
+      "sources": [
+        {
+          "label": "Instagram · @trincabotz",
+          "url": "https://www.instagram.com/trincabotz/"
+        }
+      ],
+      "imagePosition": "50% 15%"
     },
     {
       "id": "evento-workshop-feira-ps-2024",
@@ -808,11 +837,8 @@
           "value": "GitBook · 8ª Reunião de Conselho 2024"
         }
       ],
-      "image": "assets/robos/gallery/caragor_pit.jpg",
-      "gallery": [
-        "assets/robos/gallery/caragor_pit.jpg",
-        "assets/hero_divisoes_bg.jpg"
-      ],
+      "image": null,
+      "gallery": [],
       "sources": [
         {
           "label": "Instagram · @trincabotz",
@@ -841,11 +867,8 @@
           "value": "Retrospectiva com ex-membros, exposição de acervo histórico e agradecimentos à FCM/parceiros"
         }
       ],
-      "image": "assets/robos/gallery/asterion_pit_team.jpg",
-      "gallery": [
-        "assets/robos/gallery/asterion_pit_team.jpg",
-        "assets/robos/gallery/caragor_team.jpg"
-      ],
+      "image": null,
+      "gallery": [],
       "sources": [
         {
           "label": "Portal Oficial do CEFET-MG",
@@ -882,12 +905,8 @@
           "value": "Plankton — 5º lugar no Fairyweight (150 g)"
         }
       ],
-      "image": "assets/competicoes/rcx_arena_1.jpg",
-      "gallery": [
-        "assets/competicoes/rcx_arena_1.jpg",
-        "assets/robos/gallery/caragor_arena.jpg",
-        "assets/robos/gallery/asterion_vs_caragor.jpg"
-      ],
+      "image": null,
+      "gallery": [],
       "sources": [
         {
           "label": "Tapout · Trincabotz CEFET-MG",
@@ -896,44 +915,6 @@
         {
           "label": "RoboCore Event Manager (#13)",
           "url": "https://events.robocore.net/teams/13/results"
-        }
-      ]
-    },
-    {
-      "id": "acao-madre-gertrudes",
-      "title": "Oficinas de Robótica na Escola Madre Gertrudes",
-      "category": "Ação Social · Escolas Públicas",
-      "group": "acoes-sociais",
-      "year": 2024,
-      "date": "2024-06-01",
-      "dateLabel": "Extensão · BH",
-      "location": "Escola Madre Gertrudes · Belo Horizonte, MG",
-      "cardHighlight": "Oficinas Práticas",
-      "description": "Membros do Trincabotz levaram circuitos eletrônicos, kits didáticos e demonstrações práticas de robótica para estudantes da rede pública em Belo Horizonte, estimulando o raciocínio lógico, a matemática e o interesse pelas carreiras de engenharia.",
-      "details": [
-        {
-          "label": "Local",
-          "value": "Escola Madre Gertrudes — Belo Horizonte, MG"
-        },
-        {
-          "label": "Atividades",
-          "value": "Oficinas práticas de circuitos, kits didáticos e demonstrações de robôs"
-        },
-        {
-          "label": "Público",
-          "value": "Estudantes da rede pública estadual e municipal"
-        }
-      ],
-      "image": "assets/acoes/oficina_madre_gertrudes.jpg",
-      "gallery": [
-        "assets/acoes/oficina_madre_gertrudes.jpg",
-        "assets/acoes/oficina_madre_gertrudes_2.jpg",
-        "assets/acoes/oficina_madre_gertrudes_3.jpg"
-      ],
-      "sources": [
-        {
-          "label": "Instagram · @trincabotz",
-          "url": "https://www.instagram.com/trincabotz/"
         }
       ]
     },
@@ -966,11 +947,8 @@
           "value": "Asterin (Antweight 454 g)"
         }
       ],
-      "image": "assets/robos/hockey_pro.jpg",
-      "gallery": [
-        "assets/robos/hockey_pro.jpg",
-        "assets/robos/gallery/asterin_front.jpg"
-      ],
+      "image": null,
+      "gallery": [],
       "sources": [
         {
           "label": "Tapout · Trincabotz CEFET-MG",
@@ -1011,11 +989,8 @@
           "value": "🥉 Hariyama AUTO (Sumô 3 kg Autônomo)"
         }
       ],
-      "image": "assets/robos/hariyama_auto.jpg",
-      "gallery": [
-        "assets/robos/hariyama_auto.jpg",
-        "assets/robos/gallery/hariyama_rsm.jpg"
-      ],
+      "image": null,
+      "gallery": [],
       "sources": [
         {
           "label": "Tapout · Trincabotz CEFET-MG",
@@ -1056,10 +1031,8 @@
           "value": "Introdução prática a C/C++ e Arduino no laboratório de informática"
         }
       ],
-      "image": "assets/acoes/oficina_madre_gertrudes_2.jpg",
-      "gallery": [
-        "assets/acoes/oficina_madre_gertrudes_2.jpg"
-      ],
+      "image": null,
+      "gallery": [],
       "sources": [
         {
           "label": "LinkedIn · Aula de Arduino",
@@ -1092,10 +1065,8 @@
           "value": "Divulgação da robótica e orientação sobre ingresso no CEFET-MG"
         }
       ],
-      "image": "assets/acoes/oficina_madre_gertrudes_3.jpg",
-      "gallery": [
-        "assets/acoes/oficina_madre_gertrudes_3.jpg"
-      ],
+      "image": null,
+      "gallery": [],
       "sources": [
         {
           "label": "LinkedIn · E.E. Ordem e Progresso",
@@ -1128,10 +1099,8 @@
           "value": "Estande oficial do projeto de extensão Trincabotz"
         }
       ],
-      "image": "assets/hero_principios_bg.jpg",
-      "gallery": [
-        "assets/hero_principios_bg.jpg"
-      ],
+      "image": null,
+      "gallery": [],
       "sources": [
         {
           "label": "LinkedIn · META CEFET-MG 2023",
@@ -1173,7 +1142,8 @@
           "label": "LinkedIn · E.E. Carmo Giffoni",
           "url": "https://www.linkedin.com/feed/update/urn:li:activity:7129872400107601920/"
         }
-      ]
+      ],
+      "imagePosition": "50% 50%"
     },
     {
       "id": "cora-2023",
@@ -1209,7 +1179,8 @@
           "label": "LinkedIn · 10ª CoRA UFMG",
           "url": "https://www.linkedin.com/feed/update/urn:li:activity:7113587854466781184/"
         }
-      ]
+      ],
+      "imagePosition": "50% 50%"
     },
     {
       "id": "evento-exposibram-2023",
@@ -1236,10 +1207,8 @@
           "value": "S4E TECH"
         }
       ],
-      "image": "assets/robos/gallery/asterion_close.jpg",
-      "gallery": [
-        "assets/robos/gallery/asterion_close.jpg"
-      ],
+      "image": null,
+      "gallery": [],
       "sources": [
         {
           "label": "LinkedIn · Exposibram 2023",
@@ -1276,11 +1245,8 @@
           "value": "Nêmesis, F-18, Cáragor e Cronos"
         }
       ],
-      "image": "assets/robos/cronos.jpg",
-      "gallery": [
-        "assets/robos/cronos.jpg",
-        "assets/robos/gallery/asterion_arena.jpg"
-      ],
+      "image": null,
+      "gallery": [],
       "sources": [
         {
           "label": "Tabela Oficial de Premiações (Google Drive)",
@@ -1321,11 +1287,9 @@
           "value": "🥈 Muzamboy (Hobbyweight) · 🥈 RagnarHockey (Mini) · 🥉 RagnarHockey (Pro)"
         }
       ],
-      "image": "assets/robos/gallery/muzamboy_arena.jpg",
+      "image": "assets/robos/bellatrix.jpg",
       "gallery": [
-        "assets/robos/gallery/muzamboy_arena.jpg",
-        "assets/robos/hockey_pro.jpg",
-        "assets/hero_rcx_bg.jpg"
+        "assets/robos/bellatrix.jpg"
       ],
       "sources": [
         {
@@ -1340,7 +1304,8 @@
           "label": "LinkedIn · RCX 2023 CPBR15",
           "url": "https://www.linkedin.com/feed/update/urn:li:activity:7099057238111117312/"
         }
-      ]
+      ],
+      "imagePosition": "50% 50%"
     },
     {
       "id": "evento-sri-cefetmg-2023",
@@ -1367,10 +1332,8 @@
           "value": "NEAC — CEFET-MG (Articulação SRI)"
         }
       ],
-      "image": "assets/hero_divisoes_bg.jpg",
-      "gallery": [
-        "assets/hero_divisoes_bg.jpg"
-      ],
+      "image": null,
+      "gallery": [],
       "sources": [
         {
           "label": "LinkedIn · Eventos SRI CEFET-MG",
@@ -1412,7 +1375,8 @@
           "label": "LinkedIn · Visita Técnica Treffer",
           "url": "https://www.linkedin.com/feed/update/urn:li:activity:7069986385566343168/"
         }
-      ]
+      ],
+      "imagePosition": "50% 50%"
     },
     {
       "id": "evento-ps-2023",
@@ -1435,10 +1399,8 @@
           "value": "Destaque Oficial P.S. 23 (@trincabotz)"
         }
       ],
-      "image": "assets/hero_bg.jpg",
-      "gallery": [
-        "assets/hero_bg.jpg"
-      ],
+      "image": null,
+      "gallery": [],
       "sources": [
         {
           "label": "Instagram · @trincabotz",
@@ -1471,11 +1433,8 @@
           "value": "Alunos de escolas públicas (6º ao 9º ano) · Exposição e torneio de Sumô LEGO"
         }
       ],
-      "image": "assets/robos/legoberto.jpg",
-      "gallery": [
-        "assets/robos/legoberto.jpg",
-        "assets/robos/zippi.jpg"
-      ],
+      "image": null,
+      "gallery": [],
       "sources": [
         {
           "label": "LinkedIn · Scratch Day AVEC 2023",
@@ -1514,10 +1473,7 @@
       ],
       "image": "assets/eventos/rsm_2023_li.jpg",
       "gallery": [
-        "assets/eventos/rsm_2023_li.jpg",
-        "assets/robos/gallery/hariyama_rsm.jpg",
-        "assets/robos/artemis.jpg",
-        "assets/robos/stonks.jpg"
+        "assets/eventos/rsm_2023_li.jpg"
       ],
       "sources": [
         {
@@ -1532,7 +1488,8 @@
           "label": "LinkedIn · RSM Challenge 2023",
           "url": "https://www.linkedin.com/feed/update/urn:li:activity:7062844047572312064/"
         }
-      ]
+      ],
+      "imagePosition": "50% 50%"
     },
     {
       "id": "robogames-2023",
@@ -1559,11 +1516,8 @@
           "value": "Competição Internacional"
         }
       ],
-      "image": "assets/robos/gallery/asterion_arena.jpg",
-      "gallery": [
-        "assets/robos/gallery/asterion_arena.jpg",
-        "assets/robos/gallery/asterion_close.jpg"
-      ],
+      "image": null,
+      "gallery": [],
       "sources": [
         {
           "label": "Tapout · Trincabotz CEFET-MG",
@@ -1592,10 +1546,8 @@
           "value": "Instituto Social Sotreq (iSSO) / Sotreq S/A"
         }
       ],
-      "image": "assets/robos/gallery/caragor_team.jpg",
-      "gallery": [
-        "assets/robos/gallery/caragor_team.jpg"
-      ],
+      "image": null,
+      "gallery": [],
       "sources": [
         {
           "label": "LinkedIn · Visita ao iSSO / Sotreq",
@@ -1634,9 +1586,7 @@
       ],
       "image": "assets/robos/hariyama.jpg",
       "gallery": [
-        "assets/robos/hariyama.jpg",
-        "assets/robos/nemesis.jpg",
-        "assets/robos/gallery/mercurio_arena.jpg"
+        "assets/robos/hariyama.jpg"
       ],
       "sources": [
         {
@@ -1651,7 +1601,8 @@
           "label": "LinkedIn · IRONCup 2023",
           "url": "https://www.linkedin.com/feed/update/urn:li:activity:7037476107498995712/"
         }
-      ]
+      ],
+      "imagePosition": "50% 50%"
     },
     {
       "id": "evento-confraternizacao-2022",
@@ -1687,7 +1638,8 @@
           "label": "LinkedIn · Confraternização 2022",
           "url": "https://www.linkedin.com/feed/update/urn:li:activity:7012815131487158273/"
         }
-      ]
+      ],
+      "imagePosition": "50% 50%"
     },
     {
       "id": "acao-centro-pop-miguilim-2022",
@@ -1714,10 +1666,8 @@
           "value": "Demonstração socioeducativa e interação direta com robôs"
         }
       ],
-      "image": "assets/eventos/centro_pop_miguilim.jpg",
-      "gallery": [
-        "assets/eventos/centro_pop_miguilim.jpg"
-      ],
+      "image": null,
+      "gallery": [],
       "sources": [
         {
           "label": "LinkedIn · Centro Pop Miguilim (29 anos)",
@@ -1754,13 +1704,8 @@
           "value": "🥈 Stonks (Fairyweight) · 🥈 Muzamboy (Hobbyweight)"
         }
       ],
-      "image": "assets/hero_rcx_bg.jpg",
-      "gallery": [
-        "assets/hero_rcx_bg.jpg",
-        "assets/robos/asterion.jpg",
-        "assets/robos/nemesis.jpg",
-        "assets/robos/muzamboy.jpg"
-      ],
+      "image": null,
+      "gallery": [],
       "sources": [
         {
           "label": "Tapout · Trincabotz CEFET-MG",
@@ -1801,10 +1746,8 @@
           "value": "Estudantes do 6º ao 9º ano de escolas públicas"
         }
       ],
-      "image": "assets/acoes/oficina_madre_gertrudes.jpg",
-      "gallery": [
-        "assets/acoes/oficina_madre_gertrudes.jpg"
-      ],
+      "image": null,
+      "gallery": [],
       "sources": [
         {
           "label": "LinkedIn · Aniversário AVEC 2022",
@@ -1843,10 +1786,7 @@
       ],
       "image": "assets/eventos/ironcup_2022_chegada.jpg",
       "gallery": [
-        "assets/eventos/ironcup_2022_chegada.jpg",
-        "assets/robos/gallery/drumsday_combat.jpg",
-        "assets/robos/gallery/frankie_match.jpg",
-        "assets/robos/sirius.jpg"
+        "assets/eventos/ironcup_2022_chegada.jpg"
       ],
       "sources": [
         {
@@ -1861,7 +1801,8 @@
           "label": "LinkedIn · Resultados IRONCup 2022",
           "url": "https://www.linkedin.com/feed/update/urn:li:activity:6988541210516729857/"
         }
-      ]
+      ],
+      "imagePosition": "50% 50%"
     },
     {
       "id": "hackathon-mining-hub-2022",
@@ -1897,7 +1838,8 @@
           "label": "LinkedIn · Hackathon Mining Hub",
           "url": "https://www.linkedin.com/feed/update/urn:li:activity:6980918760983408640/"
         }
-      ]
+      ],
+      "imagePosition": "50% 50%"
     },
     {
       "id": "evento-visita-rubberflex-2022",
@@ -1920,10 +1862,8 @@
           "value": "Rubberflex"
         }
       ],
-      "image": "assets/robos/gallery/tomahawk_blade.jpg",
-      "gallery": [
-        "assets/robos/gallery/tomahawk_blade.jpg"
-      ],
+      "image": null,
+      "gallery": [],
       "sources": [
         {
           "label": "LinkedIn · Parceria & Visita Rubberflex",
@@ -1952,10 +1892,8 @@
           "value": "São Paulo, SP (UCCONX)"
         }
       ],
-      "image": "assets/robos/gallery/cerbero_urc.jpg",
-      "gallery": [
-        "assets/robos/gallery/cerbero_urc.jpg"
-      ],
+      "image": null,
+      "gallery": [],
       "sources": [
         {
           "label": "Instagram · Destaque StreetBots 22",
@@ -1988,10 +1926,8 @@
           "value": "🥈 2º Lugar Hockey Mini (3,4 kg) — RagnarHockey"
         }
       ],
-      "image": "assets/robos/hockey_pro.jpg",
-      "gallery": [
-        "assets/robos/hockey_pro.jpg"
-      ],
+      "image": null,
+      "gallery": [],
       "sources": [
         {
           "label": "Tapout · Trincabotz CEFET-MG",
@@ -2028,9 +1964,8 @@
           "value": "🥇 Stonks (Fairyweight 150 g) · 🥉 Hariyama AUTO (Sumô 3 kg Auto)"
         }
       ],
-      "image": "assets/robos/stonks.jpg",
+      "image": "assets/robos/gallery/hariyama_rsm.jpg",
       "gallery": [
-        "assets/robos/stonks.jpg",
         "assets/robos/gallery/hariyama_rsm.jpg"
       ],
       "sources": [
@@ -2042,7 +1977,8 @@
           "label": "RoboCore Event Manager (#13)",
           "url": "https://events.robocore.net/teams/13/results"
         }
-      ]
+      ],
+      "imagePosition": "50% 50%"
     }
   ]
 }
