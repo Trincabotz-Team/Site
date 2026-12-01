@@ -87,7 +87,7 @@ for r in robots:
               </div>'''
 
     card = f'''          <!-- CARD: {r['name']} -->
-          <div data-group="{r['group']}" data-retired="{'true' if is_retired else 'false'}" data-search="{search_keywords}" role="button" tabindex="0" onclick="openRobotModal('{r['id']}')" onkeydown="if(event.key==='Enter'||event.key===' '){{event.preventDefault();openRobotModal('{r['id']}');}}" class="project-card agency-card group rounded-xl bg-surface/90 border border-surface-border hover:border-primary/50 transition-all duration-300 overflow-hidden cursor-pointer flex flex-col justify-between hover:-translate-y-0.5 active:scale-[0.98] relative focus:outline-none focus-visible:ring-2 focus-visible:ring-primary{' project-card-retired' if is_retired else ''}">
+          <div data-group="{r['group']}" data-retired="{'true' if is_retired else 'false'}" data-search="{search_keywords}" role="button" tabindex="0" onclick="openRobotModal('{r['id']}')" onkeydown="if(event.key==='Enter'||event.key===' '){{event.preventDefault();openRobotModal('{r['id']}');}}" class="project-card agency-card group rounded-xl bg-surface/90 border border-surface-border hover:border-primary/50 transition-all duration-300 overflow-hidden cursor-pointer flex flex-col justify-between hover:-translate-y-0.5 active:scale-[0.98] relative focus:outline-none focus-visible:ring-2 focus-visible:ring-primary{' project-card-retired' if is_retired else ''}{' featured-trace-card' if r['id'] in ('cronos', 'asterion', 'caragor') else ''}" style="--division-trace-color: #EC3136;">
             <div class="relative h-52 w-full overflow-hidden bg-surface-raised agency-img-frame">
               {r_media_html}
               <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/20 to-transparent"></div>
@@ -1756,10 +1756,12 @@ html_content = f'''<!--
       stroke-dashoffset: 100;
       opacity: 0;
     }}
-    .division-card:hover .division-border-trace {{
+    .division-card:hover .division-border-trace,
+    .featured-trace-card:hover .division-border-trace {{
       opacity: 0;
     }}
-    .division-card.is-tracing .division-border-trace rect {{
+    .division-card.is-tracing .division-border-trace rect,
+    .featured-trace-card.is-tracing .division-border-trace rect {{
       animation: division-trace-cw 1.6s cubic-bezier(0.4, 0, 0.2, 1) forwards;
     }}
     @keyframes division-trace-cw {{
@@ -9698,7 +9700,7 @@ html_content = f'''<!--
     // DIVISION CARDS BORDER WAVE (MECANICA -> ELETRONICA -> GESTAO)
     // ==========================================
     (function initDivisionBorderWave() {{
-      const cards = Array.from(document.querySelectorAll('.division-card'));
+      const cards = Array.from(document.querySelectorAll('.division-card, .featured-trace-card'));
       if (!cards.length) return;
 
       const svgNS = 'http://www.w3.org/2000/svg';
@@ -9724,7 +9726,9 @@ html_content = f'''<!--
       window.triggerDivisionBorderWave = function triggerDivisionBorderWave() {{
         if (window.isReducedMotionActive()) return;
         const hero = document.getElementById('hero');
-        if (!hero || !hero.classList.contains('is-active')) return;
+        const projetos = document.getElementById('projetos');
+        const active = (hero && hero.classList.contains('is-active')) || (projetos && projetos.classList.contains('is-active'));
+        if (!active) return;
 
         cards.forEach((card, idx) => {{
           setTimeout(() => {{
