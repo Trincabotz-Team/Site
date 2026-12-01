@@ -3508,52 +3508,6 @@ html_content = f'''<!--
           </div>
         </div>
 
-        <!-- BASE BENTO: COMO FUNCIONAM AS COMPETIÇÕES (3 PILARES ENXUTOS) -->
-        <div class="grid grid-cols-1 md:grid-cols-3" style="gap: 1.25rem;">
-          <div class="agency-card p-6 rounded-2xl bg-surface/90 border border-surface-border flex flex-col justify-between">
-            <div>
-              <div class="flex items-center justify-between mb-3">
-                <span class="text-[10px] font-mono font-bold uppercase tracking-widest text-primary">01 · Combate</span>
-                <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-surface-raised text-titanium-400 border border-surface-border">3 min</span>
-              </div>
-              <h3 class="font-display font-bold text-lg text-white mb-2">Estilo MMA / UFC</h3>
-              <p class="text-xs sm:text-sm text-titanium-300 leading-relaxed">
-                Arena blindada de policarbonato. Spinners, tambores e flippers disputam por nocaute (K.O.) ou decisão dos juízes em dano, agressividade e controle.
-              </p>
-            </div>
-          </div>
-
-          <div class="agency-card p-6 rounded-2xl bg-surface/90 border border-surface-border flex flex-col justify-between">
-            <div>
-              <div class="flex items-center justify-between mb-3">
-                <span class="text-[10px] font-mono font-bold uppercase tracking-widest text-sky-400">02 · Autônomos</span>
-                <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-surface-raised text-titanium-400 border border-surface-border">Zero R/C</span>
-              </div>
-              <h3 class="font-display font-bold text-lg text-white mb-2">Sumô &amp; Seguidor</h3>
-              <p class="text-xs sm:text-sm text-titanium-300 leading-relaxed">
-                Sensores infravermelhos, ultrassônicos e algoritmos embarcados decidem em milissegundos para vencer no dohyō ou bater recordes de pista.
-              </p>
-            </div>
-          </div>
-
-          <div class="agency-card p-6 rounded-2xl bg-surface/90 border border-surface-border flex flex-col justify-between">
-            <div>
-              <div class="flex items-center justify-between mb-3">
-                <span class="text-[10px] font-mono font-bold uppercase tracking-widest text-emerald-400">03 · Engenharia</span>
-                <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-surface-raised text-titanium-400 border border-surface-border">NEAC</span>
-              </div>
-              <h3 class="font-display font-bold text-lg text-white mb-2">Hardware Proprietário</h3>
-              <p class="text-xs sm:text-sm text-titanium-300 leading-relaxed">
-                Projeto integral no NEAC/UFCI-MG: usinagem CNC em Hardox, alumínio aeronáutico, titânio e polímeros, além de PCBs de potência próprias.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <p class="mt-4 text-[11px] font-mono text-titanium-400 text-center">
-          Regulamentos oficiais RoboCore Experience (RCX) e torneios internacionais · Histórico oficial da equipe.
-        </p>
-
       </div>
     </div>
 
