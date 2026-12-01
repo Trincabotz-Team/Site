@@ -71,3 +71,52 @@ collections:
                 fields:
                   - { label: "Rótulo", name: "label", widget: "string" }
                   - { label: "URL", name: "url", widget: "string" }
+
+  - name: "eventos_acoes"
+    label: "Competições, Ações Sociais & Eventos"
+    files:
+      - name: "events_data"
+        label: "Catálogo de Competições, Ações Sociais e Eventos (events_data.json)"
+        file: "src/data/events_data.json"
+        fields:
+          - name: "events"
+            label: "Registros"
+            widget: "list"
+            summary: "{{fields.year}} · {{fields.title}} ({{fields.group}})"
+            fields:
+              - { label: "ID (slug)", name: "id", widget: "string" }
+              - { label: "Título", name: "title", widget: "string" }
+              - { label: "Subcategoria / Selo", name: "category", widget: "string" }
+              - label: "Categoria Principal"
+                name: "group"
+                widget: "select"
+                options:
+                  - { label: "Competições", value: "competicoes" }
+                  - { label: "Ações Sociais", value: "acoes-sociais" }
+                  - { label: "Eventos (Visitas, Mostras, Palestras, etc.)", value: "eventos" }
+              - { label: "Ano", name: "year", widget: "number", value_type: "int" }
+              - { label: "Data ISO (ordenação, ex: 2026-10-09)", name: "date", widget: "string" }
+              - { label: "Rótulo de Data (ex: Out 2026)", name: "dateLabel", widget: "string" }
+              - { label: "Local / Sede", name: "location", widget: "string" }
+              - { label: "Destaque do Card", name: "cardHighlight", widget: "string", required: false }
+              - { label: "Descrição", name: "description", widget: "text" }
+              - { label: "Imagem de Capa", name: "image", widget: "image" }
+              - name: "gallery"
+                label: "Galeria de Fotos"
+                widget: "list"
+                required: false
+                field: { label: "Foto", name: "photo", widget: "image" }
+              - name: "details"
+                label: "Informações & Resultados Oficiais"
+                widget: "list"
+                required: false
+                fields:
+                  - { label: "Rótulo", name: "label", widget: "string" }
+                  - { label: "Valor", name: "value", widget: "string" }
+              - name: "sources"
+                label: "Fontes Oficiais"
+                widget: "list"
+                required: false
+                fields:
+                  - { label: "Rótulo", name: "label", widget: "string" }
+                  - { label: "URL", name: "url", widget: "string" }

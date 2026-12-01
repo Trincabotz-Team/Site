@@ -1,0 +1,1443 @@
+{
+  "events": [
+    {
+      "id": "rcx-2026",
+      "title": "RCX 2026 — Mauá",
+      "category": "Competição Nacional · RoboCore",
+      "group": "competicoes",
+      "year": 2026,
+      "date": "2026-10-09",
+      "dateLabel": "Out 2026",
+      "location": "Instituto Mauá de Tecnologia · Mauá, SP",
+      "cardHighlight": "🥉 Bronze · Astérion",
+      "description": "Participação oficial na RoboCore Experience 2026 no Instituto Mauá de Tecnologia, com conquista do 3º lugar (Bronze) na categoria Lightweight (27,2 kg) pelo Astérion e evolução dos projetos autônomos de Micromouse e Seguidor de Linha.",
+      "details": [
+        {
+          "label": "Edição & Data",
+          "value": "09 a 12 de outubro de 2026"
+        },
+        {
+          "label": "Sede",
+          "value": "Instituto Mauá de Tecnologia (Mauá, SP)"
+        },
+        {
+          "label": "Pódio Oficial",
+          "value": "🥉 3º Lugar Lightweight (27,2 kg) — Astérion"
+        },
+        {
+          "label": "Destaques",
+          "value": "Combates Lightweight/Antweight e evolução em Micromouse & Seguidor de Linha"
+        }
+      ],
+      "image": "assets/eventos/rcx_2026.jpg",
+      "gallery": [
+        "assets/eventos/rcx_2026.jpg",
+        "assets/eventos/rcx_2026_2.jpg",
+        "assets/eventos/rcx_2026_3.jpg"
+      ],
+      "sources": [
+        {
+          "label": "Instagram · RCX 2026 (Dia 1)",
+          "url": "https://www.instagram.com/trincabotz/p/DeUXZLxkWkx/"
+        },
+        {
+          "label": "Instagram · Balanço RCX 2026",
+          "url": "https://www.instagram.com/trincabotz/reel/DerdC1QxhKx/"
+        },
+        {
+          "label": "Tapout · Trincabotz CEFET-MG",
+          "url": "https://app.tapout.gg/teams/Trincabotz%20CEFET-MG"
+        }
+      ]
+    },
+    {
+      "id": "copa-redelease-2026",
+      "title": "Copa Redelease 2026",
+      "category": "Competição Nacional",
+      "group": "competicoes",
+      "year": 2026,
+      "date": "2026-08-15",
+      "dateLabel": "Ago 2026",
+      "location": "Circuito Nacional · Brasil",
+      "cardHighlight": "Temporada 2026",
+      "description": "Participação oficial do Trincabotz na Copa Redelease 2026, etapa integrante do calendário nacional registrado no Tapout e na RoboCore.",
+      "details": [
+        {
+          "label": "Data de Referência",
+          "value": "15 de agosto de 2026"
+        },
+        {
+          "label": "Circuito",
+          "value": "Tapout.gg / RoboCore"
+        }
+      ],
+      "image": "assets/competicoes/rcx_arena_2.jpg",
+      "gallery": [
+        "assets/competicoes/rcx_arena_2.jpg"
+      ],
+      "sources": [
+        {
+          "label": "Tapout · Trincabotz CEFET-MG",
+          "url": "https://app.tapout.gg/teams/Trincabotz%20CEFET-MG"
+        },
+        {
+          "label": "RoboCore Event Manager (#13)",
+          "url": "https://events.robocore.net/teams/13/results"
+        }
+      ]
+    },
+    {
+      "id": "acao-crj-2026",
+      "title": "Ação Social no Centro de Referência das Juventudes (CRJ)",
+      "category": "Ação Social · Educação & Tecnologia",
+      "group": "acoes-sociais",
+      "year": 2026,
+      "date": "2026-05-21",
+      "dateLabel": "Mai 2026",
+      "location": "CRJ · Belo Horizonte, MG",
+      "cardHighlight": "Juventudes · BH",
+      "description": "Visita e ação educativa no Centro de Referência das Juventudes (CRJ BH), onde membros da equipe apresentaram os projetos do Trincabotz e compartilharam sua trajetória na robótica e na engenharia com jovens da capital mineira.",
+      "details": [
+        {
+          "label": "Data",
+          "value": "21 de maio de 2026"
+        },
+        {
+          "label": "Local",
+          "value": "Centro de Referência das Juventudes (@crj.bh), Belo Horizonte, MG"
+        },
+        {
+          "label": "Atividades",
+          "value": "Apresentação da equipe, exposição de robôs e conversa sobre tecnologia"
+        }
+      ],
+      "image": "assets/eventos/crj_2026.jpg",
+      "gallery": [
+        "assets/eventos/crj_2026.jpg"
+      ],
+      "sources": [
+        {
+          "label": "Instagram · @trincabotz no CRJ",
+          "url": "https://www.instagram.com/trincabotz/p/DYsxizIkQSc/"
+        }
+      ]
+    },
+    {
+      "id": "evento-workshop-feira-ps-2026",
+      "title": "Workshop & Feira de Robôs — Processo Seletivo 2026",
+      "category": "Evento · Workshop & Feira",
+      "group": "eventos",
+      "year": 2026,
+      "date": "2026-03-10",
+      "dateLabel": "Mar 2026",
+      "location": "CEFET-MG · Prédio 20, Belo Horizonte",
+      "cardHighlight": "Auditório & Hall",
+      "description": "Workshop institucional no auditório do 2º andar do Prédio 20 seguido de feira aberta de robôs no hall e dinâmica prática para apresentação das áreas de Mecânica, Eletrônica, Computação e Gestão aos novos candidatos.",
+      "details": [
+        {
+          "label": "Local",
+          "value": "CEFET-MG — Auditório (2º andar) e Hall do Prédio 20"
+        },
+        {
+          "label": "Programação",
+          "value": "Apresentação institucional, feira de robôs e dinâmica prática de engenharia"
+        },
+        {
+          "label": "Referência",
+          "value": "1ª Reunião de Conselho de 2026 (10/03/2026)"
+        }
+      ],
+      "image": "assets/hero_divisoes_bg.jpg",
+      "gallery": [
+        "assets/hero_divisoes_bg.jpg",
+        "assets/robos/gallery/asterion_pit_team.jpg"
+      ],
+      "sources": [
+        {
+          "label": "GitBook Oficial · Trincabotz CEFET-MG",
+          "url": "https://www.instagram.com/trincabotz/"
+        }
+      ]
+    },
+    {
+      "id": "ironcup-2026",
+      "title": "IRONCup 2026",
+      "category": "Competição Nacional · Inatel",
+      "group": "competicoes",
+      "year": 2026,
+      "date": "2026-03-06",
+      "dateLabel": "Mar 2026",
+      "location": "Inatel · Santa Rita do Sapucaí, MG",
+      "cardHighlight": "Circuito Nacional",
+      "description": "Participação do Trincabotz na edição 2026 da IRONCup, realizada no Inatel em Santa Rita do Sapucaí (MG), reunindo equipes de todo o país em combate, sumô e autônomos.",
+      "details": [
+        {
+          "label": "Data de Referência",
+          "value": "06 de março de 2026"
+        },
+        {
+          "label": "Sede",
+          "value": "Inatel — Santa Rita do Sapucaí, MG"
+        }
+      ],
+      "image": "assets/robos/gallery/ironcup_insta_1.jpg",
+      "gallery": [
+        "assets/robos/gallery/ironcup_insta_1.jpg"
+      ],
+      "sources": [
+        {
+          "label": "Tapout · Trincabotz CEFET-MG",
+          "url": "https://app.tapout.gg/teams/Trincabotz%20CEFET-MG"
+        },
+        {
+          "label": "RoboCore Event Manager (#13)",
+          "url": "https://events.robocore.net/teams/13/results"
+        }
+      ]
+    },
+    {
+      "id": "esquenta-rsm-2026",
+      "title": "Esquenta RSM 2026",
+      "category": "Competição Nacional · RSM",
+      "group": "competicoes",
+      "year": 2026,
+      "date": "2026-01-17",
+      "dateLabel": "Jan 2026",
+      "location": "Mogi das Cruzes, SP",
+      "cardHighlight": "Abertura 2026",
+      "description": "Etapa de abertura da temporada competitiva de 2026 promovida no circuito RSM, usada pela equipe para testes em arena e validação dos robôs para o calendário anual.",
+      "details": [
+        {
+          "label": "Data de Referência",
+          "value": "17 de janeiro de 2026"
+        },
+        {
+          "label": "Circuito",
+          "value": "RSM Robótica · Tapout.gg"
+        }
+      ],
+      "image": "assets/robos/gallery/excalihub_arena_2.jpg",
+      "gallery": [
+        "assets/robos/gallery/excalihub_arena_2.jpg"
+      ],
+      "sources": [
+        {
+          "label": "Tapout · Trincabotz CEFET-MG",
+          "url": "https://app.tapout.gg/teams/Trincabotz%20CEFET-MG"
+        }
+      ]
+    },
+    {
+      "id": "acao-avec-beneficente-2025",
+      "title": "Visita Beneficente em Parceria com a AVEC MG",
+      "category": "Ação Social · Beneficente",
+      "group": "acoes-sociais",
+      "year": 2025,
+      "date": "2025-11-13",
+      "dateLabel": "Nov 2025",
+      "location": "AVEC MG · Belo Horizonte, MG",
+      "cardHighlight": "Parceria AVEC MG",
+      "description": "Visita beneficente em parceria com a AVEC MG, levando a robótica para a comunidade com exposição de protótipos, demonstrações de batalhas de robôs e diálogo sobre ciência, tecnologia e inovação.",
+      "details": [
+        {
+          "label": "Data de Publicação",
+          "value": "13 de novembro de 2025"
+        },
+        {
+          "label": "Parceiro",
+          "value": "AVEC MG"
+        },
+        {
+          "label": "Atividades",
+          "value": "Apresentação de robôs, demonstrações de combates e divulgação tecnológica"
+        }
+      ],
+      "image": "assets/eventos/avec_2025.jpg",
+      "gallery": [
+        "assets/eventos/avec_2025.jpg"
+      ],
+      "sources": [
+        {
+          "label": "Instagram · Visita Beneficente AVEC MG",
+          "url": "https://www.instagram.com/trincabotz/p/DRAslXIEWMc/"
+        }
+      ]
+    },
+    {
+      "id": "acao-avec-aniversario-2025",
+      "title": "Apresentação na Festa de Aniversário da AVEC MG",
+      "category": "Ação Social · Comunidade",
+      "group": "acoes-sociais",
+      "year": 2025,
+      "date": "2025-10-30",
+      "dateLabel": "Out 2025",
+      "location": "AVEC MG · Belo Horizonte, MG",
+      "cardHighlight": "Demonstração ao Vivo",
+      "description": "Participação especial na celebração de aniversário da AVEC MG com demonstrações ao vivo de batalhas de robôs, espaço de perguntas com o público e relatos de bastidores das competições nacionais.",
+      "details": [
+        {
+          "label": "Data",
+          "value": "30 de outubro de 2025"
+        },
+        {
+          "label": "Parceiro",
+          "value": "AVEC MG (@avec_mg)"
+        },
+        {
+          "label": "Formato",
+          "value": "Demonstrações interativas e bate-papo com a comunidade"
+        }
+      ],
+      "image": "assets/eventos/avec_aniversario_2025.jpg",
+      "gallery": [
+        "assets/eventos/avec_aniversario_2025.jpg",
+        "assets/eventos/avec_2025.jpg"
+      ],
+      "sources": [
+        {
+          "label": "Instagram · Reel AVEC MG & Trincabotz",
+          "url": "https://www.instagram.com/avec_mg/reel/DQcGEQhjleb/"
+        }
+      ]
+    },
+    {
+      "id": "rcbr-2025",
+      "title": "RoboChallenge Brasil 2025",
+      "category": "Competição Nacional · Mauá",
+      "group": "competicoes",
+      "year": 2025,
+      "date": "2025-10-03",
+      "dateLabel": "Out 2025",
+      "location": "Instituto Mauá de Tecnologia · Mauá, SP",
+      "cardHighlight": "🥉 Bronze · Mycro",
+      "description": "Participação oficial no RoboChallenge Brasil 2025 no Instituto Mauá de Tecnologia, com destaque para a medalha de bronze do Mycro na categoria Micromouse Classic (49,858 s, 100% de passagens completas) e confrontos nas arenas de combate.",
+      "details": [
+        {
+          "label": "Data",
+          "value": "03 a 05 de outubro de 2025"
+        },
+        {
+          "label": "Sede",
+          "value": "Instituto Mauá de Tecnologia (Mauá, SP)"
+        },
+        {
+          "label": "Pódio Oficial",
+          "value": "🥉 3º Lugar Micromouse Classic — Mycro (49,858 s)"
+        },
+        {
+          "label": "Outras Marcas",
+          "value": "Asterin 7º lugar no Antweight · Combates em múltiplas categorias"
+        }
+      ],
+      "image": "assets/eventos/rcbr_2025.jpg",
+      "gallery": [
+        "assets/eventos/rcbr_2025.jpg",
+        "assets/eventos/rcbr_2025_2.jpg",
+        "assets/eventos/rcbr_2025_3.jpg",
+        "assets/robos/gallery/micromouse_maze.jpg"
+      ],
+      "sources": [
+        {
+          "label": "Instagram · Encerramento RCBR 2025",
+          "url": "https://www.instagram.com/trincabotz/p/DPpYRWYEfjg/"
+        },
+        {
+          "label": "Instagram · Abertura RCBR 2025",
+          "url": "https://www.instagram.com/trincabotz/p/DPXSzxskXU7/"
+        },
+        {
+          "label": "Tapout · Trincabotz CEFET-MG",
+          "url": "https://app.tapout.gg/teams/Trincabotz%20CEFET-MG"
+        }
+      ]
+    },
+    {
+      "id": "brasilia-ti-2025",
+      "title": "Brasília + T.I. 2025 (SINFOR-DF)",
+      "category": "Competição Nacional · Combate",
+      "group": "competicoes",
+      "year": 2025,
+      "date": "2025-08-19",
+      "dateLabel": "Ago 2025",
+      "location": "Brasília, DF",
+      "cardHighlight": "F-18 · Orthus · NB",
+      "description": "Participação da equipe nas arenas de combate do evento Brasília + T.I. 2025 (SINFOR-DF), com inspeção aprovada para F-18 (Featherweight), Orthus (Hobbyweight) e NB (Beetleweight) enfrentando equipes tradicionais como RioBotz, Uai!rrior, Troia e Dragonbotz.",
+      "details": [
+        {
+          "label": "Data",
+          "value": "19 a 21 de agosto de 2025"
+        },
+        {
+          "label": "Sede",
+          "value": "Brasília, DF (SINFOR-DF)"
+        },
+        {
+          "label": "Robôs em Arena",
+          "value": "F-18 (Featherweight), Orthus (Hobbyweight) e NB (Beetleweight)"
+        }
+      ],
+      "image": "assets/eventos/brasilia_ti_2025.jpg",
+      "gallery": [
+        "assets/eventos/brasilia_ti_2025.jpg",
+        "assets/eventos/brasilia_ti_2025_2.jpg",
+        "assets/eventos/brasilia_ti_2025_3.jpg"
+      ],
+      "sources": [
+        {
+          "label": "Instagram · Balanço Brasília + T.I.",
+          "url": "https://www.instagram.com/trincabotz/p/DOMeChyEZAW/"
+        },
+        {
+          "label": "Instagram · Inspeção Brasília + T.I.",
+          "url": "https://www.instagram.com/trincabotz/p/DNlECVBxwJJ/"
+        }
+      ]
+    },
+    {
+      "id": "evento-parceiros-industriais-2025",
+      "title": "Visitas & Integração com Patrocinadores Industriais",
+      "category": "Evento · Patrocinadores",
+      "group": "eventos",
+      "year": 2025,
+      "date": "2025-08-18",
+      "dateLabel": "Jul–Nov 2025",
+      "location": "Belo Horizonte e Região, MG",
+      "cardHighlight": "Açocon · Minasval · Líder",
+      "description": "Ações de integração técnica, recebimento de insumos e reconhecimento público aos parceiros industriais que viabilizam a manufatura dos robôs da temporada: Açocon Indústria e Comércio (aço e corte), Minasval Engenharia (usinagem) e Líder Parafusos (elementos de fixação).",
+      "details": [
+        {
+          "label": "Período",
+          "value": "Julho a novembro de 2025"
+        },
+        {
+          "label": "Parceiros Destacados",
+          "value": "Açocon Indústria e Comércio, Minasval Engenharia e Líder Parafusos"
+        },
+        {
+          "label": "Escopo",
+          "value": "Fornecimento de aço, usinagem CNC, fixadores e suporte técnico"
+        }
+      ],
+      "image": "assets/eventos/minasval_2025.jpg",
+      "gallery": [
+        "assets/eventos/minasval_2025.jpg",
+        "assets/eventos/acocon_2025.jpg",
+        "assets/eventos/lider_parafusos_2025.jpg"
+      ],
+      "sources": [
+        {
+          "label": "Instagram · Minasval Engenharia",
+          "url": "https://www.instagram.com/trincabotz/p/DNf7Z4Lxiss/"
+        },
+        {
+          "label": "Instagram · Açocon Indústria e Comércio",
+          "url": "https://www.instagram.com/trincabotz/p/DMDgORKRYf1/"
+        },
+        {
+          "label": "Instagram · Líder Parafusos",
+          "url": "https://www.instagram.com/trincabotz/p/DRFZy23kXb5/"
+        }
+      ]
+    },
+    {
+      "id": "acao-colegio-dimensao-2025",
+      "title": "Visita Escolar ao Colégio Dimensão",
+      "category": "Ação Social · Escola",
+      "group": "acoes-sociais",
+      "year": 2025,
+      "date": "2025-07-17",
+      "dateLabel": "Jul 2025",
+      "location": "Colégio Dimensão · MG",
+      "cardHighlight": "Palestra & Exposição",
+      "description": "Visita educacional ao Colégio Dimensão para apresentar o trabalho da equipe Trincabotz, compartilhar a vivência acadêmica no CEFET-MG e incentivar estudantes do ensino básico a ingressarem na área de tecnologia e robótica.",
+      "details": [
+        {
+          "label": "Data",
+          "value": "17 de julho de 2025"
+        },
+        {
+          "label": "Instituição",
+          "value": "Colégio Dimensão"
+        },
+        {
+          "label": "Atividades",
+          "value": "Apresentação institucional, demonstração de robôs e orientação vocacional"
+        }
+      ],
+      "image": "assets/eventos/colegio_dimensao_2025.jpg",
+      "gallery": [
+        "assets/eventos/colegio_dimensao_2025.jpg"
+      ],
+      "sources": [
+        {
+          "label": "Instagram · Visita ao Colégio Dimensão",
+          "url": "https://www.instagram.com/trincabotz/p/DMtoxZ6RSQP/"
+        }
+      ]
+    },
+    {
+      "id": "rcx-cpbr17-2025",
+      "title": "RCX 2025 — CPBR17 (Brasília)",
+      "category": "Competição Nacional · RoboCore",
+      "group": "competicoes",
+      "year": 2025,
+      "date": "2025-06-19",
+      "dateLabel": "Jun 2025",
+      "location": "Estádio Mané Garrincha · Brasília, DF",
+      "cardHighlight": "4 Pódios · 1O 2P 1B",
+      "description": "Campanha histórica na RoboCore Experience 2025 (Campus Party Brasil 17) no Estádio Nacional Mané Garrincha, com dobradinha mineira na final da Lightweight (Cáragor Ouro e Astérion Prata), Prata do F-18 no Featherweight e Bronze do Raiden AUTO no Sumô 3 kg.",
+      "details": [
+        {
+          "label": "Data",
+          "value": "19 a 21 de junho de 2025"
+        },
+        {
+          "label": "Sede",
+          "value": "Estádio Nacional Mané Garrincha — Brasília, DF"
+        },
+        {
+          "label": "Ouro (1)",
+          "value": "🥇 1º Lugar Lightweight (27,2 kg) — Cáragor"
+        },
+        {
+          "label": "Pratas & Bronze (3)",
+          "value": "🥈 Astérion (Lightweight) · 🥈 F-18 (Featherweight) · 🥉 Raiden AUTO (Sumô 3 kg)"
+        }
+      ],
+      "image": "assets/eventos/rcx_2025.jpg",
+      "gallery": [
+        "assets/eventos/rcx_2025.jpg",
+        "assets/eventos/rcx_2025_2.jpg",
+        "assets/eventos/rcx_2025_3.jpg",
+        "assets/robos/gallery/caragor_team.jpg"
+      ],
+      "sources": [
+        {
+          "label": "Instagram · Pódios RCX 2025",
+          "url": "https://www.instagram.com/trincabotz/p/DLve15sxziX/"
+        },
+        {
+          "label": "Instagram · RCX 2025 (Dia 1)",
+          "url": "https://www.instagram.com/trincabotz/p/DLLa5LtxE2C/"
+        },
+        {
+          "label": "Tapout · Trincabotz CEFET-MG",
+          "url": "https://app.tapout.gg/teams/Trincabotz%20CEFET-MG"
+        }
+      ]
+    },
+    {
+      "id": "evento-scratch-day-cefetmg",
+      "title": "Scratch Day no CEFET-MG",
+      "category": "Evento · Mostra & Demonstração",
+      "group": "eventos",
+      "year": 2025,
+      "date": "2025-05-10",
+      "dateLabel": "2025",
+      "location": "CEFET-MG · Belo Horizonte, MG",
+      "cardHighlight": "Seguidor de Linha & Lab Maker",
+      "description": "Participação do Trincabotz no Scratch Day realizado no CEFET-MG, apresentando a equipe para crianças e jovens, realizando demonstrações ao vivo de robô seguidor de linha e integrando atividades com iniciativas como o Lab Maker.",
+      "details": [
+        {
+          "label": "Sede",
+          "value": "CEFET-MG — Belo Horizonte, MG"
+        },
+        {
+          "label": "Atividades",
+          "value": "Demonstração ao vivo de seguidor de linha, exposição e troca com o Lab Maker"
+        },
+        {
+          "label": "Registro Oficial",
+          "value": "GitBook · Papo de Oficina (SCRATCH DAY)"
+        }
+      ],
+      "image": "assets/robos/gallery/artemis_track_2.jpg",
+      "gallery": [
+        "assets/robos/gallery/artemis_track_2.jpg",
+        "assets/robos/celeritas.jpg"
+      ],
+      "sources": [
+        {
+          "label": "Instagram · @trincabotz",
+          "url": "https://www.instagram.com/trincabotz/"
+        }
+      ]
+    },
+    {
+      "id": "acao-if-betim-2025",
+      "title": "Ação Social & Exposição no IF Betim",
+      "category": "Ação Social · Ensino Público",
+      "group": "acoes-sociais",
+      "year": 2025,
+      "date": "2025-04-11",
+      "dateLabel": "Abr 2025",
+      "location": "IF Betim · Betim, MG",
+      "cardHighlight": "Exposição de Robôs",
+      "description": "Primeira ação social do calendário oficial de 2025, levando uma comitiva da equipe ao IF Betim com exposição interativa de robôs de combate, robôs de hockey, sumôs LEGO, troféus e mascote do Trincabotz.",
+      "details": [
+        {
+          "label": "Data",
+          "value": "11 de abril de 2025"
+        },
+        {
+          "label": "Local",
+          "value": "Instituto Federal de Minas Gerais — Campus Betim, MG"
+        },
+        {
+          "label": "Acervo Exposto",
+          "value": "Robôs de combate, Hockeys, Sumôs LEGO, troféus e mascote"
+        }
+      ],
+      "image": "assets/acoes/oficina_madre_gertrudes_2.jpg",
+      "gallery": [
+        "assets/acoes/oficina_madre_gertrudes_2.jpg"
+      ],
+      "sources": [
+        {
+          "label": "Calendário Oficial de Ações Sociais 2025 (GitBook)",
+          "url": "https://www.instagram.com/trincabotz/"
+        }
+      ]
+    },
+    {
+      "id": "acao-fapemig-praca-liberdade-2025",
+      "title": "Ação Social & Exposição Fapemig (Praça da Liberdade)",
+      "category": "Ação Social · Divulgação Científica",
+      "group": "acoes-sociais",
+      "year": 2025,
+      "date": "2025-04-04",
+      "dateLabel": "Abr 2025",
+      "location": "Praça da Liberdade · Belo Horizonte, MG",
+      "cardHighlight": "3 Dias · Aberto ao Público",
+      "description": "Três dias inteiros de exposição científica e interação com o público na Praça da Liberdade em parceria com a Fapemig (09h30 às 18h00), apresentando robôs, hockeys, LEGOs, troféus, pôsteres e o mascote do Trincabotz.",
+      "details": [
+        {
+          "label": "Período",
+          "value": "04, 05 e 06 de abril de 2025 (09h30 às 18h00)"
+        },
+        {
+          "label": "Local",
+          "value": "Praça da Liberdade — Belo Horizonte, MG"
+        },
+        {
+          "label": "Acervo Exposto",
+          "value": "Robôs diversos, Hockeys, LEGOs, troféus, pôsteres e mascote"
+        }
+      ],
+      "image": "assets/acoes/oficina_madre_gertrudes_3.jpg",
+      "gallery": [
+        "assets/acoes/oficina_madre_gertrudes_3.jpg"
+      ],
+      "sources": [
+        {
+          "label": "Calendário Oficial de Ações Sociais 2025 (GitBook)",
+          "url": "https://www.instagram.com/trincabotz/"
+        }
+      ]
+    },
+    {
+      "id": "ironcup-2025",
+      "title": "IRONCup 2025",
+      "category": "Competição Nacional · Inatel",
+      "group": "competicoes",
+      "year": 2025,
+      "date": "2025-02-14",
+      "dateLabel": "Fev 2025",
+      "location": "Inatel · Santa Rita do Sapucaí, MG",
+      "cardHighlight": "Abertura 2025",
+      "description": "Participação na edição 2025 da IRONCup no Inatel, abrindo o calendário nacional com vitórias do Plankton no Fairyweight (2 vitórias usando placa Dino V2), atuação do Mercúrio no Trekking Pro e testes de novos projetos.",
+      "details": [
+        {
+          "label": "Data",
+          "value": "14 de fevereiro de 2025"
+        },
+        {
+          "label": "Sede",
+          "value": "Inatel — Santa Rita do Sapucaí, MG"
+        },
+        {
+          "label": "Destaques",
+          "value": "Plankton (2 vitórias no Fairyweight) e Mercúrio (Trekking Pro)"
+        }
+      ],
+      "image": "assets/robos/gallery/plankton_pit.jpg",
+      "gallery": [
+        "assets/robos/gallery/plankton_pit.jpg",
+        "assets/robos/gallery/mercurio_arena.jpg"
+      ],
+      "sources": [
+        {
+          "label": "Tapout · Trincabotz CEFET-MG",
+          "url": "https://app.tapout.gg/teams/Trincabotz%20CEFET-MG"
+        },
+        {
+          "label": "RoboCore Event Manager (#13)",
+          "url": "https://events.robocore.net/teams/13/results"
+        }
+      ]
+    },
+    {
+      "id": "evento-mostra-sct-cefetmg",
+      "title": "Mostra de Cursos & Semana de C&T (CEFET-MG)",
+      "category": "Evento · Mostra & Extensão",
+      "group": "eventos",
+      "year": 2024,
+      "date": "2024-10-20",
+      "dateLabel": "2022–2025",
+      "location": "CEFET-MG · Campus II, Belo Horizonte",
+      "cardHighlight": "Oficinas & Exposição",
+      "description": "Presença recorrente do Trincabotz na Semana Nacional de Ciência e Tecnologia (SNCT), na META e na Mostra de Cursos do CEFET-MG, abrindo os laboratórios do NEAC com demonstrações de robôs de combate, autônomos e usinagem para estudantes visitantes.",
+      "details": [
+        {
+          "label": "Vínculo",
+          "value": "Ação de Extensão registrada na DEDC / NEAC — CEFET-MG"
+        },
+        {
+          "label": "Atividades",
+          "value": "Exposição de robôs, oficinas técnicas abertas e demonstrações práticas"
+        },
+        {
+          "label": "Público",
+          "value": "Estudantes do ensino fundamental, médio e comunidade acadêmica"
+        }
+      ],
+      "image": "assets/hero_principios_bg.jpg",
+      "gallery": [
+        "assets/hero_principios_bg.jpg",
+        "assets/robos/gallery/asterion_pit_team.jpg"
+      ],
+      "sources": [
+        {
+          "label": "Portal Oficial do CEFET-MG",
+          "url": "https://www.cefetmg.br/"
+        },
+        {
+          "label": "Instagram · @trincabotz",
+          "url": "https://www.instagram.com/trincabotz/"
+        }
+      ]
+    },
+    {
+      "id": "rcbr-2024",
+      "title": "RoboChallenge Brasil 2024",
+      "category": "Competição Nacional · Mauá",
+      "group": "competicoes",
+      "year": 2024,
+      "date": "2024-10-10",
+      "dateLabel": "Out 2024",
+      "location": "Instituto Mauá de Tecnologia · Mauá, SP",
+      "cardHighlight": "Circuito Nacional",
+      "description": "Participação da equipe na edição 2024 do RoboChallenge Brasil no Instituto Mauá de Tecnologia, com dezenas de combates oficiais registrados na RoboCore e no Tapout.",
+      "details": [
+        {
+          "label": "Data",
+          "value": "10 de outubro de 2024"
+        },
+        {
+          "label": "Sede",
+          "value": "Instituto Mauá de Tecnologia (Mauá, SP)"
+        }
+      ],
+      "image": "assets/competicoes/rcx_arena_3.jpg",
+      "gallery": [
+        "assets/competicoes/rcx_arena_3.jpg"
+      ],
+      "sources": [
+        {
+          "label": "Tapout · Trincabotz CEFET-MG",
+          "url": "https://app.tapout.gg/teams/Trincabotz%20CEFET-MG"
+        },
+        {
+          "label": "RoboCore Event Manager (#13)",
+          "url": "https://events.robocore.net/teams/13/results"
+        }
+      ]
+    },
+    {
+      "id": "evento-workshop-feira-ps-2024",
+      "title": "Workshop & Feira do Processo Seletivo 2024",
+      "category": "Evento · Workshop & Patrocinadores",
+      "group": "eventos",
+      "year": 2024,
+      "date": "2024-09-01",
+      "dateLabel": "2024",
+      "location": "CEFET-MG · Prédio Principal, Belo Horizonte",
+      "cardHighlight": "Palestra & Cases Reais",
+      "description": "Evento de recepção e seleção de novos membros com palestra institucional de 1 hora no auditório do Prédio Principal, feira de robôs na pracinha em frente ao Prédio de Civil e dinâmica prática simulando desafios com patrocinadores (iSSO/Sotreq, CREA, Açocon, S4ETech e LojaElétrica).",
+      "details": [
+        {
+          "label": "Local",
+          "value": "Auditório do Prédio Principal e Pracinha do Prédio de Civil — CEFET-MG"
+        },
+        {
+          "label": "Dinâmica Técnica",
+          "value": "Simulação de pitches com patrocinadores (iSSO/Sotreq, CREA, Açocon, S4ETech, LojaElétrica)"
+        },
+        {
+          "label": "Registro Oficial",
+          "value": "GitBook · 8ª Reunião de Conselho 2024"
+        }
+      ],
+      "image": "assets/robos/gallery/caragor_pit.jpg",
+      "gallery": [
+        "assets/robos/gallery/caragor_pit.jpg",
+        "assets/hero_divisoes_bg.jpg"
+      ],
+      "sources": [
+        {
+          "label": "Instagram · @trincabotz",
+          "url": "https://www.instagram.com/trincabotz/"
+        }
+      ]
+    },
+    {
+      "id": "evento-20-anos-trincabotz-2024",
+      "title": "Comemoração dos 20 Anos do Trincabotz (2004–2024)",
+      "category": "Evento · Confraternização",
+      "group": "eventos",
+      "year": 2024,
+      "date": "2024-08-01",
+      "dateLabel": "2024",
+      "location": "CEFET-MG · Belo Horizonte, MG",
+      "cardHighlight": "20 Anos de História",
+      "description": "Marco comemorativo das duas décadas da equipe (fundada em 2004 no CEFET-MG), reunindo ex-membros, ex-coordenadores e integrantes atuais com retrospectiva histórica, exposição de robôs clássicos e reconhecimento aos parceiros institucionais.",
+      "details": [
+        {
+          "label": "Marco",
+          "value": "20 anos de fundação do Trincabotz (2004–2024)"
+        },
+        {
+          "label": "Programação",
+          "value": "Retrospectiva com ex-membros, exposição de acervo histórico e agradecimentos à FCM/parceiros"
+        }
+      ],
+      "image": "assets/robos/gallery/asterion_pit_team.jpg",
+      "gallery": [
+        "assets/robos/gallery/asterion_pit_team.jpg",
+        "assets/robos/gallery/caragor_team.jpg"
+      ],
+      "sources": [
+        {
+          "label": "Portal Oficial do CEFET-MG",
+          "url": "https://www.cefetmg.br/"
+        }
+      ]
+    },
+    {
+      "id": "rcx-cpbr16-2024",
+      "title": "RCX 2024 — CPBR16",
+      "category": "Competição Nacional · RoboCore",
+      "group": "competicoes",
+      "year": 2024,
+      "date": "2024-07-10",
+      "dateLabel": "Jul 2024",
+      "location": "Campus Party Brasil · São Paulo, SP",
+      "cardHighlight": "🥉 Bronze · Cáragor",
+      "description": "Participação na RoboCore Experience 2024 durante a Campus Party Brasil 16, com medalha de bronze do Cáragor na categoria Lightweight (27,2 kg), estreia competitiva do Plankton (5º lugar no Fairyweight) e participações no Trekking Pro e Sumô.",
+      "details": [
+        {
+          "label": "Data",
+          "value": "10 de julho de 2024"
+        },
+        {
+          "label": "Sede",
+          "value": "Campus Party Brasil 16 — São Paulo, SP"
+        },
+        {
+          "label": "Pódio Oficial",
+          "value": "🥉 3º Lugar Lightweight (27,2 kg) — Cáragor"
+        },
+        {
+          "label": "Estreia",
+          "value": "Plankton — 5º lugar no Fairyweight (150 g)"
+        }
+      ],
+      "image": "assets/competicoes/rcx_arena_1.jpg",
+      "gallery": [
+        "assets/competicoes/rcx_arena_1.jpg",
+        "assets/robos/gallery/caragor_arena.jpg",
+        "assets/robos/gallery/asterion_vs_caragor.jpg"
+      ],
+      "sources": [
+        {
+          "label": "Tapout · Trincabotz CEFET-MG",
+          "url": "https://app.tapout.gg/teams/Trincabotz%20CEFET-MG"
+        },
+        {
+          "label": "RoboCore Event Manager (#13)",
+          "url": "https://events.robocore.net/teams/13/results"
+        }
+      ]
+    },
+    {
+      "id": "acao-madre-gertrudes",
+      "title": "Oficinas de Robótica na Escola Madre Gertrudes",
+      "category": "Ação Social · Escolas Públicas",
+      "group": "acoes-sociais",
+      "year": 2024,
+      "date": "2024-06-01",
+      "dateLabel": "Extensão · BH",
+      "location": "Escola Madre Gertrudes · Belo Horizonte, MG",
+      "cardHighlight": "Oficinas Práticas",
+      "description": "Membros do Trincabotz levaram circuitos eletrônicos, kits didáticos e demonstrações práticas de robótica para estudantes da rede pública em Belo Horizonte, estimulando o raciocínio lógico, a matemática e o interesse pelas carreiras de engenharia.",
+      "details": [
+        {
+          "label": "Local",
+          "value": "Escola Madre Gertrudes — Belo Horizonte, MG"
+        },
+        {
+          "label": "Atividades",
+          "value": "Oficinas práticas de circuitos, kits didáticos e demonstrações de robôs"
+        },
+        {
+          "label": "Público",
+          "value": "Estudantes da rede pública estadual e municipal"
+        }
+      ],
+      "image": "assets/acoes/oficina_madre_gertrudes.jpg",
+      "gallery": [
+        "assets/acoes/oficina_madre_gertrudes.jpg",
+        "assets/acoes/oficina_madre_gertrudes_2.jpg",
+        "assets/acoes/oficina_madre_gertrudes_3.jpg"
+      ],
+      "sources": [
+        {
+          "label": "Instagram · @trincabotz",
+          "url": "https://www.instagram.com/trincabotz/"
+        }
+      ]
+    },
+    {
+      "id": "rsm-2024",
+      "title": "RSM Challenge Internacional 2024",
+      "category": "Competição Internacional · RSM",
+      "group": "competicoes",
+      "year": 2024,
+      "date": "2024-04-27",
+      "dateLabel": "Abr 2024",
+      "location": "Mogi das Cruzes, SP",
+      "cardHighlight": "🥈 Prata · RagnarHockey",
+      "description": "Participação na edição internacional do RSM Challenge 2024 em Mogi das Cruzes (SP), conquistando a medalha de prata no Hockey Mini (3,4 kg) com o RagnarHockey e estreando o Asterin na categoria Antweight.",
+      "details": [
+        {
+          "label": "Data",
+          "value": "27 de abril de 2024"
+        },
+        {
+          "label": "Sede",
+          "value": "Mogi das Cruzes, SP"
+        },
+        {
+          "label": "Pódio Oficial",
+          "value": "🥈 2º Lugar Hockey Mini (3,4 kg) — RagnarHockey"
+        },
+        {
+          "label": "Estreia",
+          "value": "Asterin (Antweight 454 g)"
+        }
+      ],
+      "image": "assets/robos/hockey_pro.jpg",
+      "gallery": [
+        "assets/robos/hockey_pro.jpg",
+        "assets/robos/gallery/asterin_front.jpg"
+      ],
+      "sources": [
+        {
+          "label": "Tapout · Trincabotz CEFET-MG",
+          "url": "https://app.tapout.gg/teams/Trincabotz%20CEFET-MG"
+        },
+        {
+          "label": "RoboCore Event Manager (#13)",
+          "url": "https://events.robocore.net/teams/13/results"
+        }
+      ]
+    },
+    {
+      "id": "summit-2023",
+      "title": "Summit 2023",
+      "category": "Competição Nacional · Sumô",
+      "group": "competicoes",
+      "year": 2023,
+      "date": "2023-11-17",
+      "dateLabel": "Nov 2023",
+      "location": "Circuito Nacional · Brasil",
+      "cardHighlight": "🥉 Bronze · Hariyama AUTO",
+      "description": "Participação oficial no Summit 2023, encerrando a temporada de 2023 com o 3º lugar (Bronze) do Hariyama AUTO na categoria Sumô 3 kg Autônomo.",
+      "details": [
+        {
+          "label": "Data",
+          "value": "17 de novembro de 2023"
+        },
+        {
+          "label": "Pódio Oficial",
+          "value": "🥉 3º Lugar Sumô 3 kg (Auto) — Hariyama AUTO"
+        }
+      ],
+      "image": "assets/robos/hariyama_auto.jpg",
+      "gallery": [
+        "assets/robos/hariyama_auto.jpg",
+        "assets/robos/gallery/hariyama_rsm.jpg"
+      ],
+      "sources": [
+        {
+          "label": "Tapout · Trincabotz CEFET-MG",
+          "url": "https://app.tapout.gg/teams/Trincabotz%20CEFET-MG"
+        },
+        {
+          "label": "RoboCore Event Manager (#13)",
+          "url": "https://events.robocore.net/teams/13/results"
+        }
+      ]
+    },
+    {
+      "id": "technoxian-2023",
+      "title": "TechnoXian 2023 — World Robotics Championship",
+      "category": "Competição Internacional · Índia",
+      "group": "competicoes",
+      "year": 2023,
+      "date": "2023-07-28",
+      "dateLabel": "Jul/Ago 2023",
+      "location": "Nova Délhi, Índia",
+      "cardHighlight": "★ 2 Pódios Internacionais",
+      "description": "Representação internacional do Brasil e do CEFET-MG na TechnoXian World Robotics Championship em Nova Délhi (Índia), conquistando dois pódios internacionais nas arenas de combate pesado: Prata na Lightweight e Bronze na Middleweight.",
+      "details": [
+        {
+          "label": "Período",
+          "value": "Julho / Agosto de 2023"
+        },
+        {
+          "label": "Sede",
+          "value": "Nova Délhi, Índia"
+        },
+        {
+          "label": "Pódios Internacionais",
+          "value": "🥈 2º Lugar Combate Lightweight · 🥉 3º Lugar Combate Middleweight"
+        }
+      ],
+      "image": "assets/robos/cronos.jpg",
+      "gallery": [
+        "assets/robos/cronos.jpg",
+        "assets/robos/gallery/asterion_arena.jpg"
+      ],
+      "sources": [
+        {
+          "label": "Tabela Oficial de Premiações (Google Drive)",
+          "url": "https://drive.google.com/file/d/1ADzVnBak5x67XqTyeAAsUlnE5IUFOG97/view"
+        },
+        {
+          "label": "Instagram · @trincabotz",
+          "url": "https://www.instagram.com/trincabotz/"
+        }
+      ]
+    },
+    {
+      "id": "rcx-cpbr15-2023",
+      "title": "RCX 2023 — CPBR15",
+      "category": "Competição Nacional · RoboCore",
+      "group": "competicoes",
+      "year": 2023,
+      "date": "2023-07-26",
+      "dateLabel": "Jul 2023",
+      "location": "Campus Party Brasil · São Paulo, SP",
+      "cardHighlight": "3 Pódios · 2P 1B",
+      "description": "Forte campanha na RoboCore Experience 2023 (Campus Party Brasil 15) com três troféus oficiais: Prata do Muzamboy no Hobbyweight (5,44 kg), Prata do RagnarHockey no Hockey Mini (3,4 kg) e Bronze do RagnarHockey no Hockey Pro (6,8 kg).",
+      "details": [
+        {
+          "label": "Data",
+          "value": "26 de julho de 2023"
+        },
+        {
+          "label": "Sede",
+          "value": "Campus Party Brasil 15 — São Paulo, SP"
+        },
+        {
+          "label": "Pódios Oficiais (3)",
+          "value": "🥈 Muzamboy (Hobbyweight) · 🥈 RagnarHockey (Mini) · 🥉 RagnarHockey (Pro)"
+        }
+      ],
+      "image": "assets/robos/gallery/muzamboy_arena.jpg",
+      "gallery": [
+        "assets/robos/gallery/muzamboy_arena.jpg",
+        "assets/robos/hockey_pro.jpg",
+        "assets/hero_rcx_bg.jpg"
+      ],
+      "sources": [
+        {
+          "label": "Tapout · Trincabotz CEFET-MG",
+          "url": "https://app.tapout.gg/teams/Trincabotz%20CEFET-MG"
+        },
+        {
+          "label": "RoboCore Event Manager (#13)",
+          "url": "https://events.robocore.net/teams/13/results"
+        }
+      ]
+    },
+    {
+      "id": "evento-ps-2023",
+      "title": "Processo Seletivo & Capacitação de Ingressantes 2023",
+      "category": "Evento · Recrutamento & Palestras",
+      "group": "eventos",
+      "year": 2023,
+      "date": "2023-05-15",
+      "dateLabel": "2023",
+      "location": "CEFET-MG · Campus II, Belo Horizonte",
+      "cardHighlight": "P.S. 2023 · CEFET-MG",
+      "description": "Ciclo de apresentações abertas, mostra de robôs e capacitação inicial dos novos estudantes selecionados em 2023 para as áreas de Mecânica, Eletrônica e Gestão do Trincabotz.",
+      "details": [
+        {
+          "label": "Local",
+          "value": "CEFET-MG — Campus II (Nova Gameleira, Belo Horizonte)"
+        },
+        {
+          "label": "Registro",
+          "value": "Destaque Oficial P.S. 23 (@trincabotz)"
+        }
+      ],
+      "image": "assets/hero_bg.jpg",
+      "gallery": [
+        "assets/hero_bg.jpg"
+      ],
+      "sources": [
+        {
+          "label": "Instagram · @trincabotz",
+          "url": "https://www.instagram.com/trincabotz/"
+        }
+      ]
+    },
+    {
+      "id": "rsm-2023",
+      "title": "RSM Challenge 2023",
+      "category": "Competição Nacional · RSM",
+      "group": "competicoes",
+      "year": 2023,
+      "date": "2023-04-21",
+      "dateLabel": "Abr 2023",
+      "location": "Mogi das Cruzes, SP",
+      "cardHighlight": "3 Pódios · 1O 2P",
+      "description": "Participação de 3 dias no RSM Challenge 2023 em Mogi das Cruzes com três pódios oficiais — Ouro do Stonks (Fairyweight), Prata do RagnarHockey (Mini) e Prata da Ártemis (Seguidor de Linha Pro) — além da atuação do protótipo Helly no Trekking.",
+      "details": [
+        {
+          "label": "Data",
+          "value": "21 de abril de 2023"
+        },
+        {
+          "label": "Sede",
+          "value": "Mogi das Cruzes, SP"
+        },
+        {
+          "label": "Pódios Oficiais (3)",
+          "value": "🥇 Stonks (Fairyweight) · 🥈 RagnarHockey (Mini) · 🥈 Ártemis (Seguidor Pro)"
+        },
+        {
+          "label": "Relatório Técnico",
+          "value": "Trekking com Helly (ESP32, BNO055 e sensor de cor)"
+        }
+      ],
+      "image": "assets/robos/gallery/hariyama_rsm.jpg",
+      "gallery": [
+        "assets/robos/gallery/hariyama_rsm.jpg",
+        "assets/robos/artemis.jpg",
+        "assets/robos/stonks.jpg"
+      ],
+      "sources": [
+        {
+          "label": "Tapout · Trincabotz CEFET-MG",
+          "url": "https://app.tapout.gg/teams/Trincabotz%20CEFET-MG"
+        },
+        {
+          "label": "RoboCore Event Manager (#13)",
+          "url": "https://events.robocore.net/teams/13/results"
+        }
+      ]
+    },
+    {
+      "id": "robogames-2023",
+      "title": "RoboGames 2023",
+      "category": "Competição Internacional · EUA",
+      "group": "competicoes",
+      "year": 2023,
+      "date": "2023-04-06",
+      "dateLabel": "Abr 2023",
+      "location": "Pleasanton, Califórnia · EUA",
+      "cardHighlight": "★ Mundial de Robótica",
+      "description": "Retorno oficial do Trincabotz à RoboGames na Califórnia (Estados Unidos), competindo contra equipes internacionais nas arenas do maior torneio aberto de robótica do mundo.",
+      "details": [
+        {
+          "label": "Data",
+          "value": "06 de abril de 2023"
+        },
+        {
+          "label": "Sede",
+          "value": "Pleasanton, Califórnia — Estados Unidos"
+        },
+        {
+          "label": "Escopo",
+          "value": "Competição Internacional"
+        }
+      ],
+      "image": "assets/robos/gallery/asterion_arena.jpg",
+      "gallery": [
+        "assets/robos/gallery/asterion_arena.jpg",
+        "assets/robos/gallery/asterion_close.jpg"
+      ],
+      "sources": [
+        {
+          "label": "Tapout · Trincabotz CEFET-MG",
+          "url": "https://app.tapout.gg/teams/Trincabotz%20CEFET-MG"
+        }
+      ]
+    },
+    {
+      "id": "ironcup-2023",
+      "title": "IRONCup 2023",
+      "category": "Competição Nacional · Inatel",
+      "group": "competicoes",
+      "year": 2023,
+      "date": "2023-02-24",
+      "dateLabel": "Fev 2023",
+      "location": "Inatel · Santa Rita do Sapucaí, MG",
+      "cardHighlight": "3 Pódios · 2P 1B",
+      "description": "Participação completa na IRONCup 2023 com três pódios oficiais (Prata de Ártemis no Perseguidor, Prata da Nêmesis no Seguidor Pro e Bronze do Hariyama no Sumô 3 kg R/C), 4º lugar do Hariyama AUTO na estreia da PCB Afrodite, além de Mercúrio II no Trekking e NB no Beetleweight.",
+      "details": [
+        {
+          "label": "Data",
+          "value": "24 a 26 de fevereiro de 2023"
+        },
+        {
+          "label": "Sede",
+          "value": "Inatel — Santa Rita do Sapucaí, MG"
+        },
+        {
+          "label": "Pódios Oficiais (3)",
+          "value": "🥈 Ártemis (Perseguidor) · 🥈 Nêmesis (Seguidor Pro) · 🥉 Hariyama (Sumô 3 kg R/C)"
+        },
+        {
+          "label": "Destaques Técnicos",
+          "value": "Estreia da PCB Afrodite (Hariyama AUTO, 4º lugar), Mercúrio II e NB"
+        }
+      ],
+      "image": "assets/robos/hariyama.jpg",
+      "gallery": [
+        "assets/robos/hariyama.jpg",
+        "assets/robos/nemesis.jpg",
+        "assets/robos/gallery/mercurio_arena.jpg"
+      ],
+      "sources": [
+        {
+          "label": "Tapout · Trincabotz CEFET-MG",
+          "url": "https://app.tapout.gg/teams/Trincabotz%20CEFET-MG"
+        },
+        {
+          "label": "RoboCore Event Manager (#13)",
+          "url": "https://events.robocore.net/teams/13/results"
+        }
+      ]
+    },
+    {
+      "id": "rcx-cpbr14-2022",
+      "title": "RCX 2022 — CPBR14",
+      "category": "Competição Nacional · RoboCore",
+      "group": "competicoes",
+      "year": 2022,
+      "date": "2022-11-11",
+      "dateLabel": "Nov 2022",
+      "location": "Campus Party Brasil · São Paulo, SP",
+      "cardHighlight": "5 Pódios · 3O 2P",
+      "description": "Uma das melhores campanhas da história recente na RoboCore Experience (CPBR14), somando 5 troféus oficiais: 3 medalhas de Ouro com Astérion (Lightweight), RagnarHockey (Mini) e Nêmesis (Seguidor Pro), além de 2 Pratas com Stonks (Fairyweight) e Muzamboy (Hobbyweight).",
+      "details": [
+        {
+          "label": "Data",
+          "value": "11 de novembro de 2022"
+        },
+        {
+          "label": "Sede",
+          "value": "Campus Party Brasil 14 — São Paulo, SP"
+        },
+        {
+          "label": "Ouros (3)",
+          "value": "🥇 Astérion (Lightweight) · 🥇 RagnarHockey (Mini) · 🥇 Nêmesis (Seguidor Pro)"
+        },
+        {
+          "label": "Pratas (2)",
+          "value": "🥈 Stonks (Fairyweight) · 🥈 Muzamboy (Hobbyweight)"
+        }
+      ],
+      "image": "assets/hero_rcx_bg.jpg",
+      "gallery": [
+        "assets/hero_rcx_bg.jpg",
+        "assets/robos/asterion.jpg",
+        "assets/robos/nemesis.jpg",
+        "assets/robos/muzamboy.jpg"
+      ],
+      "sources": [
+        {
+          "label": "Tapout · Trincabotz CEFET-MG",
+          "url": "https://app.tapout.gg/teams/Trincabotz%20CEFET-MG"
+        },
+        {
+          "label": "RoboCore Event Manager (#13)",
+          "url": "https://events.robocore.net/teams/13/results"
+        }
+      ]
+    },
+    {
+      "id": "ironcup-2022",
+      "title": "IRONCup 2022",
+      "category": "Competição Nacional · Inatel",
+      "group": "competicoes",
+      "year": 2022,
+      "date": "2022-10-14",
+      "dateLabel": "Out 2022",
+      "location": "Inatel · Santa Rita do Sapucaí, MG",
+      "cardHighlight": "6 Pódios · 1O 4P 1B",
+      "description": "Campanha expressiva com 6 pódios oficiais na IRONCup 2022: Ouro da Nêmesis (Seguidor Pro), Pratas de Stonks (Fairyweight), Sirius (Antweight), Ártemis (Seguidor Pro) e Mercúrio II (estreia no Trekking Indoor), Bronze do DrumsDay (Beetleweight) e participação tripla no Sumô LEGO (7-Zippi, Legoberto e estreia do Frankie).",
+      "details": [
+        {
+          "label": "Data",
+          "value": "14 de outubro de 2022"
+        },
+        {
+          "label": "Sede",
+          "value": "Inatel — Santa Rita do Sapucaí, MG"
+        },
+        {
+          "label": "Ouro & Bronze",
+          "value": "🥇 Nêmesis (Seguidor Pro) · 🥉 DrumsDay (Beetleweight)"
+        },
+        {
+          "label": "Pratas (4)",
+          "value": "🥈 Stonks (Fairy) · 🥈 Sirius (Ant) · 🥈 Ártemis (Seguidor Pro) · 🥈 Mercúrio II (Trekking)"
+        }
+      ],
+      "image": "assets/robos/gallery/drumsday_combat.jpg",
+      "gallery": [
+        "assets/robos/gallery/drumsday_combat.jpg",
+        "assets/robos/gallery/frankie_match.jpg",
+        "assets/robos/sirius.jpg"
+      ],
+      "sources": [
+        {
+          "label": "Tapout · Trincabotz CEFET-MG",
+          "url": "https://app.tapout.gg/teams/Trincabotz%20CEFET-MG"
+        },
+        {
+          "label": "RoboCore Event Manager (#13)",
+          "url": "https://events.robocore.net/teams/13/results"
+        }
+      ]
+    },
+    {
+      "id": "streetbots-ucconx-2022",
+      "title": "StreetBots / UCCONX 2022",
+      "category": "Competição Nacional · Combate",
+      "group": "competicoes",
+      "year": 2022,
+      "date": "2022-07-27",
+      "dateLabel": "Jul 2022",
+      "location": "São Paulo, SP",
+      "cardHighlight": "Arena StreetBots",
+      "description": "Participação da equipe de combate do Trincabotz na arena StreetBots durante a UCCONX 2022 em São Paulo, levando os robôs da equipe para confrontos abertos ao público de cultura pop e tecnologia.",
+      "details": [
+        {
+          "label": "Período",
+          "value": "Julho de 2022"
+        },
+        {
+          "label": "Sede",
+          "value": "São Paulo, SP (UCCONX)"
+        }
+      ],
+      "image": "assets/robos/gallery/cerbero_urc.jpg",
+      "gallery": [
+        "assets/robos/gallery/cerbero_urc.jpg"
+      ],
+      "sources": [
+        {
+          "label": "Instagram · Destaque StreetBots 22",
+          "url": "https://www.instagram.com/trincabotz/"
+        }
+      ]
+    },
+    {
+      "id": "rcbr-2022",
+      "title": "RoboChallenge Brasil 2022",
+      "category": "Competição Nacional · Mauá",
+      "group": "competicoes",
+      "year": 2022,
+      "date": "2022-07-01",
+      "dateLabel": "Jul 2022",
+      "location": "Instituto Mauá de Tecnologia · Mauá, SP",
+      "cardHighlight": "🥈 Prata · RagnarHockey",
+      "description": "Participação oficial no RoboChallenge Brasil 2022 no Instituto Mauá de Tecnologia, garantindo o 2º lugar (Prata) no Hockey Mini (3,4 kg) com o RagnarHockey.",
+      "details": [
+        {
+          "label": "Data",
+          "value": "01 de julho de 2022"
+        },
+        {
+          "label": "Sede",
+          "value": "Instituto Mauá de Tecnologia (Mauá, SP)"
+        },
+        {
+          "label": "Pódio Oficial",
+          "value": "🥈 2º Lugar Hockey Mini (3,4 kg) — RagnarHockey"
+        }
+      ],
+      "image": "assets/robos/hockey_pro.jpg",
+      "gallery": [
+        "assets/robos/hockey_pro.jpg"
+      ],
+      "sources": [
+        {
+          "label": "Tapout · Trincabotz CEFET-MG",
+          "url": "https://app.tapout.gg/teams/Trincabotz%20CEFET-MG"
+        },
+        {
+          "label": "RoboCore Event Manager (#13)",
+          "url": "https://events.robocore.net/teams/13/results"
+        }
+      ]
+    },
+    {
+      "id": "rsm-2022",
+      "title": "RSM Challenge 2022",
+      "category": "Competição Nacional · RSM",
+      "group": "competicoes",
+      "year": 2022,
+      "date": "2022-04-21",
+      "dateLabel": "Abr 2022",
+      "location": "Mogi das Cruzes, SP",
+      "cardHighlight": "2 Pódios · 1O 1B",
+      "description": "Abertura das conquistas da temporada 2022 no RSM Challenge em Mogi das Cruzes (SP), com medalha de Ouro do Stonks no Fairyweight (150 g) e medalha de Bronze do Hariyama AUTO no Sumô 3 kg Autônomo.",
+      "details": [
+        {
+          "label": "Data",
+          "value": "21 de abril de 2022"
+        },
+        {
+          "label": "Sede",
+          "value": "Mogi das Cruzes, SP"
+        },
+        {
+          "label": "Pódios Oficiais (2)",
+          "value": "🥇 Stonks (Fairyweight 150 g) · 🥉 Hariyama AUTO (Sumô 3 kg Auto)"
+        }
+      ],
+      "image": "assets/robos/stonks.jpg",
+      "gallery": [
+        "assets/robos/stonks.jpg",
+        "assets/robos/gallery/hariyama_rsm.jpg"
+      ],
+      "sources": [
+        {
+          "label": "Tapout · Trincabotz CEFET-MG",
+          "url": "https://app.tapout.gg/teams/Trincabotz%20CEFET-MG"
+        },
+        {
+          "label": "RoboCore Event Manager (#13)",
+          "url": "https://events.robocore.net/teams/13/results"
+        }
+      ]
+    }
+  ]
+}

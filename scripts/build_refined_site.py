@@ -135,6 +135,76 @@ for r in robots:
 
 robot_data_js_str = 'const robotData = ' + json.dumps(robot_data_js, indent=4, ensure_ascii=False) + ';'
 
+# Load Events, Competitions & Social Actions (2022–2026) — Decap CMS integrated
+with open('src/data/events_data.json', 'r', encoding='utf-8') as f:
+    events_raw = json.load(f)
+
+events_list = sorted(events_raw.get('events', []), key=lambda e: e.get('date', ''), reverse=True)
+ev_count_all = len(events_list)
+ev_count_competicoes = sum(1 for e in events_list if e.get('group') == 'competicoes')
+ev_count_acoes = sum(1 for e in events_list if e.get('group') == 'acoes-sociais')
+ev_count_eventos = sum(1 for e in events_list if e.get('group') == 'eventos')
+ev_mobile_remaining_count = max(0, ev_count_all - 6)
+
+events_cards_html = []
+event_data_js = {}
+for ev in events_list:
+    details_text = ' '.join(f"{d.get('label', '')} {d.get('value', '')}" for d in ev.get('details', []))
+    ev_search = f"{ev['title']} {ev['category']} {ev.get('year', '')} {ev.get('dateLabel', '')} {ev.get('location', '')} {ev.get('cardHighlight', '')} {ev['description']} {details_text}".replace('"', '&quot;')
+    ev_gallery = ev.get('gallery') if ev.get('gallery') else [ev['image']]
+    gallery_count_badge = f'<span class="text-[10px] font-mono uppercase tracking-wider px-2 py-0.5 rounded bg-surface-raised/90 text-titanium-300 border border-surface-border">{ev.get("year", "")}</span>'
+    ev_card = f'''          <!-- EVENT CARD: {ev['title']} -->
+          <div data-event-group="{ev['group']}" data-event-year="{ev.get('year', '')}" data-event-search="{ev_search}" role="button" tabindex="0" onclick="openEventModal('{ev['id']}')" onkeydown="if(event.key==='Enter'||event.key===' '){{event.preventDefault();openEventModal('{ev['id']}');}}" class="event-card agency-card group rounded-xl bg-surface/90 border border-surface-border hover:border-primary/50 transition-all duration-300 overflow-hidden cursor-pointer flex flex-col justify-between hover:-translate-y-0.5 active:scale-[0.98] relative focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <div class="relative h-52 w-full overflow-hidden bg-surface-raised agency-img-frame">
+              <img src="{ev['image']}" alt="" aria-hidden="true" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.025]">
+              <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/20 to-transparent"></div>
+              <span class="absolute top-3 left-3 text-[10px] font-mono uppercase tracking-wider px-2 py-0.5 rounded bg-surface-raised/90 text-titanium-300 border border-surface-border">{ev['category']}</span>
+              <div class="card-top-right-badges">{gallery_count_badge}</div>
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex items-start justify-between gap-2">
+                  <h2 class="font-display font-bold text-lg text-white uppercase tracking-tight group-hover:text-primary transition-colors leading-snug">
+                    {ev['title']}
+                  </h2>
+                  <span class="text-titanium-400 group-hover:text-primary group-hover:translate-x-0.5 transition-all shrink-0 mt-1" aria-hidden="true">
+                    {SVG_ARROW_RIGHT}
+                  </span>
+                </div>
+                <p class="text-xs text-titanium-400 font-sans mt-2 line-clamp-2 leading-relaxed">{ev['description']}</p>
+              </div>
+              <div class="mt-4 pt-3 border-t border-surface-border/60 grid grid-cols-2 gap-3 text-xs font-mono">
+                <div>
+                  <span class="text-[10px] text-titanium-500 uppercase block tracking-wider" data-i18n="ev_card_date">Data · Local</span>
+                  <span class="text-titanium-200 font-medium">{ev.get('dateLabel', ev.get('year', ''))}</span>
+                </div>
+                <div>
+                  <span class="text-[10px] text-titanium-500 uppercase block tracking-wider" data-i18n="ev_card_highlight">Destaque</span>
+                  <span class="text-titanium-200 font-medium">{ev.get('cardHighlight', ev.get('location', ''))}</span>
+                </div>
+              </div>
+            </div>
+          </div>'''
+    events_cards_html.append(ev_card)
+    event_data_js[ev['id']] = {
+        'id': ev['id'],
+        'title': ev['title'],
+        'category': ev['category'],
+        'group': ev['group'],
+        'year': ev.get('year', ''),
+        'dateLabel': ev.get('dateLabel', ''),
+        'location': ev.get('location', ''),
+        'cardHighlight': ev.get('cardHighlight', ''),
+        'desc': ev['description'],
+        'details': ev.get('details', []),
+        'sources': ev.get('sources', []),
+        'image': ev['image'],
+        'gallery': ev_gallery
+    }
+
+events_grid_str = '\n'.join(events_cards_html)
+event_data_js_str = 'const eventData = ' + json.dumps(event_data_js, indent=4, ensure_ascii=False) + ';'
+
 # Generate 3D Viewer Robot Select Options (enabled when model3d is present, disabled otherwise)
 robots_with_3d = [r for r in robots if r.get('model3d')]
 robots_without_3d = [r for r in robots if not r.get('model3d')]
@@ -4331,152 +4401,78 @@ html_content = f'''<!--
 
   </section>
 
-  <!-- 04. AÇÕES & EVENTOS (03 · EXTENSÃO & IMPACTO) COM ADESIVOS -->
+  <!-- 04. AÇÕES SOCIAIS, COMPETIÇÕES & EVENTOS (CATÁLOGO 2022–2026 INTEGRADO AO DECAP CMS) -->
   <section id="acoes" class="spa-view relative py-28 px-4 sm:px-6 lg:px-8 z-10 overflow-hidden">
 
     <div class="max-w-7xl mx-auto">
-      
-      <div class="mb-12 border-b border-surface-border pb-8 max-w-3xl">
-        <span class="text-xs font-mono font-bold tracking-[0.25em] text-primary uppercase block mb-2" data-i18n="actions_eyebrow">03 · EVENTOS</span>
-        <h1 class="font-display font-black text-3xl sm:text-5xl text-white uppercase tracking-tight mb-4">
-          <span id="title-glitch-acoes"><span class="hero-glitch-word word-white" data-text="EVENTOS">EVENTOS</span></span>
-        </h1>
-        <p class="text-sm text-titanium-400 font-sans leading-relaxed" data-i18n="actions_desc">
-          Palestras em escola, aulas temáticas, eventos, competições, visitas técnicas e outras ações voltadas pro viés social e educacional da robótica no Brasil e no mundo!
-        </p>
+
+      <div class="mb-10 border-b border-surface-border pb-8 flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+        <div class="max-w-3xl">
+          <span class="text-xs font-mono font-bold tracking-[0.25em] text-primary uppercase block mb-2" data-i18n="actions_eyebrow">03 · EXTENSÃO &amp; EVENTOS</span>
+          <h1 class="font-display font-black text-3xl sm:text-5xl text-white uppercase tracking-tight mb-4">
+            <span id="title-glitch-acoes"><span class="hero-glitch-word word-white" data-text="EVENTOS">EVENTOS</span></span>
+          </h1>
+          <p class="text-sm text-titanium-400 font-sans leading-relaxed" data-i18n="actions_desc">
+            Competições oficiais, ações sociais em escolas e instituições, visitas técnicas, mostras, palestras e eventos do Trincabotz entre 2022 e 2026.
+          </p>
+        </div>
+        <a href="https://www.instagram.com/trincabotz/" target="_blank" rel="noopener noreferrer" class="shrink-0 self-start lg:self-end inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-primary text-white text-xs font-mono uppercase tracking-wider font-semibold hover:bg-primary-hover transition-colors">
+          {SVG_INSTAGRAM}
+          <span>Seguir @trincabotz ↗</span>
+        </a>
       </div>
 
-      <!-- HIERARQUIA ASSIMÉTRICA: HISTÓRIA PRINCIPAL + COMPANION -->
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-12">
-        
-        <!-- HISTÓRIA DESTAQUE: ESCOLA MADRE GERTRUDES (7 COLS) -->
-        <div class="lg:col-span-7 rounded-xl bg-surface border border-surface-border overflow-hidden flex flex-col justify-between">
-          <div class="relative h-72 sm:h-80 w-full overflow-hidden bg-surface-raised agency-img-frame">
-            <img src="assets/acoes/oficina_madre_gertrudes.jpg" alt="Oficinas na Escola Madre Gertrudes" class="w-full h-full object-cover" style="object-position: 48% 5%; transform-origin: 48% 22%;">
-          </div>
-          <div class="p-8">
-            <div class="flex items-center gap-3 text-xs font-mono text-titanium-400 mb-3">
-              <span data-i18n="action_1_cat">Oficinas Escolares · Belo Horizonte</span>
-            </div>
-            <h2 class="font-display font-bold text-2xl text-white uppercase mb-3" data-i18n="action_1_title">
-              Oficinas de Robótica na Escola Madre Gertrudes
-            </h2>
-            <p class="text-sm text-titanium-300 font-sans leading-relaxed mb-6" data-i18n="action_1_desc">
-              Membros da equipe levaram circuitos eletrônicos, kits didáticos e demonstrações práticas para alunos da rede pública estadual e municipal, estimulando o raciocínio lógico, a matemática e o interesse pelas carreiras de engenharia.
-            </p>
-            <div class="grid grid-cols-3 gap-4 pt-6 text-xs font-mono">
-              <div>
-                <span class="text-[10px] text-titanium-400 uppercase block tracking-wider" data-i18n="action_1_m1">Atendidos</span>
-                <span class="text-white font-medium text-lg">+350</span>
-              </div>
-              <div>
-                <span class="text-[10px] text-titanium-400 uppercase block tracking-wider" data-i18n="action_1_m2">Kits</span>
-                <span class="text-white font-medium text-lg">40</span>
-              </div>
-              <div>
-                <span class="text-[10px] text-titanium-400 uppercase block tracking-wider" data-i18n="action_1_m3">Escolas</span>
-                <span class="text-white font-medium text-lg">8</span>
-              </div>
-            </div>
-          </div>
+      <!-- NAVIGATION BAR: SEGMENTED PILLS + SEARCH (MESMA LINGUAGEM DE #PROJETOS) -->
+      <div class="mb-10 rounded-2xl bg-surface/90 border border-surface-border flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4" style="padding: 0.875rem 1.25rem;">
+        <div class="flex flex-wrap items-center gap-1.5">
+          <button id="ev-filter-btn-all" onclick="filterEvents('all')" class="filter-pill active touch-target px-4 py-2 rounded-xl text-xs font-mono uppercase tracking-wider whitespace-nowrap bg-primary text-white font-semibold" data-i18n="ev_filter_all">
+            Todos ({ev_count_all})
+          </button>
+          <button id="ev-filter-btn-competicoes" onclick="filterEvents('competicoes')" class="filter-pill touch-target px-4 py-2 rounded-xl text-xs font-mono uppercase tracking-wider whitespace-nowrap text-titanium-300 border border-transparent hover:text-white" data-i18n="ev_filter_competicoes">
+            Competições ({ev_count_competicoes})
+          </button>
+          <button id="ev-filter-btn-acoes-sociais" onclick="filterEvents('acoes-sociais')" class="filter-pill touch-target px-4 py-2 rounded-xl text-xs font-mono uppercase tracking-wider whitespace-nowrap text-titanium-300 border border-transparent hover:text-white" data-i18n="ev_filter_acoes">
+            Ações Sociais ({ev_count_acoes})
+          </button>
+          <button id="ev-filter-btn-eventos" onclick="filterEvents('eventos')" class="filter-pill touch-target px-4 py-2 rounded-xl text-xs font-mono uppercase tracking-wider whitespace-nowrap text-titanium-300 border border-transparent hover:text-white" data-i18n="ev_filter_eventos">
+            Eventos ({ev_count_eventos})
+          </button>
         </div>
 
-        <!-- HISTÓRIAS SECUNDÁRIAS (5 COLS) -->
-        <div class="lg:col-span-5 flex flex-col gap-6">
-          
-          <div class="p-6 rounded-xl bg-surface border border-surface-border flex-1 flex flex-col justify-between">
-            <div>
-              <div class="flex items-center gap-2 text-xs font-mono text-titanium-400 mb-2">
-                <span data-i18n="action_2_cat">Competições Oficiais · RoboCore RCX</span>
-              </div>
-              <h2 class="font-display font-bold text-xl text-white uppercase mb-2" data-i18n="action_2_title">
-                Expedição nas Arenas Nacionais
-              </h2>
-              <p class="text-xs text-titanium-200 font-sans leading-relaxed" data-i18n="action_2_desc">
-                Manutenção e reparos em ritmo acelerado nos boxes da RoboCore Experience e Winter Challenge, com presença de combatentes como Astérion, Cáragor e F-18.
-              </p>
-            </div>
-            <div class="mt-6 text-xs font-mono text-titanium-400 flex items-center justify-between">
-              <span data-i18n="action_2_m1">Circuito 2024 · 2025</span>
-              <span class="text-titanium-200" data-i18n="action_2_m2">Pódios Oficiais</span>
-            </div>
-          </div>
-
-          <div class="p-6 rounded-xl bg-surface border border-surface-border flex-1 flex flex-col justify-between">
-            <div>
-              <div class="flex items-center gap-2 text-xs font-mono text-titanium-400 mb-2">
-                <span data-i18n="action_3_cat">Divulgação Científica · Semana de C&T UFCI-MG</span>
-              </div>
-              <h2 class="font-display font-bold text-xl text-white uppercase mb-2" data-i18n="action_3_title">
-                Mostras Técnicas e Oficinas Abertas
-              </h2>
-              <p class="text-xs text-titanium-200 font-sans leading-relaxed" data-i18n="action_3_desc">
-                Abertura das oficinas e laboratórios para a comunidade acadêmica e visitantes, com demonstrações de controle de motores brushless, sensores e conformação de materiais.
-              </p>
-            </div>
-            <div class="mt-6 text-xs font-mono text-titanium-400 flex items-center justify-between">
-              <span data-i18n="action_3_m1">+2.000 Visitantes</span>
-              <span class="text-titanium-200" data-i18n="action_3_m2">32 Horas de Oficinas</span>
-            </div>
-          </div>
-
+        <div id="event-search-bar" class="flex items-center bg-surface-raised/80 border border-surface-border focus-within:border-primary transition-colors w-full lg:flex-1" style="gap: 0.875rem; padding: 0.75rem 1.25rem; min-height: 48px; border-radius: 9999px; max-width: 480px;">
+          <label for="event-search-input" class="sr-only" data-i18n="ev_search_ph">Buscar evento, competição, escola ou ano</label>
+          <span class="text-titanium-300 pointer-events-none flex items-center shrink-0" aria-hidden="true">{SVG_SEARCH}</span>
+          <input
+            id="event-search-input"
+            type="text"
+            placeholder="Buscar competição, ação social, ano ou local..."
+            data-i18n-ph="ev_search_ph"
+            oninput="handleEventSearch(this.value)"
+            class="w-full text-sm font-sans text-white"
+            style="background: transparent !important; border: none !important; outline: none !important; box-shadow: none !important; padding: 0 !important;"
+          >
+          <button id="event-search-clear" type="button" aria-label="Limpar busca de eventos" onclick="clearEventSearch()" class="text-titanium-300 hover:text-white hidden shrink-0 p-1" style="min-height: auto; min-width: auto;">
+            {SVG_CLOSE}
+          </button>
         </div>
-
       </div>
 
-      <!-- ÚLTIMAS AÇÕES NO INSTAGRAM (@trincabotz) -->
-      <div class="mt-16">
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
-          <h2 class="font-display font-bold text-2xl sm:text-3xl text-white tracking-tight">
-            Últimas Ações no Instagram
-          </h2>
-          <a href="https://www.instagram.com/trincabotz/" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-primary text-white text-xs font-mono uppercase tracking-wider font-semibold">
-            Seguir @trincabotz ↗
-          </a>
-        </div>
+      <!-- GRADE DOS {ev_count_all} EVENTOS, COMPETIÇÕES E AÇÕES SOCIAIS (2022–2026) -->
+      <div id="events-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+{events_grid_str}
+      </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
-          <div class="p-6 rounded-2xl bg-surface/90 border border-surface-border flex flex-col justify-between">
-            <div>
-              <div class="text-[11px] font-mono uppercase tracking-wider text-titanium-400 mb-2">Competição · RCX</div>
-              <h3 class="font-display font-bold text-lg text-white mb-2.5">Cobertura ao Vivo na RoboCore Experience</h3>
-              <p class="text-xs text-titanium-200 leading-relaxed">Bastidores dos boxes, reparos entre rounds e lutas completas dos nossos robôs de combate na arena principal.</p>
-            </div>
-            <a href="https://www.instagram.com/trincabotz/reel/DerdC1QxhKx/" target="_blank" rel="noopener noreferrer" class="agency-btn self-start mt-6 inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-surface-raised border border-surface-border text-xs font-mono text-white hover:border-primary/60 transition-all">
-              Ver no Instagram ↗
-            </a>
-          </div>
-          <div class="p-6 rounded-2xl bg-surface/90 border border-surface-border flex flex-col justify-between">
-            <div>
-              <div class="text-[11px] font-mono uppercase tracking-wider text-titanium-400 mb-2">Oficina · NEAC</div>
-              <h3 class="font-display font-bold text-lg text-white mb-2.5">Testes de Arena &amp; Usinagem CNC</h3>
-              <p class="text-xs text-titanium-200 leading-relaxed">Fabricação de chassis em alumínio 7075, balanceamento de armas rotativas e testes de impacto no Campus II.</p>
-            </div>
-            <a href="https://www.instagram.com/trincabotz/p/DeXSv3Skfnn/" target="_blank" rel="noopener noreferrer" class="agency-btn self-start mt-6 inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-surface-raised border border-surface-border text-xs font-mono text-white hover:border-primary/60 transition-all">
-              Ver no Instagram ↗
-            </a>
-          </div>
-          <div class="p-6 rounded-2xl bg-surface/90 border border-surface-border flex flex-col justify-between">
-            <div>
-              <div class="text-[11px] font-mono uppercase tracking-wider text-titanium-400 mb-2">Extensão · UFCI-MG</div>
-              <h3 class="font-display font-bold text-lg text-white mb-2.5">Mostra de Cursos &amp; Oficinas</h3>
-              <p class="text-xs text-titanium-200 leading-relaxed">Demonstrações interativas de robôs de combate e autônomos para estudantes do ensino médio e visitantes.</p>
-            </div>
-            <a href="https://www.instagram.com/trincabotz/p/DYsxizIkQSc/" target="_blank" rel="noopener noreferrer" class="agency-btn self-start mt-6 inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-surface-raised border border-surface-border text-xs font-mono text-white hover:border-primary/60 transition-all">
-              Ver no Instagram ↗
-            </a>
-          </div>
-          <div class="p-6 rounded-2xl bg-surface/90 border border-surface-border flex flex-col justify-between">
-            <div>
-              <div class="text-[11px] font-mono uppercase tracking-wider text-titanium-400 mb-2">Recrutamento · PS</div>
-              <h3 class="font-display font-bold text-lg text-white mb-2.5">Processo Seletivo &amp; Capacitação</h3>
-              <p class="text-xs text-titanium-200 leading-relaxed">Abertura de vagas para Mecânica, Eletrônica, Computação e Gestão com treinamentos práticos desde o primeiro dia.</p>
-            </div>
-            <a href="https://www.instagram.com/trincabotz/p/DPpYRWYEfjg/" target="_blank" rel="noopener noreferrer" class="agency-btn self-start mt-6 inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-surface-raised border border-surface-border text-xs font-mono text-white hover:border-primary/60 transition-all">
-              Ver no Instagram ↗
-            </a>
-          </div>
-        </div>
+      <!-- PAGINAÇÃO MOBILE -->
+      <div id="mobile-events-expand-wrap" class="md:hidden mt-8 text-center hidden">
+        <button id="mobile-show-all-events-btn" type="button" onclick="window.toggleMobileAllEvents()" class="touch-target w-full sm:w-auto px-6 py-3.5 rounded-xl bg-surface-raised border border-surface-border hover:border-primary text-xs font-mono uppercase tracking-wider text-white font-semibold transition-all">
+          Ver todos os {ev_count_all} registros (+{ev_mobile_remaining_count})
+        </button>
+      </div>
+
+      <!-- EMPTY STATE -->
+      <div id="events-empty-state" class="hidden p-12 text-center rounded-xl bg-surface border border-surface-border my-6">
+        <p class="font-mono text-sm text-titanium-400 uppercase tracking-wider mb-2" data-i18n="ev_empty_text">Nenhum evento encontrado para este filtro</p>
+        <button onclick="clearEventSearch(); filterEvents('all');" class="mt-4 px-4 py-2 rounded bg-surface-raised border border-surface-border text-xs font-mono text-titanium-200 hover:text-white transition-colors" data-i18n="ev_empty_btn">Exibir todos os registros ({ev_count_all})</button>
       </div>
 
     </div>
@@ -5736,6 +5732,7 @@ html_content = f'''<!--
   <script>
     // ROBOT MODAL & FILTERING DATA
     {robot_data_js_str}
+    {event_data_js_str}
     {evolution_series_js_str}
 
     (function initTrincaEvolutionChart() {{
@@ -6181,7 +6178,7 @@ html_content = f'''<!--
 
     function filterProjects(group) {{
       currentFilterGroup = group;
-      const pills = document.querySelectorAll('.filter-pill');
+      const pills = document.querySelectorAll('#projects-catalog-view .filter-pill');
       
       pills.forEach(p => {{
         p.classList.remove('bg-primary', 'text-white', 'active');
@@ -6195,6 +6192,209 @@ html_content = f'''<!--
       }}
 
       updateProjectVisibility(true);
+    }}
+
+    // ==========================================
+    // EVENTS, COMPETITIONS & SOCIAL ACTIONS ENGINE
+    // ==========================================
+    let currentEventGroup = 'all';
+    let currentEventQuery = '';
+
+    function updateEventVisibility(announce) {{
+      const cards = Array.from(document.querySelectorAll('.event-card'));
+      const q = normalizeStr(currentEventQuery);
+      let visibleCount = 0;
+      const isMobilePagination = window.innerWidth < 768 && currentEventGroup === 'all' && !q && !window.__trincaShowAllEventsMobile;
+      let matchingTotal = 0;
+
+      cards.forEach(card => {{
+        const grp = card.getAttribute('data-event-group');
+        const text = normalizeStr((card.getAttribute('data-event-search') || '') + ' ' + card.textContent);
+        const matchesGroup = (currentEventGroup === 'all' || grp === currentEventGroup);
+        const matchesQuery = !q || text.includes(q);
+
+        if (matchesGroup && matchesQuery) {{
+          matchingTotal++;
+          if (isMobilePagination && matchingTotal > 6) {{
+            card.style.display = 'none';
+          }} else {{
+            card.style.display = 'flex';
+            visibleCount++;
+          }}
+        }} else {{
+          card.style.display = 'none';
+        }}
+      }});
+
+      const expandWrap = document.getElementById('mobile-events-expand-wrap');
+      const expandBtn = document.getElementById('mobile-show-all-events-btn');
+      if (expandWrap && expandBtn) {{
+        if (isMobilePagination && matchingTotal > 6) {{
+          expandWrap.classList.remove('hidden');
+          expandBtn.textContent = `Ver todos os ${{matchingTotal}} registros (+${{matchingTotal - 6}})`;
+        }} else {{
+          expandWrap.classList.add('hidden');
+        }}
+      }}
+
+      const emptyEl = document.getElementById('events-empty-state');
+      if (emptyEl) {{
+        if (visibleCount === 0) {{
+          emptyEl.classList.remove('hidden');
+          emptyEl.style.display = 'block';
+        }} else {{
+          emptyEl.classList.add('hidden');
+          emptyEl.style.display = 'none';
+        }}
+      }}
+
+      if (announce && typeof window.announceA11yStatus === 'function') {{
+        window.announceA11yStatus(visibleCount === 1 ? '1 evento exibido.' : `${{visibleCount}} eventos exibidos.`);
+      }}
+    }}
+
+    window.toggleMobileAllEvents = function toggleMobileAllEvents() {{
+      window.__trincaShowAllEventsMobile = true;
+      updateEventVisibility(true);
+    }};
+
+    function filterEvents(group) {{
+      currentEventGroup = group;
+      const pills = document.querySelectorAll('#acoes .filter-pill');
+      pills.forEach(p => {{
+        p.classList.remove('bg-primary', 'text-white', 'active');
+        p.classList.add('text-titanium-400');
+      }});
+      const activeBtn = document.getElementById(`ev-filter-btn-${{group}}`);
+      if (activeBtn) {{
+        activeBtn.classList.remove('text-titanium-400');
+        activeBtn.classList.add('bg-primary', 'text-white', 'active');
+      }}
+      updateEventVisibility(true);
+    }}
+
+    function handleEventSearch(query) {{
+      currentEventQuery = query;
+      const clearBtn = document.getElementById('event-search-clear');
+      if (clearBtn) {{
+        if (query.length > 0) clearBtn.classList.remove('hidden');
+        else clearBtn.classList.add('hidden');
+      }}
+      updateEventVisibility(true);
+    }}
+
+    function clearEventSearch() {{
+      const input = document.getElementById('event-search-input');
+      if (input) {{
+        input.value = '';
+        input.focus();
+      }}
+      handleEventSearch('');
+    }}
+
+    function openEventModal(id) {{
+      const ev = eventData[id];
+      if (!ev) return;
+      prevRobotModalFocus = document.activeElement;
+      currentModalImages = ev.gallery && ev.gallery.length > 0 ? ev.gallery : [ev.image];
+      currentModalImageIndex = 0;
+
+      const t = MODAL_I18N[currentAppLang] || MODAL_I18N.pt;
+      const detailsList = Array.isArray(ev.details) ? ev.details : [];
+      const sourcesList = Array.isArray(ev.sources) ? ev.sources : [];
+
+      const detailsHtml = detailsList.length > 0 ? `
+        <div class="pt-6 pb-6 border-t border-surface-border" style="margin-bottom: 1.5rem;">
+          <h3 class="text-xs font-mono uppercase tracking-widest text-titanium-400 mb-4">${{currentAppLang === 'en' ? 'Official Details & Results' : (currentAppLang === 'es' ? 'Detalles y Resultados Oficiales' : 'Informações & Resultados Oficiais')}}</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 font-mono text-xs" style="row-gap: 1.25rem; column-gap: 2rem;">
+            ${{detailsList.map(d => `
+              <div>
+                <span class="text-[10px] text-titanium-400 uppercase block mb-1 tracking-wider">${{d.label}}</span>
+                <span class="text-white font-medium leading-relaxed">${{d.value}}</span>
+              </div>
+            `).join('')}}
+          </div>
+        </div>
+      ` : '';
+
+      const sourcesHtml = sourcesList.length > 0 ? `
+        <div class="pt-6 border-t border-surface-border">
+          <div class="flex flex-wrap items-center gap-4 text-[11px] font-mono text-titanium-400">
+            <span class="text-titanium-500">${{t.sources_label}}</span>
+            ${{sourcesList.map(src => `<a href="${{src.url}}" target="_blank" rel="noopener noreferrer" class="text-titanium-200 hover:text-white underline underline-offset-4 transition-colors">${{src.label}} ↗</a>`).join('')}}
+          </div>
+        </div>
+      ` : '';
+
+      const content = document.getElementById('robot-modal-content');
+      content.innerHTML = `
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6 pr-12">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="inline-flex px-3 py-1 rounded bg-surface-raised text-titanium-300 border border-surface-border font-mono text-xs uppercase tracking-wider">
+              ${{ev.category}}
+            </span>
+            ${{ev.year ? `<span class="inline-flex px-2.5 py-1 rounded bg-primary/15 text-primary border border-primary/40 font-mono text-[11px] font-bold uppercase tracking-wider">${{ev.year}}</span>` : ''}}
+          </div>
+          ${{ev.dateLabel ? `<span class="text-xs font-mono text-titanium-400">${{ev.dateLabel}}</span>` : ''}}
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start" style="column-gap: 2.5rem; row-gap: 2rem;">
+          <div class="lg:col-span-7">
+            <h2 id="robot-modal-title" class="font-display font-black text-2xl sm:text-3xl text-white uppercase tracking-tight mb-3 leading-tight">${{ev.title}}</h2>
+            <p class="text-sm text-titanium-300 font-sans leading-relaxed" style="margin-bottom: 1.75rem;">${{ev.desc}}</p>
+            ${{detailsHtml}}
+            ${{sourcesHtml}}
+          </div>
+
+          <div class="lg:col-span-5 min-w-0">
+            <div class="relative h-60 sm:h-72 lg:h-80 w-full rounded-xl overflow-hidden bg-surface-raised mb-3 border border-surface-border group">
+              <img id="modal-showcase-img" src="${{currentModalImages[0]}}" alt="${{ev.title}}" class="w-full h-full object-cover transition-opacity duration-200">
+              <div class="absolute inset-0 bg-gradient-to-t from-surface/80 via-transparent to-transparent pointer-events-none"></div>
+
+              <div class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-surface/90 border border-surface-border text-[11px] font-mono text-titanium-300 backdrop-blur-md z-10 pointer-events-none">
+                <span id="modal-gallery-counter">1 / ${{currentModalImages.length}}</span>
+              </div>
+
+              ${{currentModalImages.length > 1 ? `
+              <button type="button" onclick="prevModalImage(event)" aria-label="Foto anterior" class="touch-target absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-surface/90 hover:bg-primary border border-surface-border hover:border-primary text-white flex items-center justify-center backdrop-blur-md transition-all shadow-xl active:scale-95 z-10">
+                {SVG_ARROW_LEFT}
+              </button>
+              <button type="button" onclick="nextModalImage(event)" aria-label="Próxima foto" class="touch-target absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-surface/90 hover:bg-primary border border-surface-border hover:border-primary text-white flex items-center justify-center backdrop-blur-md transition-all shadow-xl active:scale-95 z-10">
+                {SVG_ARROW_RIGHT}
+              </button>
+              ` : ''}}
+            </div>
+
+            ${{currentModalImages.length > 1 ? `
+            <div id="modal-thumbs-grid" class="grid grid-cols-3 sm:grid-cols-4 gap-2 mb-4">
+              ${{currentModalImages.map((img, idx) => `
+                <button type="button" onclick="selectModalImage(${{idx}})" class="modal-thumb-btn relative aspect-[3/2] w-full rounded-lg overflow-hidden border-2 transition-all cursor-pointer ${{idx === 0 ? 'border-primary ring-2 ring-primary/40 opacity-100 scale-[1.02]' : 'border-surface-border opacity-60 hover:opacity-100'}}">
+                  <img src="${{img}}" alt="Miniatura ${{idx + 1}}" class="w-full h-full object-cover">
+                </button>
+              `).join('')}}
+            </div>
+            ` : '<div class="mb-3"></div>'}}
+
+            ${{ev.location ? `
+            <div class="p-3.5 rounded-xl bg-surface-raised border border-surface-border flex items-center gap-2.5 text-xs font-mono text-titanium-300">
+              <span class="text-primary shrink-0">{SVG_LOCATION}</span>
+              <span>${{ev.location}}</span>
+            </div>
+            ` : ''}}
+          </div>
+        </div>
+      `;
+
+      const modal = document.getElementById('robot-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.documentElement.style.overflow = 'hidden';
+      document.body.style.overflow = 'hidden';
+      const closeBtn = document.getElementById('robot-modal-close');
+      if (closeBtn) {{
+        closeBtn.focus();
+        requestAnimationFrame(() => closeBtn.focus());
+      }}
     }}
 
     function handleProjectSearch(query) {{
@@ -7236,6 +7436,15 @@ html_content = f'''<!--
         badge_retired: 'Aposentado',
         empty_projects_text: 'Nenhum projeto registrado nesta categoria',
         empty_projects_btn: 'Exibir catálogo completo ({count_all})',
+        ev_filter_all: 'Todos ({ev_count_all})',
+        ev_filter_competicoes: 'Competições ({ev_count_competicoes})',
+        ev_filter_acoes: 'Ações Sociais ({ev_count_acoes})',
+        ev_filter_eventos: 'Eventos ({ev_count_eventos})',
+        ev_search_ph: 'Buscar competição, ação social, ano ou local...',
+        ev_card_date: 'Data · Edição',
+        ev_card_highlight: 'Destaque',
+        ev_empty_text: 'Nenhum evento encontrado para este filtro',
+        ev_empty_btn: 'Exibir todos os registros ({ev_count_all})',
         actions_eyebrow: '03 · EXTENSÃO & EVENTOS',
         actions_title_1: 'AÇÕES SOCIAIS',
         actions_title_2: '& EVENTOS',
@@ -7462,6 +7671,15 @@ html_content = f'''<!--
         badge_retired: 'Retired',
         empty_projects_text: 'No projects found in this category',
         empty_projects_btn: 'Show complete catalog ({count_all})',
+        ev_filter_all: 'All ({ev_count_all})',
+        ev_filter_competicoes: 'Competitions ({ev_count_competicoes})',
+        ev_filter_acoes: 'Social Outreach ({ev_count_acoes})',
+        ev_filter_eventos: 'Events ({ev_count_eventos})',
+        ev_search_ph: 'Search competition, outreach, year or venue...',
+        ev_card_date: 'Date · Edition',
+        ev_card_highlight: 'Highlight',
+        ev_empty_text: 'No events found for this filter',
+        ev_empty_btn: 'Show all records ({ev_count_all})',
         actions_eyebrow: '03 · OUTREACH & EVENTS',
         actions_title_1: 'SOCIAL ACTIONS',
         actions_title_2: '& EVENTS',
@@ -7688,6 +7906,15 @@ html_content = f'''<!--
         badge_retired: 'Retirado',
         empty_projects_text: 'Ningún proyecto registrado en esta categoría',
         empty_projects_btn: 'Mostrar catálogo completo ({count_all})',
+        ev_filter_all: 'Todos ({ev_count_all})',
+        ev_filter_competicoes: 'Competencias ({ev_count_competicoes})',
+        ev_filter_acoes: 'Acciones Sociales ({ev_count_acoes})',
+        ev_filter_eventos: 'Eventos ({ev_count_eventos})',
+        ev_search_ph: 'Buscar competencia, acción social, año o sede...',
+        ev_card_date: 'Fecha · Edición',
+        ev_card_highlight: 'Destacado',
+        ev_empty_text: 'Ningún evento encontrado para este filtro',
+        ev_empty_btn: 'Mostrar todos los registros ({ev_count_all})',
         actions_eyebrow: '03 · EXTENSIÓN Y EVENTOS',
         actions_title_1: 'ACCIONES SOCIALES',
         actions_title_2: 'Y EVENTOS',
@@ -8553,6 +8780,8 @@ html_content = f'''<!--
           }}, 60);
         }} else if (viewId === 'projetos' && typeof updateProjectVisibility === 'function') {{
           updateProjectVisibility(false);
+        }} else if (viewId === 'acoes' && typeof updateEventVisibility === 'function') {{
+          updateEventVisibility(false);
         }}
 
         if (updateHash && window.location.hash !== '#' + viewId) {{
