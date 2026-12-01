@@ -17245,12 +17245,13 @@
         svg.setAttribute('class', 'division-border-trace');
         svg.setAttribute('aria-hidden', 'true');
         const rect = document.createElementNS(svgNS, 'rect');
+        const radius = Math.round(parseFloat(getComputedStyle(card).borderRadius) || 0);
         rect.setAttribute('x', '1');
         rect.setAttribute('y', '1');
         rect.setAttribute('width', '99.4%');
         rect.setAttribute('height', '99.4%');
-        rect.setAttribute('rx', '16');
-        rect.setAttribute('ry', '16');
+        rect.setAttribute('rx', String(radius));
+        rect.setAttribute('ry', String(radius));
         rect.setAttribute('pathLength', '100');
         svg.appendChild(rect);
         card.appendChild(svg);
