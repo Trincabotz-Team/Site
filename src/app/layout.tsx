@@ -41,6 +41,9 @@ export const metadata: Metadata = {
     "Engenharia",
   ],
   authors: [{ name: "Trincabotz CEFET-MG" }],
+  icons: {
+    icon: "/assets/logos/favicon.png",
+  },
   openGraph: {
     title: "Trincabotz CEFET-MG | Robótica de Competição",
     description: "Duas décadas de aço, fogo e engenharia de combate. Beware of the dog!",

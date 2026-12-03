@@ -24,9 +24,26 @@ export interface ProjectItem {
   status: string;
   victories: string;
   description: string;
-  image: string;
-  gallery?: string[];
-  blueprintFeatures: string[];
+  image: string | null;
+  gallery?: (string | null)[] | null;
+  blueprintFeatures?: (string | null)[] | null;
+}
+
+const DEFAULT_PROJECT_IMAGE = "/assets/logos/favicon.png";
+
+function getImagePath(image: string | null | undefined): string {
+  const imagePath = typeof image === "string" ? image.trim() : "";
+  if (!imagePath) return DEFAULT_PROJECT_IMAGE;
+  return imagePath.startsWith("/") ? imagePath : `/${imagePath}`;
+}
+
+function getProjectGallery(project: ProjectItem): string[] {
+  const gallery = Array.isArray(project.gallery)
+    ? project.gallery.filter(
+        (image): image is string => typeof image === "string" && image.trim().length > 0
+      )
+    : [];
+  return (gallery.length > 0 ? gallery : [project.image]).map(getImagePath);
 }
 
 function normalize(str: string): string {
@@ -62,10 +79,10 @@ export default function ProjectsSection() {
         if (e.key === "Escape") {
           setActiveModalRobot(null);
         } else if (e.key === "ArrowLeft") {
-          const gallery = activeModalRobot.gallery || [activeModalRobot.image];
+          const gallery = getProjectGallery(activeModalRobot);
           setActiveImageIndex((prev) => (prev - 1 + gallery.length) % gallery.length);
         } else if (e.key === "ArrowRight") {
-          const gallery = activeModalRobot.gallery || [activeModalRobot.image];
+          const gallery = getProjectGallery(activeModalRobot);
           setActiveImageIndex((prev) => (prev + 1) % gallery.length);
         }
       } else if (
@@ -99,7 +116,7 @@ export default function ProjectsSection() {
     if (!matchesGroup) return false;
     if (!q) return true;
     const searchSpace = normalize(
-      `${r.name} ${r.category} ${r.weight} ${r.weapon} ${r.armor} ${r.chassis} ${r.blueprintFeatures.join(" ")} ${r.description}`
+      `${r.name} ${r.category} ${r.weight} ${r.weapon} ${r.armor} ${r.chassis} ${(r.blueprintFeatures || []).join(" ")} ${r.description}`
     );
     return searchSpace.includes(q);
   });
@@ -108,11 +125,7 @@ export default function ProjectsSection() {
     (activeFilter === "all" || activeFilter === "autonomos") &&
     (!q || normalize("Celeritas seguidor de linha stm32 arm").includes(q));
 
-  const modalGallery = activeModalRobot
-    ? activeModalRobot.gallery && activeModalRobot.gallery.length > 0
-      ? activeModalRobot.gallery
-      : [activeModalRobot.image]
-    : [];
+  const modalGallery = activeModalRobot ? getProjectGallery(activeModalRobot) : [];
 
   return (
     <section id="projetos" className="relative py-28 px-4 sm:px-6 lg:px-8 z-10 overflow-hidden">
@@ -263,7 +276,7 @@ export default function ProjectsSection() {
               >
                 <div className="relative h-52 w-full overflow-hidden bg-surface-raised">
                   <Image
-                    src={r.image.startsWith("/") ? r.image : `/${r.image}`}
+                    src={getImagePath(r.image)}
                     alt={r.name}
                     fill
                     className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.025]"
@@ -335,11 +348,7 @@ export default function ProjectsSection() {
             {/* MULTI-IMAGE GALLERY SHOWCASE */}
             <div className="relative h-60 sm:h-80 md:h-96 w-full rounded-xl overflow-hidden bg-surface-raised mb-3 border border-surface-border group">
               <Image
-                src={
-                  modalGallery[activeImageIndex]?.startsWith("/")
-                    ? modalGallery[activeImageIndex]
-                    : `/${modalGallery[activeImageIndex]}`
-                }
+                src={modalGallery[activeImageIndex] || DEFAULT_PROJECT_IMAGE}
                 alt={activeModalRobot.name}
                 fill
                 className="object-cover transition-opacity duration-200"
@@ -397,7 +406,7 @@ export default function ProjectsSection() {
                     }`}
                   >
                     <Image
-                      src={img.startsWith("/") ? img : `/${img}`}
+                      src={img}
                       alt={`Miniatura ${idx + 1}`}
                       fill
                       className="object-cover"
@@ -438,7 +447,7 @@ export default function ProjectsSection() {
                 Especificações & Manufatura
               </h4>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-mono text-titanium-300">
-                {activeModalRobot.blueprintFeatures.map((f, i) => (
+                {(activeModalRobot.blueprintFeatures || []).map((f, i) => (
                   <div
                     key={i}
                     className="p-2.5 rounded bg-surface-raised border border-surface-border flex items-center gap-2"
